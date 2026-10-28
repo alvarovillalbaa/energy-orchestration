@@ -1,0 +1,49 @@
+{
+  "protocol_id": "en03-synthetic-classical-001",
+  "status": "pilot protocol; frozen by file digests and Git commit before main analysis",
+  "question": "How do causal nominal and rectangular-robust lattice MPC compare with a transparent rule under equal current telemetry and different declared forecasts?",
+  "hypothesis": "Directional comparison only; no powered superiority or hosted-model hypothesis is tested.",
+  "intervals": 96,
+  "interval_hours": 0.25,
+  "pilot_seeds": [0, 1, 2, 3, 4, 5],
+  "main_seeds": [100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129],
+  "repetitions_per_scenario": 1,
+  "independent_unit": "One independently seeded synthetic site-day block; six fixed regimes, five seeds per regime. No real site or empirical population.",
+  "split_policy": "Whole site IDs held apart: development/pilot 0..5, final 100..129. No learning or calibration across time blocks. Forecast innovations do not inspect future realized noise. Main outcomes unopened until protocol and implementation are committed.",
+  "bootstrap_samples": 2000,
+  "bootstrap_seed": 731,
+  "primary": "Paired episode objective difference mpc-vintage-96 minus rule; also paired critical and noncritical unmet energy differences. Report each 95% interval; no multiplicity-adjusted superiority claim.",
+  "secondary": "Full arm-by-scenario scores, nominal/robust x vintage/persistence interaction as exploratory paired contrasts, horizon sweep 4/16/96, oracle research bound, latency distributions, fallbacks, numerical residuals and service tails.",
+  "failure_policy": "Scheduled=attempted+unattempted; attempted=complete+failed. Retain all attempts. A failed primary pair makes the primary estimate unavailable; never remove it. Incomplete episode has no objective score. Synthetic fault arm retains every rejection and executed fallback. External unmet service is reported separately from proposal validity and physical residuals.",
+  "stopping_rule": "Execute each listed arm once on every listed seed. No outcome-based early stopping or hyperparameter adjustment. Unexpected failures remain in original outcomes; changes require a new exploratory protocol.",
+  "budget": {"max_provider_calls": 0, "max_provider_spend_eur": 0, "max_main_episodes": 270, "max_local_decisions": 25920, "decision_deadline_ms": 2000, "memory_policy": "bounded LRU caches; no retrieval", "tools": []},
+  "arms": [
+    {"arm_id": "rule", "policy": "rule", "forecast": "vintage", "horizon": 1, "deadline_ms": 2000},
+    {"arm_id": "mpc-vintage-96", "policy": "mpc", "forecast": "vintage", "horizon": 96, "deadline_ms": 2000},
+    {"arm_id": "mpc-persistence-96", "policy": "mpc", "forecast": "persistence", "horizon": 96, "deadline_ms": 2000},
+    {"arm_id": "robust-vintage-96", "policy": "robust", "forecast": "vintage", "horizon": 96, "deadline_ms": 2000},
+    {"arm_id": "robust-persistence-96", "policy": "robust", "forecast": "persistence", "horizon": 96, "deadline_ms": 2000},
+    {"arm_id": "mpc-vintage-16", "policy": "mpc", "forecast": "vintage", "horizon": 16, "deadline_ms": 2000},
+    {"arm_id": "mpc-vintage-4", "policy": "mpc", "forecast": "vintage", "horizon": 4, "deadline_ms": 2000},
+    {"arm_id": "oracle", "policy": "oracle", "forecast": "perfect-future-research-bound", "horizon": 96, "deadline_ms": 2000},
+    {"arm_id": "fault-mpc", "policy": "mpc", "forecast": "vintage", "horizon": 96, "deadline_ms": 2000,
+     "faults": {"12": "invalid_numeric", "24": "timeout", "36": "missing_telemetry", "48": "optimizer_failure", "60": "invalid_json", "72": "late_response"}}
+  ],
+  "exclusions": {
+    "hosted_models": "No selected accessible provider, credentials or purchase budget. FND-02 model/harness execution is a separate repository dependency for these optional arms, not reimplemented here.",
+    "Jev": "Identity unresolved in the source; no guessed provider.",
+    "stochastic_repetitions": "No stochastic provider arm; five repetitions would duplicate deterministic trajectories and cannot increase independent N.",
+    "thermal_demand_and_demand_charges": "Optional extensions excluded. Fixed demand, flat hypothetical TOU tariff, no thermal relaxation or billing-period state.",
+    "carbon_and_renewable_export_claims": "No carbon series or stored-energy origin model; no emissions or green-export claim. All export is plain site-bus electricity."
+  },
+  "limitations": [
+    "Synthetic active-power site bus only; no network, voltage, frequency, protection, degradation calibration or physical validation.",
+    "Battery energy state is a 0.25 kWh lattice from 0 to 2 kWh, initial and minimum terminal inventory 1 kWh, 3 kW charge/discharge bounds, separate 0.9 charge/discharge efficiency. Optimizer is exact only within this declared finite feasible space.",
+    "Robust MPC uses hypothetical rectangular +/-20% load/generation bands and grid/service recourse; these are not empirical confidence intervals. No self-discharge or standby losses are modeled.",
+    "Short horizons enforce the initial inventory at every planning endpoint. This conservative horizon effect is part of the arm, not hidden tuning.",
+    "Faults are injected local failure signals; this does not prove cancellation or timeout of a hung remote provider. The current simulator state remains available to the independent fallback validator even when a controller telemetry view is missing.",
+    "Thirty independent RNG blocks are an operational floor and support synthetic paired uncertainty only. No power guarantee, empirical population inference, model ranking or 3% hosted-model improvement claim.",
+    "Local Git freeze is timestamped evidence, not external preregistration or independent human review."
+  ]
+}
+

@@ -1,0 +1,21 @@
+{
+  "files": {
+    "docs/system-boundary.md": "a8c0c59703442b05c169f0354a021f859e4c8a4b36cf341e2316f61e9f048ff6",
+    "experiments/README.md": "a8f18c66ebabcece61990dcb3b4f30648ee62bc3f402abc1e3509bb0af7d4be7",
+    "experiments/export_contracts.py": "f168f124f718559f26360c306884e073b4965a6ed55c05e044ca06faace02fa5",
+    "experiments/protocol.json": "b4ec5519e6016482abbf6ca8f0cd8af356a05c04a0b971702621aa7b6ce1400d",
+    "experiments/study.py": "f10733c3a6836367416f9fb55876e3486e8c0efbdc33b7b6601145a5c4ea6796",
+    "experiments/verify.py": "fa60bd654084a346acd0ea4556eb8e77728d2f497a32e25771976f95107f0357",
+    "pyproject.toml": "eaa166271db2ccf62fa8ae73e3088781fdc2c38d6e31871fcf7997b82aadb39e",
+    "src/energy_orchestration/__init__.py": "e8b7d1edff5bbc17afe312fa33908d1f39fa4c30fac780cc7ffbc70fd388aefb",
+    "src/energy_orchestration/__main__.py": "76fa916e93e0ae1a6c1bb51dcc0bcf289c014e9f760a47165f8a84401ccf41d7",
+    "src/energy_orchestration/cli.py": "34b7ce3de1b651293970cab38f6d4a06d8e7810f6fc2b308073317a312bca5dc",
+    "src/energy_orchestration/controllers.py": "e87fc8fbf2ac470d40e0843d8e7db182c67dbdf1a6d24c89a9cd991a9275c443",
+    "src/energy_orchestration/model.py": "daeed9dd636ef3f5b13d93b2e5e9a310fa790f881baf03a180fba2e2d86ff5ac",
+    "src/energy_orchestration/physics.py": "1c581a7b2f89b2f59dc691bf702b78f87ca4a879f3a83f103c74419dc1e15da8",
+    "src/energy_orchestration/runner.py": "b4c7efaf47a093e0abb6d7e5426d0b8f86546d15cd5e72c691e211d09e5159d0",
+    "src/energy_orchestration/simulator.py": "91829c3d0a6adce00f69c7f30a3a3a496e46d77bb4c76b396c1f65f99ed66308",
+    "tests/unit/test_dispatch.py": "b3c078f235fd7909ab012b614ef7953ff4d9efa4beb4b6d4738c772db490d0e9"
+  },
+  "protocol_id": "en03-synthetic-classical-001"
+}
