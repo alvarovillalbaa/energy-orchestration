@@ -31,11 +31,13 @@ git diff --check main
 The contract verification command requires the already released FND-01 package
 and its pinned dependencies. This session used an existing compatible Python
 3.12.14 environment read-only; exact dependency versions are recorded in the
-verification receipt. Domain tests, CLI and clean export use Python 3.14.7 and
+[verification receipt](verification.json). Domain tests, CLI and clean export use Python 3.14.7 and
 the standard library. No environment or dependency was installed or changed.
 The clean-export check runs in Python isolated mode with networking disabled,
 imports this package from the exported tree, runs tests/CLI and replays all
 main decisions without Git or a provider. It is not a fresh wheel installation.
+The retained [clean-export receipt](clean-export.json) records all 13 passing
+tests, 270 replayed episodes and 25,920 replayed decisions with network disabled.
 
 Storage Guard measured 17.7 GiB free against the 30.1 GiB reserve-plus-estimate
 preflight. No large worktree, dependency environment, build, database or physical

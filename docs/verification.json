@@ -2,6 +2,13 @@
   "status": "PASS",
   "command": "PYTHONPATH=src:../research-contracts/src python experiments/verify.py",
   "mode": "Existing read-only Python 3.12.14 environment; public FND-01 API; no install",
+  "dependencies": {
+    "jsonschema": "4.24.0",
+    "referencing": "0.30.2",
+    "attrs": "23.1.0",
+    "rpds-py": "0.30.0",
+    "jsonschema-specifications": "2023.7.1"
+  },
   "checks": {
     "decision_exchanges": 25920,
     "fallbacks": 193,

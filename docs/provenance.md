@@ -6,6 +6,11 @@ retain their original bytes and historical proposed status. Implementation was
 authorized after that package was written; its original statement that it
 created no repositories describes the specification delivery, not this work.
 
+[Source checksums](source-checksums.json) bind the original ZIP and each copied
+document byte for byte, and identify the unchanged local FND-01 release. Links
+inside historical snapshots retain the original ZIP's layout; current navigation
+starts at this repository's README.
+
 FND-01 already existed as a clean local release when this work began. The
 execution plan recommends the classical EN-03 energy slice next. No other
 portfolio project is implemented here. FND-02 is required only for optional

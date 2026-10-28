@@ -54,7 +54,7 @@ vintage/persistence forecasts, includes a horizon sweep and injected-fault arm,
 and retains every run including failures. All data are independently seeded
 synthetic site-day blocks, not measurements from real sites.
 
-[FND-01](../research-contracts/README.md) owns the portable evidence contracts.
+The [pinned FND-01 release](docs/source-checksums.json) owns the portable evidence contracts.
 Domain execution uses the standard library; contract export/verification uses
 the separately released `research-contracts==0.1.0` package and its pinned
 validator dependencies. In this workspace, add `../research-contracts/src` to
