@@ -66,4 +66,3 @@ this simulator nor the archived FND-01 exchanges permit physical actuation.
 No export is attributed to renewable generation: storage-origin accounting is
 absent and all export is plain electricity. No reduction in emissions, grid
 operational adequacy, aircraft suitability or production readiness is inferred.
-

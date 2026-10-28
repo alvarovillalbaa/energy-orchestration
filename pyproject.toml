@@ -18,4 +18,3 @@ energy-orchestration = "energy_orchestration.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
-

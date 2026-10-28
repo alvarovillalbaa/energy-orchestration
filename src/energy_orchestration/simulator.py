@@ -99,4 +99,3 @@ class Simulator:
                            e["metrics"]["unmet_critical_kwh"] + e["metrics"]["unmet_other_kwh"] > 1e-9
                            for e in self.ledger)})
         return totals
-

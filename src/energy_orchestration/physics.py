@@ -121,4 +121,3 @@ def candidates(frame, state, *, final=False):
         if not validate(frame, state, action, final=final):
             result.append(action)
     return tuple(result)
-

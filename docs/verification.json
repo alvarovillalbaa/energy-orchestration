@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "command": "PYTHONPATH=src:../research-contracts/src python experiments/verify.py",
+  "mode": "Existing read-only Python 3.12.14 environment; public FND-01 API; no install",
+  "checks": {
+    "decision_exchanges": 25920,
+    "fallbacks": 193,
+    "registered_fault_fallbacks": 180,
+    "replayed_decisions": 25920,
+    "replayed_runs": 270,
+    "result_envelopes": 9,
+    "trace_events": 77953
+  },
+  "scope": "Every main trajectory replayed; every archived request, response and trace metadata validated; linked bundle per run; all result envelopes; file, original-source and computational-content hashes; counts, terminal inventory, balance residuals and oracle bounds.",
+  "limitations": "Post-run archives only; synthetic physics and interchange evidence, not empirical validation, provider execution, physical control or CI."
+}

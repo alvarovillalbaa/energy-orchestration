@@ -1,2 +1,3 @@
 docs/specs/*.md -whitespace
+data/frozen/* -whitespace
 

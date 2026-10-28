@@ -32,4 +32,3 @@ def main():
                else args.record.read_bytes())
     print(json.dumps(replay(json.loads(content)), sort_keys=True))
     return 0
-

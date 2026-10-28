@@ -36,4 +36,3 @@ seeded blocks, not empirical confidence about buildings or microgrids. The
 policy x forecast interaction and horizon/latency sweeps are exploratory.
 The fixed execution order and bounded shared caches make latency descriptive;
 it is not a controlled speed benchmark or a real-time guarantee.
-

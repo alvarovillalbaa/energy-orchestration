@@ -70,4 +70,3 @@ unidentified. Mocks inject deterministic faults at the proposal boundary; they
 do not represent an evaluated hosted model or prove remote cancellation.
 Thermal loads, empirical storage models, network dynamics, demand charges and
 physical actuation are extensions. No redistribution license is assigned.
-

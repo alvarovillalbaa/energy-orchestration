@@ -109,4 +109,3 @@ def scenario_from_dict(data):
                     tuple(Frame(**f) for f in data["actual"]),
                     tuple(Frame(**f) for f in data["forecast"]),
                     data["issued_at"], data["regime"])
-

@@ -81,4 +81,3 @@ def optimize(observation, *, mode="vintage", horizon=96, robust=False, frames=No
     if action is None:
         raise ValueError("optimization infeasible")
     return action
-

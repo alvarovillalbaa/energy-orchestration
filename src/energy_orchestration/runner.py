@@ -100,4 +100,3 @@ def replay(record):
         else:
             raise ValueError("archived failure did not recur")
     return {"decisions": sim.index, "failed": record["failure"] is not None}
-

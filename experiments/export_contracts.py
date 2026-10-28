@@ -37,7 +37,7 @@ def export():
     if (ROOT / "data/experiment.json").exists():
         raise ValueError("retain original exported evidence; use a new release destination")
     study = load(ROOT / "reports/main.json")
-    protocol = load(ROOT / "experiments/protocol.json")
+    protocol = load(ROOT / "data/frozen/protocol.json")
     revision = study["code_revision"]
     scenarios = {}
     for row in study["runs"]:
@@ -69,8 +69,8 @@ def export():
                      "configuration_ref": path, "configuration_sha256": sha(ROOT / path), "budget": budget(192000)})
     experiment = {"schema_version": "0.1.0", "experiment_id": protocol["protocol_id"], "project_id": "EN-03",
                   "study_stage": "confirmatory", "protocol_id": protocol["protocol_id"],
-                  "protocol_sha256": sha(ROOT / "experiments/protocol.json"), "code_revision": revision,
-                  "dependency_lock_sha256": sha(ROOT / "pyproject.toml"),
+                  "protocol_sha256": sha(ROOT / "data/frozen/protocol.json"), "code_revision": revision,
+                  "dependency_lock_sha256": sha(ROOT / "data/frozen/dependency-lock.toml"),
                   "input_artifacts": [ref("data/scenarios.json.gz", "en03-scenarios")],
                   "input_manifests": [ref("data/scenarios.artifact.json", "en03-scenarios-envelope", "manifest"),
                                       ref("data/dataset.json", "en03-dataset-envelope", "manifest")],
@@ -148,4 +148,3 @@ def export():
 
 if __name__ == "__main__":
     export()
-

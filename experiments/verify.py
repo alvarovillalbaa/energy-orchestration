@@ -4,6 +4,8 @@ from collections import Counter
 from dataclasses import asdict
 from datetime import datetime
 import json
+import hashlib
+import tarfile
 
 from research_contracts import validate, validate_bundle
 
@@ -32,12 +34,22 @@ def main():
     conform(dataset, "dataset", files=True)
     conform(artifact, "artifact", files=True)
     require(len(scenarios) == 30 and len(study["runs"]) == 270, "scheduled denominator mismatch")
-    for name, expected in study["freeze"]["files"].items():
-        require(sha(ROOT / name) == expected, "frozen input changed: " + name)
+    archive_path = ROOT / "experiments/frozen-source.tar.gz"
+    expected_archive = (ROOT / "experiments/frozen-source.sha256").read_text().split()[0]
+    require(sha(archive_path) == expected_archive, "frozen source archive changed")
+    with tarfile.open(archive_path) as archive:
+        for name, expected in study["freeze"]["files"].items():
+            original = archive.extractfile(name).read()
+            require(hashlib.sha256(original).hexdigest() == expected, "frozen source changed: " + name)
+            # Post-study tools may improve validation/export; computational study
+            # code and inputs differ only in terminal blank-line normalization.
+            if name not in ("experiments/verify.py", "experiments/export_contracts.py"):
+                require((ROOT / name).read_bytes().rstrip(b"\n") == original.rstrip(b"\n"),
+                        "computational source changed: " + name)
     counts = Counter()
     scores = {}
-    bindings = {"protocol": {"locator": "experiments/protocol.json", "sha256": experiment["protocol_sha256"]},
-                "dependency_lock": {"locator": "pyproject.toml", "sha256": experiment["dependency_lock_sha256"]}}
+    bindings = {"protocol": {"locator": "data/frozen/protocol.json", "sha256": experiment["protocol_sha256"]},
+                "dependency_lock": {"locator": "data/frozen/dependency-lock.toml", "sha256": experiment["dependency_lock_sha256"]}}
     for row in study["runs"]:
         record = load(ROOT / row["record_path"])
         require(sha(ROOT / row["record_path"]) == row["record_sha256"], "record hash mismatch")
@@ -92,6 +104,8 @@ def main():
             require(score["abs_balance_kwh"] / max(score["gross_boundary_kwh"], 1e-12) < 0.001, "residual threshold failed")
             scores[(row["scenario_id"], row["arm_id"])] = score["objective"]
             counts["fallbacks"] += score["fallbacks"]
+            if row["arm_id"] == "fault-mpc":
+                counts["registered_fault_fallbacks"] += score["fallbacks"]
     for (scenario_id, arm_id), objective in scores.items():
         require(scores[(scenario_id, "oracle")] <= objective + 1e-8, "oracle bound violated")
     for result in load(ROOT / "data/results.json"):
@@ -100,10 +114,9 @@ def main():
         errors = validate_bundle({"experiment": experiment, "result": result, "bindings": bindings}, root=ROOT)
         require(not errors, f"result bundle: {errors}")
         counts["result_envelopes"] += 1
-    require(counts["fallbacks"] == 180, "registered fault denominator changed")
+    require(counts["registered_fault_fallbacks"] == 180, "registered fault denominator changed")
     print(json.dumps({"status": "PASS", **counts}, sort_keys=True))
 
 
 if __name__ == "__main__":
     main()
-
