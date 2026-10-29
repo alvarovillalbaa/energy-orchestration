@@ -1,0 +1,1 @@
+{"arm_id":"fault-mpc","deadline_ms":2000,"faults":{"12":"invalid_numeric","24":"timeout","36":"missing_telemetry","48":"optimizer_failure","60":"invalid_json","72":"late_response"},"forecast":"vintage","horizon":96,"policy":"mpc"}

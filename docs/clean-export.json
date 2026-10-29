@@ -1,0 +1,18 @@
+{
+  "demo_decisions": 8,
+  "executable": "/opt/homebrew/opt/python@3.14/bin/python3.14",
+  "mode": "gitless isolated source export; standard library only; no install",
+  "network": "disabled",
+  "package_import": "export/src/energy_orchestration/__init__.py",
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "replay": {
+    "decisions": 25920,
+    "failed_runs": 0,
+    "runs": 270,
+    "status": "PASS"
+  },
+  "source_revision": "6ef09668f5931b762a8c71caaa33dff70c9466c9",
+  "source_tar_sha256": "0248d2e03101a568db3d7914aaf7cbecead1564843bd5c4dd3dd9477e91b7303",
+  "status": "PASS",
+  "tests": 13
+}
