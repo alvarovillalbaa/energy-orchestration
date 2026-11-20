@@ -1,5 +1,9 @@
 # energy-orchestration
 
+<!-- project-family:start -->
+> **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Energy
+<!-- project-family:end -->
+
 EN-03 v0.1.0: a local, synthetic microgrid dispatch benchmark. It compares a
 transparent rule, exact finite-state rolling optimization, rectangular-robust
 MPC and a perfect-future research bound. No credentials, service, database or
