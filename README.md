@@ -4,6 +4,10 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Energy
 <!-- project-family:end -->
 
+## Field studies
+
+- [EN-03 · Supply diversity and storage under matched demand](studies/EN-03/README.md)
+
 Last updated: 2026-12-04
 
 EN-03 v0.1.0: a local, synthetic microgrid dispatch benchmark. It compares a
