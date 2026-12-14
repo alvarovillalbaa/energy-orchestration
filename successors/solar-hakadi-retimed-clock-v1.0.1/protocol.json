@@ -1,0 +1,9 @@
+{
+  "study": "en03/solar-hakadi-retimed-clock/1.0.1",
+  "storage_study": "en02/hakadi-charge-2c-retimed-clock/1.1.0",
+  "storage_verification_sha256": "99ee675705e6c6c07691afd8397730002b00fd61c3db7c439167ffccca1ea145",
+  "prior_verification_sha256": "edf796dbac4407176f3b258342760c1dc2e5654e75304e9ac003d2552c3e4c79",
+  "helper_sha256": "11535214b8e6f387bd3a523b91618c441d825b7dbdecaa78d1623223a0eeef0d",
+  "shared_fractions": ["1/4", "1/2", "3/4", "1"],
+  "acceptance": "Require 8 cap-fraction cases, 3 continuous bands, unchanged dispatch stock and reserve, isolated JSON-only replay, audit and wrong-pin rejection. Retain the unresolved direct 25 percent searches."
+}
