@@ -1,0 +1,29 @@
+{
+  "rejections": [
+    {
+      "input": "2026-01-01T00:00:00+00:60",
+      "reason": "timestamp offset hour/minute outside 00..23/00..59",
+      "version_1_0_0_result": "2025-12-31T23:00:00+00:00",
+      "version_1_0_1_status": "rejected"
+    },
+    {
+      "input": "2026-01-01T00:00:00+01:99",
+      "reason": "timestamp offset hour/minute outside 00..23/00..59",
+      "version_1_0_0_result": "2025-12-31T21:21:00+00:00",
+      "version_1_0_1_status": "rejected"
+    },
+    {
+      "input": "2026-01-01T00:00:00-00:60",
+      "reason": "timestamp offset hour/minute outside 00..23/00..59",
+      "version_1_0_0_result": "2026-01-01T01:00:00+00:00",
+      "version_1_0_1_status": "rejected"
+    }
+  ],
+  "schema_version": "en03-causal-time/1.0.1",
+  "valid_instants": {
+    "2026-01-01T00:00:00+00:59": "2025-12-31T23:01:00.000000Z",
+    "2026-01-01T00:00:00+23:59": "2025-12-31T00:01:00.000000Z",
+    "2026-01-01T00:00:00-00:00": "2026-01-01T00:00:00.000000Z",
+    "2026-01-01T00:00:00-00:59": "2026-01-01T00:59:00.000000Z"
+  }
+}

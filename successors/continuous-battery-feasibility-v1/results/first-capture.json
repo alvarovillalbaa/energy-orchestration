@@ -1,0 +1,34 @@
+{
+  "command": [
+    "python3.12",
+    "-B",
+    "successors/continuous-battery-feasibility-v1/study.py",
+    "run",
+    "--admission",
+    "../demand-flexibility/successors/thermal-transition-admission-v1/results/admission.json",
+    "--prior-study",
+    "successors/joint-thermal-dispatch-v1/results/study.json",
+    "--seal",
+    "successors/joint-thermal-dispatch-v1/input-seal.json",
+    "--seal-sha256",
+    "3355880868f03baed70cca2d52287540080bd32f7e20eea4d783f3fc85b32898",
+    "--decision-time",
+    "2026-01-01T00:00:00Z",
+    "--out",
+    "successors/continuous-battery-feasibility-v1/results/study.json"
+  ],
+  "elapsed_seconds_metadata_only": 1.1917402090039104,
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "exit_code": 0,
+  "first_result_absent_before_run": true,
+  "new_environments": 0,
+  "registered_main_attempt": 1,
+  "source_files_copied": 0,
+  "source_freeze_sha256": "a993b6bade313de408c3fcf81eb512c6297fb1c430629cd5555db84ff93f572d",
+  "started_at": "2026-11-17T00:33:53.283664+00:00",
+  "stderr": "",
+  "stdout": "{\"error_conditions\": 0, \"feasible_conditions\": 5, \"infeasible_conditions\": 1, \"processed_conditions\": 6, \"run_id\": \"59aa80c481800b214cf8db9ede1566b2488f0203e6be9008710df58894262446\"}\n",
+  "working_directory": "energy-orchestration"
+}

@@ -1,0 +1,9 @@
+{
+  "accepted_quarters_checked": 8729,
+  "freeze_sha256": "4bb2547f11fe96e9ce4068872f1b2766dfd24d8930ede63a2b5416025027d79f",
+  "grid_budget_optima": 2025,
+  "native_value_steps": 34992000,
+  "projected_rows_checked": 794880,
+  "status": "PASS",
+  "study_sha256": "3db0e4bcb2ab746b1de245c793da2fa4054b46a5edc8665f302e68c1c7b8e53a"
+}

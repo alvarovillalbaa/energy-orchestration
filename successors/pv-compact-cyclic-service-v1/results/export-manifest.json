@@ -1,0 +1,43 @@
+{
+  "audit_runtime": "3.12.14",
+  "byte_identical_replay": true,
+  "denial_probes": [
+    "socket creation",
+    "DNS",
+    "original workspace read",
+    "write",
+    "directory creation"
+  ],
+  "duplicated_payload_bytes": 0,
+  "file_count": 13,
+  "gitless": true,
+  "independent_audit": true,
+  "logical_bytes": 817163,
+  "method": "Same-volume hard links under a write-denying Python audit hook",
+  "producer_files": [
+    "solar-capture/successors/pv-compact-dispatch-exchange-v1/quarters.json"
+  ],
+  "replay_runtime": "3.11.16",
+  "source_and_staged_sha256_verified": true,
+  "status": "PASS",
+  "tamper_refusals": [
+    "wrong freeze pin",
+    "wrong study pin",
+    "changed EN-01 payload"
+  ],
+  "workspace_relative_files_sha256": {
+    "energy-orchestration/successors/pv-compact-cyclic-service-v1/README.md": "6d7c48034647a6e609464c5d2894b64677073eb1b5b03b47afe27c9ac86b0b4f",
+    "energy-orchestration/successors/pv-compact-cyclic-service-v1/audit_compact.py": "9f174971a4d920c64083393915c6a19768826e2def8934f3584b692a955fc0cb",
+    "energy-orchestration/successors/pv-compact-cyclic-service-v1/compact.py": "472c8badf900c198c6b2bad6c45d8fdaef50dec6ee4ca656973c55d7c05c5717",
+    "energy-orchestration/successors/pv-compact-cyclic-service-v1/freeze.json": "69253de15231b56d8c8bea7a8a69ff3b4a4629c6d056752e65c63e53bbf53697",
+    "energy-orchestration/successors/pv-compact-cyclic-service-v1/protocol.json": "e723a27c1b6afb76ede47c6f528d86541fe8262965086946af2377627598c2d3",
+    "energy-orchestration/successors/pv-compact-cyclic-service-v1/results/first-attempt.json": "24a39ba7cd4b70d28fd760ecccb88a98ec039376282ccec8b350a59c3fca2d47",
+    "energy-orchestration/successors/pv-compact-cyclic-service-v1/results/study.json": "4c90f24204f3068da36e9216f008b463cced64621b2bd6ed1b9100938abc07de",
+    "energy-orchestration/successors/pv-compact-cyclic-service-v1/run_compact.py": "67beebef6e13a089b148cb10bd3292f8023f7e6036fd6547833664051bcae9f3",
+    "energy-orchestration/successors/pv-compact-cyclic-service-v1/tests/test_compact.py": "b75dc4021fa76cfd63a24536f263490997e188ffb04e41525e388617211d635a",
+    "energy-orchestration/successors/pv-cyclic-resolution-v1/cyclic.py": "f4995af6ab2f0720be142342c86285eee6fd5d92a21f6e0e4cbf72122d32fb28",
+    "energy-orchestration/successors/pv-cyclic-resolution-v1/protocol.json": "6140edb3f9f46b795b5d9aa86f6899418701b737ae9a92ef613ebb8abc3ae36b",
+    "energy-orchestration/successors/pv-summary-bounds-v1/robust.py": "54add28f29c617bcc7e457ac60ac643389681de78190f492e7f4fa211cd801bf",
+    "solar-capture/successors/pv-compact-dispatch-exchange-v1/quarters.json": "cd30ec9caeedb6571001b8c3128feeb81f4781b0eb0b4d5ec4101cbf85d09113"
+  }
+}

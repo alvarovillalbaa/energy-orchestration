@@ -1,0 +1,17 @@
+{
+  "conditional_polygon_checks": 374607,
+  "counts": {
+    "conditional_solves": 2,
+    "exact_threshold_hours": 24,
+    "hours_without_alert_value": 1,
+    "positive_anchor_hours": 24,
+    "report_hours": 25
+  },
+  "forward_polygon_checks": 153920,
+  "freeze_sha256": "29ba9d5254a7eac3866f8d45c2aea426bd017bd09e4e92f0413d0e7c5007d9b8",
+  "independent_carried_state_minima": 25,
+  "physical_validation": false,
+  "quarter_transform_checks": 7184,
+  "status": "PASS",
+  "terminal_polygon_checks": 126
+}

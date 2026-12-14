@@ -1,0 +1,2052 @@
+{
+  "charge_AC_W": "809290368017/798000000",
+  "charge_window_ms": 10000,
+  "discharge_AC_W": "1015",
+  "fixed_stock_AC_Wh": "814529999/15000000",
+  "freeze_sha256": "911a64d36f17288f7f85902353ebaefabf21e2846e5f40fd53b86a64484d5bb9",
+  "rows": [
+    {
+      "archive_charge_window_AC_equivalent_W": "13000407/10000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "60344354889/1000000000",
+      "discharge_AC_lower_W": "10150108731/10000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3701000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "13000407/10000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "5956186257/100000000",
+      "discharge_AC_lower_W": "507607950339/500000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3702000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "13000407/10000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "59407177977/1000000000",
+      "discharge_AC_lower_W": "10150108731/10000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3702000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "13000407/10000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "114596360361/2000000000",
+      "discharge_AC_lower_W": "507607950339/500000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3704000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "13000407/10000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "109945405647/2000000000",
+      "discharge_AC_lower_W": "10150108731/10000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3706000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "13000407/10000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "11674552491/200000000",
+      "discharge_AC_lower_W": "40645183131/40000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3705000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "13000407/10000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "5790604491/100000000",
+      "discharge_AC_lower_W": "1015950033/1000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3705000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "13000407/10000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "28900190529/500000000",
+      "discharge_AC_lower_W": "406355344353/400000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3705000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "13000407/10000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "113808194451/2000000000",
+      "discharge_AC_lower_W": "10154528307/10000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3705000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "32810551/25000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "91123610571/1250000000",
+      "discharge_AC_lower_W": "3174755067/3125000",
+      "discharge_profile_source_count": 106,
+      "dispatch_minimum_strings_interval": [
+        105,
+        106
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 106,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3675000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "13000407/10000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "110807633097/2000000000",
+      "discharge_AC_lower_W": "8139201651/8000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3710000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "13000407/10000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "110494029177/2000000000",
+      "discharge_AC_lower_W": "2034662301/2000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3710000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "13000407/10000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "109945405647/2000000000",
+      "discharge_AC_lower_W": "20346070563/20000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3710000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "13000407/10000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "108604671021/2000000000",
+      "discharge_AC_lower_W": "2033636928561/2000000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3710000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "32810551/25000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "349809763077/5000000000",
+      "discharge_AC_lower_W": "5086516272579/5000000000",
+      "discharge_profile_source_count": 106,
+      "dispatch_minimum_strings_interval": [
+        105,
+        106
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 106,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3680000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "25381747/25000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "114758388567/1000000000",
+      "discharge_AC_lower_W": "23225251509/15625000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        82,
+        82
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 82,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3446000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "25381747/25000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "285701163993/2500000000",
+      "discharge_AC_lower_W": "7433487820467/5000000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        82,
+        82
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 82,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3447000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "25381747/25000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "114073634529/1000000000",
+      "discharge_AC_lower_W": "23225251509/15625000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        82,
+        82
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 82,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3447000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "25381747/25000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "5622374403/50000000",
+      "discharge_AC_lower_W": "7433487820467/5000000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        82,
+        82
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 82,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3449000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "25381747/25000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "138320811981/1250000000",
+      "discharge_AC_lower_W": "23225251509/15625000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        82,
+        82
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 82,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3451000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "25381747/25000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "565637693013/5000000000",
+      "discharge_AC_lower_W": "46504843803/31250000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        82,
+        82
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 82,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "25381747/25000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "282402070047/2500000000",
+      "discharge_AC_lower_W": "232500917403/156250000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        82,
+        82
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 82,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "25381747/25000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "281976280209/2500000000",
+      "discharge_AC_lower_W": "371919200697/250000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        82,
+        82
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 82,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "25381747/25000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "112096198953/1000000000",
+      "discharge_AC_lower_W": "743523224841/500000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        82,
+        82
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 82,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "25381747/25000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "272608912629/2500000000",
+      "discharge_AC_lower_W": "46504843803/31250000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        82,
+        82
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 82,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3455000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "25381747/25000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "565637693013/5000000000",
+      "discharge_AC_lower_W": "46504843803/31250000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        82,
+        82
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 82,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "25381747/25000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "282402070047/2500000000",
+      "discharge_AC_lower_W": "232500917403/156250000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        82,
+        82
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 82,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "25381747/25000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "281976280209/2500000000",
+      "discharge_AC_lower_W": "371919200697/250000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        82,
+        82
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 82,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "25381747/25000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "112096198953/1000000000",
+      "discharge_AC_lower_W": "743523224841/500000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        82,
+        82
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 82,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "25381747/25000",
+      "charge_cap_ticks": 40227,
+      "charge_minimum_strings": 82,
+      "deliverable_stock_lower_Wh": "133956913923/1250000000",
+      "discharge_AC_lower_W": "186282138267/125000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        82,
+        82
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 82,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3460000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "60344354889/1000000000",
+      "discharge_AC_lower_W": "10150108731/10000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3701000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "5956186257/100000000",
+      "discharge_AC_lower_W": "507607950339/500000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3702000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "59407177977/1000000000",
+      "discharge_AC_lower_W": "10150108731/10000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3702000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "114596360361/2000000000",
+      "discharge_AC_lower_W": "507607950339/500000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3704000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "109945405647/2000000000",
+      "discharge_AC_lower_W": "10150108731/10000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3706000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "11674552491/200000000",
+      "discharge_AC_lower_W": "40645183131/40000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3705000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "5790604491/100000000",
+      "discharge_AC_lower_W": "1015950033/1000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3705000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "28900190529/500000000",
+      "discharge_AC_lower_W": "406355344353/400000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3705000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "113808194451/2000000000",
+      "discharge_AC_lower_W": "10154528307/10000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3705000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "120202993/90000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "91123610571/1250000000",
+      "discharge_AC_lower_W": "3174755067/3125000",
+      "discharge_profile_source_count": 106,
+      "dispatch_minimum_strings_interval": [
+        105,
+        106
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 106,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3675000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "110807633097/2000000000",
+      "discharge_AC_lower_W": "8139201651/8000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3710000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "110494029177/2000000000",
+      "discharge_AC_lower_W": "2034662301/2000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3710000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "109945405647/2000000000",
+      "discharge_AC_lower_W": "20346070563/20000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3710000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "108604671021/2000000000",
+      "discharge_AC_lower_W": "2033636928561/2000000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3710000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "120202993/90000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "349809763077/5000000000",
+      "discharge_AC_lower_W": "5086516272579/5000000000",
+      "discharge_profile_source_count": 106,
+      "dispatch_minimum_strings_interval": [
+        105,
+        106
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 106,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3680000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "226717792047/2000000000",
+      "discharge_AC_lower_W": "45884033469/31250000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3446000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "564434006913/5000000000",
+      "discharge_AC_lower_W": "14685671059947/10000000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3447000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "225364985289/2000000000",
+      "discharge_AC_lower_W": "45884033469/31250000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3447000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "11107617723/100000000",
+      "discharge_AC_lower_W": "14685671059947/10000000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3449000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "273267945621/2500000000",
+      "discharge_AC_lower_W": "45884033469/31250000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3451000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "1117479344733/10000000000",
+      "discharge_AC_lower_W": "91875423123/62500000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "557916284727/5000000000",
+      "discharge_AC_lower_W": "459331080723/312500000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "557075090169/5000000000",
+      "discharge_AC_lower_W": "734767201377/500000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "221458344273/2000000000",
+      "discharge_AC_lower_W": "1468911736881/1000000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "538568827389/5000000000",
+      "discharge_AC_lower_W": "91875423123/62500000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3455000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "1117479344733/10000000000",
+      "discharge_AC_lower_W": "91875423123/62500000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "557916284727/5000000000",
+      "discharge_AC_lower_W": "459331080723/312500000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "557075090169/5000000000",
+      "discharge_AC_lower_W": "734767201377/500000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "221458344273/2000000000",
+      "discharge_AC_lower_W": "1468911736881/1000000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40650,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "264646586043/2500000000",
+      "discharge_AC_lower_W": "368020809747/250000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3460000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "60344354889/1000000000",
+      "discharge_AC_lower_W": "10150108731/10000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3701000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "5956186257/100000000",
+      "discharge_AC_lower_W": "507607950339/500000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3702000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "59407177977/1000000000",
+      "discharge_AC_lower_W": "10150108731/10000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3702000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "114596360361/2000000000",
+      "discharge_AC_lower_W": "507607950339/500000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3704000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "109945405647/2000000000",
+      "discharge_AC_lower_W": "10150108731/10000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3706000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "11674552491/200000000",
+      "discharge_AC_lower_W": "40645183131/40000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3705000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "5790604491/100000000",
+      "discharge_AC_lower_W": "1015950033/1000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3705000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "28900190529/500000000",
+      "discharge_AC_lower_W": "406355344353/400000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3705000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "113808194451/2000000000",
+      "discharge_AC_lower_W": "10154528307/10000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3705000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "120202993/90000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "91123610571/1250000000",
+      "discharge_AC_lower_W": "3174755067/3125000",
+      "discharge_profile_source_count": 106,
+      "dispatch_minimum_strings_interval": [
+        105,
+        106
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 106,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3675000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "110807633097/2000000000",
+      "discharge_AC_lower_W": "8139201651/8000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3710000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "110494029177/2000000000",
+      "discharge_AC_lower_W": "2034662301/2000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3710000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "109945405647/2000000000",
+      "discharge_AC_lower_W": "20346070563/20000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3710000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "15875867/12000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "108604671021/2000000000",
+      "discharge_AC_lower_W": "2033636928561/2000000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3710000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "120202993/90000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "349809763077/5000000000",
+      "discharge_AC_lower_W": "5086516272579/5000000000",
+      "discharge_profile_source_count": 106,
+      "dispatch_minimum_strings_interval": [
+        105,
+        106
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 106,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3680000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "226717792047/2000000000",
+      "discharge_AC_lower_W": "45884033469/31250000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3446000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "564434006913/5000000000",
+      "discharge_AC_lower_W": "14685671059947/10000000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3447000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "225364985289/2000000000",
+      "discharge_AC_lower_W": "45884033469/31250000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3447000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "11107617723/100000000",
+      "discharge_AC_lower_W": "14685671059947/10000000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3449000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "273267945621/2500000000",
+      "discharge_AC_lower_W": "45884033469/31250000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3451000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "1117479344733/10000000000",
+      "discharge_AC_lower_W": "91875423123/62500000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "557916284727/5000000000",
+      "discharge_AC_lower_W": "459331080723/312500000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "557075090169/5000000000",
+      "discharge_AC_lower_W": "734767201377/500000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "221458344273/2000000000",
+      "discharge_AC_lower_W": "1468911736881/1000000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "538568827389/5000000000",
+      "discharge_AC_lower_W": "91875423123/62500000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3455000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "1117479344733/10000000000",
+      "discharge_AC_lower_W": "91875423123/62500000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "557916284727/5000000000",
+      "discharge_AC_lower_W": "459331080723/312500000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "557075090169/5000000000",
+      "discharge_AC_lower_W": "734767201377/500000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "221458344273/2000000000",
+      "discharge_AC_lower_W": "1468911736881/1000000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "20411829/20000",
+      "charge_cap_ticks": 40704,
+      "charge_minimum_strings": 81,
+      "deliverable_stock_lower_Wh": "264646586043/2500000000",
+      "discharge_AC_lower_W": "368020809747/250000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        81,
+        81
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 81,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3460000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "79996091/60000",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "60344354889/1000000000",
+      "discharge_AC_lower_W": "10150108731/10000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3701000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "79996091/60000",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "5956186257/100000000",
+      "discharge_AC_lower_W": "507607950339/500000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3702000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "79996091/60000",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "59407177977/1000000000",
+      "discharge_AC_lower_W": "10150108731/10000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3702000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "79996091/60000",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "114596360361/2000000000",
+      "discharge_AC_lower_W": "507607950339/500000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3704000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "79996091/60000",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "109945405647/2000000000",
+      "discharge_AC_lower_W": "10150108731/10000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3706000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "79996091/60000",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "11674552491/200000000",
+      "discharge_AC_lower_W": "40645183131/40000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3705000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "79996091/60000",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "5790604491/100000000",
+      "discharge_AC_lower_W": "1015950033/1000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3705000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "79996091/60000",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "28900190529/500000000",
+      "discharge_AC_lower_W": "406355344353/400000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3705000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "79996091/60000",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "113808194451/2000000000",
+      "discharge_AC_lower_W": "10154528307/10000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3705000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "605684689/450000",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "91123610571/1250000000",
+      "discharge_AC_lower_W": "3174755067/3125000",
+      "discharge_profile_source_count": 106,
+      "dispatch_minimum_strings_interval": [
+        105,
+        106
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 106,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3675000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "79996091/60000",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "110807633097/2000000000",
+      "discharge_AC_lower_W": "8139201651/8000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3710000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "79996091/60000",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "110494029177/2000000000",
+      "discharge_AC_lower_W": "2034662301/2000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3710000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "79996091/60000",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "109945405647/2000000000",
+      "discharge_AC_lower_W": "20346070563/20000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3710000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "79996091/60000",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "108604671021/2000000000",
+      "discharge_AC_lower_W": "2033636928561/2000000000",
+      "discharge_profile_source_count": 105,
+      "dispatch_minimum_strings_interval": [
+        105,
+        105
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 105,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3710000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "605684689/450000",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "349809763077/5000000000",
+      "discharge_AC_lower_W": "5086516272579/5000000000",
+      "discharge_profile_source_count": 106,
+      "dispatch_minimum_strings_interval": [
+        105,
+        106
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 106,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3680000,
+      "rate_C": "1"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "11428013/11250",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "2798985087/25000000",
+      "discharge_AC_lower_W": "566469549/390625",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        80,
+        80
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 80,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3446000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "11428013/11250",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "6968321073/62500000",
+      "discharge_AC_lower_W": "181304580987/125000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        80,
+        80
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 80,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3447000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "11428013/11250",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "2782283769/25000000",
+      "discharge_AC_lower_W": "566469549/390625",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        80,
+        80
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 80,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3447000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "11428013/11250",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "137131083/1250000",
+      "discharge_AC_lower_W": "181304580987/125000000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        80,
+        80
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 80,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3449000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "11428013/11250",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "3373678341/31250000",
+      "discharge_AC_lower_W": "566469549/390625",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        80,
+        80
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 80,
+      "grid_mV": 1,
+      "programmed_cutoff_uV": 3451000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "11428013/11250",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "13796041293/125000000",
+      "discharge_AC_lower_W": "1134264483/781250",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        80,
+        80
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 80,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "11428013/11250",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "6887855367/62500000",
+      "discharge_AC_lower_W": "5670754083/3906250",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        80,
+        80
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 80,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "11428013/11250",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "6877470249/62500000",
+      "discharge_AC_lower_W": "9071200017/6250000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        80,
+        80
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 80,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "11428013/11250",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "2734053633/25000000",
+      "discharge_AC_lower_W": "18134712801/12500000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        80,
+        80
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 80,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "11428013/11250",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "6648997869/62500000",
+      "discharge_AC_lower_W": "1134264483/781250",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        80,
+        80
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 80,
+      "grid_mV": 5,
+      "programmed_cutoff_uV": 3455000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "11428013/11250",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "13796041293/125000000",
+      "discharge_AC_lower_W": "1134264483/781250",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        80,
+        80
+      ],
+      "extra_halfwidth_uV": 0,
+      "fixed_stock_minimum_strings": 80,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "11428013/11250",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "6887855367/62500000",
+      "discharge_AC_lower_W": "5670754083/3906250",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        80,
+        80
+      ],
+      "extra_halfwidth_uV": 500,
+      "fixed_stock_minimum_strings": 80,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "11428013/11250",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "6877470249/62500000",
+      "discharge_AC_lower_W": "9071200017/6250000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        80,
+        80
+      ],
+      "extra_halfwidth_uV": 1000,
+      "fixed_stock_minimum_strings": 80,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "11428013/11250",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "2734053633/25000000",
+      "discharge_AC_lower_W": "18134712801/12500000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        80,
+        80
+      ],
+      "extra_halfwidth_uV": 2500,
+      "fixed_stock_minimum_strings": 80,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2"
+    },
+    {
+      "archive_charge_window_AC_equivalent_W": "11428013/11250",
+      "charge_cap_ticks": 41000,
+      "charge_minimum_strings": 80,
+      "deliverable_stock_lower_Wh": "3267241803/31250000",
+      "discharge_AC_lower_W": "4543466787/3125000",
+      "discharge_profile_source_count": 56,
+      "dispatch_minimum_strings_interval": [
+        80,
+        80
+      ],
+      "extra_halfwidth_uV": 5000,
+      "fixed_stock_minimum_strings": 80,
+      "grid_mV": 10,
+      "programmed_cutoff_uV": 3460000,
+      "rate_C": "2"
+    }
+  ],
+  "runs": 100,
+  "study": "en03/solar-hakadi-bidirectional/1.0.0",
+  "voltage_tick_V": "1/10000"
+}

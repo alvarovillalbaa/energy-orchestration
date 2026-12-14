@@ -1,0 +1,18 @@
+{
+  "accepted_suffix_proofs_reused": true,
+  "continuous_and_lattice_root_checks": 700,
+  "counts": {
+    "attained_rows": 700,
+    "battery_domains": 2,
+    "frontier_rows": 1400,
+    "infeasible_support_rows": 700,
+    "registered_channels": 14,
+    "reveal_hours": 25
+  },
+  "exact_forward_polygon_support_checks": 153920,
+  "freeze_sha256": "0207d241063de115d934b4549f978fda46d52f8a3b129e0898f814c1fb2ba784",
+  "negative_roles_retained": 700,
+  "positive_alert_compositions": 650,
+  "shared_envelope_consolidation": true,
+  "status": "PASS"
+}
