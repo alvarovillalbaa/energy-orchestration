@@ -1,0 +1,162 @@
+{
+  "checker": {
+    "bytes": 37900,
+    "path": "docs/results/2026/11-17/check_joint_thermal_capture_v1.py",
+    "sha256": "6be1a37fe2f908863c01368a37425ae7090f14c5ee221c2a33232d49096b1ada"
+  },
+  "checks": {
+    "common_finite_graph_infeasible_rows": 4,
+    "contiguous_hourly_bound_windows": 7056,
+    "error_conditions": 0,
+    "exact_imported_power_objective": "PASS",
+    "executed_dispatch_slots": 1536,
+    "full_service_rows": 8,
+    "git_diff_check": "PASS",
+    "independent_scalar_comparisons": 92468,
+    "matched_stocks_midnight_and_fixed_coordinate_blocks": "PASS",
+    "native_bus_quarters": 1536,
+    "new_file_whitespace": "PASS",
+    "paired_energy_decomposition": "PASS",
+    "processed_rows": 12,
+    "raw_carried_thermal_hours": 384,
+    "refused_edges": 1660,
+    "retained_edges": 7056,
+    "scheduled_dispatch_slots": 2304,
+    "scheduled_rows": 12,
+    "source_parent_project_payload_evidence_units_and_canonical_seals": "PASS",
+    "unexecuted_slots_from_finite_infeasibility": 768,
+    "valid_edges": 5396
+  },
+  "command": [
+    "python3.12",
+    "docs/results/2026/11-17/check_joint_thermal_capture_v1.py",
+    "--graph-artifact",
+    "../thermal-efficiency/successors/thermal-transition-graph-v1/results/graph.json.artifact.json",
+    "--graph-artifact-sha256",
+    "0df0e55299f7811375c04c177f6e4d4fc2ac796646c51740b86286a80829cc11",
+    "--admission",
+    "../demand-flexibility/successors/thermal-transition-admission-v1/results/admission.json",
+    "--admission-sha256",
+    "934e7d074f9fa29bf32d0ba1d9c728e27f7173fbbc0d9050e04d964f1fd71ec2",
+    "--admission-artifact",
+    "../demand-flexibility/successors/thermal-transition-admission-v1/results/admission.json.artifact.json",
+    "--admission-artifact-sha256",
+    "b3d4911105a30e565cc76abca509ff1c7d5089b54c6f5cfd97bbff8d6d897958",
+    "--study",
+    "successors/joint-thermal-dispatch-v1/results/study.json",
+    "--study-sha256",
+    "280171031213d53cccff2e4e8bb1c01d8835dfd614dbc66628a7e89d5917edd5",
+    "--study-artifact",
+    "successors/joint-thermal-dispatch-v1/results/study.json.artifact.json",
+    "--study-artifact-sha256",
+    "1137add15f9919b02a0cb41f5456ca3ec6f07d7bbdddaebb8c1efc448676be90",
+    "--admission-seal",
+    "../demand-flexibility/successors/thermal-transition-admission-v1/input-seal.json",
+    "--dispatch-seal",
+    "successors/joint-thermal-dispatch-v1/input-seal.json",
+    "--receipt",
+    "docs/results/2026/11-17/joint-thermal-dispatch-v1-capture-independent-check.json"
+  ],
+  "development_only_checks_before_data_ready": [
+    "AST parse and --help; no capture data read",
+    "Small explicit bus/metric/COP/privateDecimal helper checks; no project imports or study execution",
+    "Audit.near helper generalized to its intended Decimal arguments before the first capture check, with no main/frozen source edit"
+  ],
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "new_environment_or_installation": false,
+    "python_version": "3.12.14"
+  },
+  "exit_code": 0,
+  "first_check_receipt": {
+    "bytes": 5259,
+    "path": "docs/results/2026/11-17/joint-thermal-dispatch-v1-capture-independent-check.json",
+    "sha256": "4d66fb7e71a5a68948586c621d9cd9c1fc839436ade6c73bedf7eefd1c112cac"
+  },
+  "first_result_preserved": {
+    "overwritten": false,
+    "path": "successors/joint-thermal-dispatch-v1/results/study.json",
+    "raw_sha256": "280171031213d53cccff2e4e8bb1c01d8835dfd614dbc66628a7e89d5917edd5",
+    "run_id": "87f8083486aabb1496bb0130ff80761bc3211a3b412b35d7479f337f19404db4"
+  },
+  "new_failures_in_checker_runs": 0,
+  "paired_captured_outcomes": [
+    {
+      "eligible": true,
+      "event_peak_reduction_kw": 0.0,
+      "grid_limit_kw": 4.0,
+      "import_reduction_kwh": 0.9373025418220169,
+      "native_cost_objective_reduction": 0.15452477574658374,
+      "scenario_id": "heating-mild"
+    },
+    {
+      "eligible": false,
+      "event_peak_reduction_kw": null,
+      "grid_limit_kw": 2.0,
+      "import_reduction_kwh": null,
+      "native_cost_objective_reduction": null,
+      "scenario_id": "heating-mild"
+    },
+    {
+      "eligible": true,
+      "event_peak_reduction_kw": 0.0,
+      "grid_limit_kw": 4.0,
+      "import_reduction_kwh": 0.0,
+      "native_cost_objective_reduction": 0.0,
+      "scenario_id": "heating-cold"
+    },
+    {
+      "eligible": false,
+      "event_peak_reduction_kw": null,
+      "grid_limit_kw": 2.0,
+      "import_reduction_kwh": null,
+      "native_cost_objective_reduction": null,
+      "scenario_id": "heating-cold"
+    },
+    {
+      "eligible": true,
+      "event_peak_reduction_kw": 0.0,
+      "grid_limit_kw": 4.0,
+      "import_reduction_kwh": 0.37915553172659966,
+      "native_cost_objective_reduction": 0.038935288707205196,
+      "scenario_id": "heating-warm"
+    },
+    {
+      "eligible": true,
+      "event_peak_reduction_kw": -0.40747747766280695,
+      "grid_limit_kw": 2.0,
+      "import_reduction_kwh": 0.3180552010245372,
+      "native_cost_objective_reduction": -0.07639675097703069,
+      "scenario_id": "heating-warm"
+    }
+  ],
+  "private_numeric_context": {
+    "Emax": 999999,
+    "Emin": -999999,
+    "clamp": 0,
+    "precision": 70,
+    "rounding": "ROUND_HALF_EVEN",
+    "traps": [
+      "InvalidOperation",
+      "DivisionByZero",
+      "Overflow"
+    ]
+  },
+  "proof_limits": [
+    "The checker independently recomputes selected battery/bus and carried thermal/zone accounting. It checks every graph identity/disposition but does not re-solve the global48h optimum or independently reconstruct unselected thermal-edge physics.",
+    "Necessary windows are optimistic constraints conditional on the declared fixed20C model. A passing bound establishes no feasibility, and a recorded finite-lattice refusal is not a physical impossibility claim.",
+    "Both arms share a complete feasible seed and identical full-service/stock constraints; weak joint dominance is theoretical. Positive gaps and secondary tradeoffs are exploratory reused-model outcomes, not new empirical confirmation.",
+    "Three FND envelopes receive explicit domain/source/parent/payload/evidence/units checks here. Full FND schema validation remains the existing separate read-only validator task.",
+    "No optimizer/EN04/EN05 imports, source copies, archive extraction, environment installation, physical operation or new measurements. Source/hash seals bind calculations, not provenance authenticity."
+  ],
+  "recorded_local_date": "2026-11-17",
+  "schema_version": "joint-thermal-capture-check-verification/1.0.0",
+  "status": "PASS_INDEPENDENT_CAPTURE_ACCOUNTING",
+  "temporary_resources": {
+    "archive_extractions": 0,
+    "live_process_handles": 0,
+    "new_environments": 0,
+    "source_files_copied": 0
+  },
+  "working_directory": "energy-orchestration owner root"
+}

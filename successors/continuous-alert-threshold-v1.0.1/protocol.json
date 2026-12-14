@@ -1,0 +1,30 @@
+{
+  "version": "en03/continuous-alert-threshold/1.0.1",
+  "question": "Does the strict gain threshold for two-sided alerts also hold in the continuous battery domain at every report hour?",
+  "registration": "Exploratory follow-up after exposure to the complete lattice result. Choose a single anchor from the common interior of all earlier first decreasing one-sided intervals before any two-sided continuous solve.",
+  "source_files_sha256": {
+    "successors/alert-false-positive-v1/freeze.json": "106eeb1674bee58af35799f83cc688079647385ffd6d597e6a59dcde9b27c8ab",
+    "successors/alert-false-positive-v1/protocol.json": "9fee2ae98a9aab34989b17a3a314bea31caeb5ae835246fca82a2381c295a2fa",
+    "successors/alert-false-positive-v1/results/study.json": "ed9368e860c898aa018d633615ddafcb61f079b071c2becddabc3bd2a63456bf",
+    "successors/alert-false-positive-v1/results/audit.json": "ed4cc3192fcc77c76f761447ef33edbd76051e0e02ed208e939ef2080fe956ff",
+    "docs/results/2026/11-25/alert-false-positive-verification.json": "f99ed5cf02f1c2a35075928f52f3e75feddd6c37b16fd4bab5d9a4867ed0cde7",
+    "successors/continuous-alert-threshold-v1/freeze.json": "950c3102a782e7442f26d253c25786bf6ab51137bee9fab1128234aa68ec6422",
+    "successors/continuous-alert-threshold-v1/results/first-attempt.json": "f1acd6096a765cbeaa98d49d6ae292b98a8660d85cdddaa6edb49be3d2ad8337",
+    "docs/results/2026/11-25/continuous-alert-threshold-first.json": "20f0593e2702bb973e96b23a37eeb927298e9b9330e7e18b42fe5d2437e601e4"
+  },
+  "anchor": {
+    "alpha": "3/10",
+    "beta": "1/5",
+    "effective_sensitivity": "1/8"
+  },
+  "hours": 25,
+  "grid_limit_kw": 4,
+  "conditional_posteriors": [
+    "3/5",
+    "7/15"
+  ],
+  "proof_rule": "If the supported two-report continuous optimum attains the scaled certifying-alert bound at the anchor, the same policy attains that bound for every false-positive rate and across the entire source affine segment containing the anchor. Use monotonicity beyond the segment for strict gain. Preserve a typed gap if this equality fails.",
+  "scope": "Same synthetic half-prior weather tree, hard service and terminal inventory, and weather reveal before dispatch at hour 24. One new binary likelihood pair evaluated at every report hour. Two conditional continuous Bellman solves with separate polygon verification. Keep absolute imports, fitted witnesses and all earlier outcomes. Physical and operating validation remain separate.",
+  "supersedes": "en03/continuous-alert-threshold/1.0.0",
+  "deviation": "Materialize the finite candidates passed to the inherited envelope API. The first frozen run stopped at len(generator) before solving either report posterior. The anchor, model, proof rule and outcome criteria remain unchanged."
+}

@@ -1,0 +1,52 @@
+{
+  "computational_source_SHA256": {
+    "README.md": "49104402f750f04926ab1c15efed33cc2d7b15fb56960c4dc7c914d8e1892107",
+    "input-contract.json": "2d83744cb548557defbb26908a1e5d3f126db6e99364c088f4364a42fd16466e",
+    "optimizer.py": "567a325d9f558781795fa1d33488adad2b4d5d7f6d2702e8a63b65aca7923e7a",
+    "protocol.json": "fdca0c8d758a03232a447f77bc41e2b52b31064454b36c100a40ed39c79a208c",
+    "study.py": "87159aa0b0aeab782e458b72c58a61aac94e11619183297b1a9d51c636bba060",
+    "tests/test_admission_gate.py": "4f5def71632224d7515ed9fbcb74bb16e20e2fbf14c4cca992049d39023ae171",
+    "tests/test_optimizer.py": "580fdb086487564402d7b69db758723af75755f76aeeae038399f7a217a7aa86",
+    "tests/test_study.py": "78759bceaee4a94113c5a4512937f7f2898a68adda48f633b1913b13df50013f"
+  },
+  "focused_tests": {
+    "Python3.11": {
+      "methods": 21,
+      "status": "PASS"
+    },
+    "Python3.12": {
+      "methods": 21,
+      "status": "PASS"
+    }
+  },
+  "independent_final_review": {
+    "path": "docs/results/2026/11-17/joint-thermal-dispatch-v1-final-independent-review.json",
+    "scope": "Full finalsource/read-onlyreview plus separate exhaustive checker and targeted regression verification; initial narrow review preserved separately.",
+    "sha256": "6e73be927cb7d0944d0b85db0931f1d8d59a7cf4868264ed286f121f52ba03e0"
+  },
+  "original_EN03_units": {
+    "source_changed": false,
+    "status": "PASS",
+    "tests": 13
+  },
+  "prefreeze_findings": [
+    "Common complete feasibility seed grants BOTHarms the same attainability; primary contrast is identical-import-energy objective, not arm-relative feasibility gain.",
+    "A source-zero-HP rational fixture did not exactly realize native floating-point auxiliary switching; replaced with a robust positive-heat manufactured fixture before any main protocol execution. Earlier hand predictions and correction retained in independent review.",
+    "Independent review found postexecution score/aggregation errors could discard a completed ledger. The scoring boundary now returns its full executed ledger on failure; regression passes.",
+    "Unexpected native fallback is recorded with actual action/rawproposal/rejections before refusal; no silent execution loss.",
+    "Replay now checks exact payload bytes plus domain/project/path/evidence/source/parent identity; five metadata mutations refuse.",
+    "Alltest/harnessfiles now included in sourceinventory; no test implicitly requires actual freezeabsence."
+  ],
+  "recorded_on_local": "2026-11-17 Europe/Madrid",
+  "paths_relative_to": "energy-orchestration repository root",
+  "registered_admission_present": false,
+  "registered_graph_present": false,
+  "registered_study_present": false,
+  "registration_boundary": "Unit fixtures and reused v1worlds are already exposed. Allthree computational sources/matrices must be sealed before producer first7056graph; downstream raw input seals are exclusive before their first admission/selection. No independent confirmation claim.",
+  "scope": "Pre-freeze development checkpoint only; no registered graph/admission/dispatch main outcomes yet.",
+  "source_export_gate": {
+    "path": "../docs/results/2026/11-17/joint-thermal-storage-gate.json",
+    "sha256": "5127de0938afcebce4df77b3e2da9e43d6c55b567e16cef98f8155f0867d2ffb",
+    "status": "NOT_RUN_STORAGE_GATE"
+  }
+}

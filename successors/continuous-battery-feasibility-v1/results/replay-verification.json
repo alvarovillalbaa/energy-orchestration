@@ -1,0 +1,48 @@
+{
+  "archive_extractions": 0,
+  "command_template": [
+    "python3.12",
+    "-B",
+    "successors/continuous-battery-feasibility-v1/study.py",
+    "replay",
+    "--admission",
+    "../demand-flexibility/successors/thermal-transition-admission-v1/results/admission.json",
+    "--prior-study",
+    "successors/joint-thermal-dispatch-v1/results/study.json",
+    "--seal",
+    "successors/joint-thermal-dispatch-v1/input-seal.json",
+    "--seal-sha256",
+    "3355880868f03baed70cca2d52287540080bd32f7e20eea4d783f3fc85b32898",
+    "--decision-time",
+    "2026-01-01T00:00:00Z",
+    "--out",
+    "successors/continuous-battery-feasibility-v1/results/study.json"
+  ],
+  "first_artifact_sha256": "def11a73d542e6abc79af093cd01b8cbfadc46774fb8b9e549823619cbcece1a",
+  "first_result_sha256": "6e1334bf5024004815a627594fd276ab7049aae70be74454a0cf47ff23f965ee",
+  "live_exec_process_handles": 0,
+  "new_environments": 0,
+  "recorded_at": "2026-11-17T00:35:56.322416+00:00",
+  "run_id": "59aa80c481800b214cf8db9ede1566b2488f0203e6be9008710df58894262446",
+  "runtimes": [
+    {
+      "exact_first_scientific_bytes": true,
+      "exit_code": 0,
+      "python": "3.12.14",
+      "tool_session_id": 39811
+    },
+    {
+      "exact_first_scientific_bytes": true,
+      "exit_code": 0,
+      "python": "3.11.16",
+      "tool_session_id": 96220
+    }
+  ],
+  "scope": "Read-only exact complete first scientific JSON bytes and explicit envelope domain/source/parent/evidence/units identities; not a fresh installation or copied source export.",
+  "source_copies": 0,
+  "source_freeze_sha256": "a993b6bade313de408c3fcf81eb512c6297fb1c430629cd5555db84ff93f572d",
+  "source_schedule_generation": "Frozen site data generated using Python3.12.14 only; replay consumes exact frozen schedules, not a cross-interpreter trigonometric generation claim.",
+  "status": "PASS_COMPLETE_FIRST_BYTE_REPLAY_BOTH_RUNTIMES",
+  "unchanged_dependencies": 9,
+  "unchanged_frozen_stage_files": 8
+}

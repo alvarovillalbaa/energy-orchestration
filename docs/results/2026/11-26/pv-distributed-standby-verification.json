@@ -1,0 +1,60 @@
+{
+  "study": "en03/pv-distributed-standby/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "c837e782993b383de3391bd0016b2f3d4be4d9b925f0d8f0615273eec319e014",
+  "source": {
+    "dataset_doi": "10.48726/6hayh-x0h25",
+    "producer_repository": "solar-capture",
+    "producer_projection_path": "successors/pv-ten-second-ramps-v1/power.csv.gz",
+    "producer_projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "midnight_receipt_sha256": "e0da86c834e488edbac21d9a64d2caa55e4df3de66d49c5615956fbeda3cc19e",
+    "admitted_days": 56,
+    "excluded_days": 6,
+    "native_seconds": 10,
+    "contiguous_run_lengths": [1, 2, 10, 43],
+    "deliverable_stock_capacity_Wh": 346.5,
+    "charge_to_deliverable_efficiency": "81/100"
+  },
+  "primary": {
+    "converter_W": 2100,
+    "summary": "mean_and_extrema",
+    "order": "chronological",
+    "maximum_original_targets_mW": {"distributed": 6, "end_of_day": 6},
+    "first_failing_rate_mW": 7,
+    "first_failing_day": "2023-07-13",
+    "minimum_reduction_basis_points_at_1_W": {"distributed": 24, "end_of_day": 50},
+    "untaken_AC_delivery_Wh_exact_at_1_W": {"distributed": "5426763/2000", "end_of_day": "1808921/320"},
+    "equal_standby_energy_per_day_Wh_at_1_W": 24,
+    "equal_measured_replay_total_standby_Wh_at_1_W": 1344,
+    "positive_rate_placement_pairs": {"distributed_requires_smaller_reduction": 17, "same_reduction": 7}
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "zero_loss_matches_pinned_baseline": true,
+    "independent_rate_cases": 64,
+    "minimum_reduction_predecessors_refuted": 62,
+    "zero_service_failures": 0,
+    "independent_milliwatt_frontiers": 2,
+    "independent_native_day_ledgers": 336,
+    "gitless_replay_python": "3.11.16",
+    "gitless_audit_python": "3.12.14",
+    "read_set_files": 110,
+    "read_set_logical_bytes": 9617875,
+    "read_set_manifest_sha256": "d7606709c4499a6b06f626ea72216ba44c75649968278d84966e4889ba77563f",
+    "source_and_staged_read_set_hashes_checked": true,
+    "denial_probes": ["socket creation", "DNS", "original workspace read", "file write", "directory creation"],
+    "byte_exact_replay_of_study_and_attempt": true,
+    "isolated_tamper_refusals": ["wrong freeze pin", "changed standby method", "changed midnight result", "changed first attempt", "false exact energy loss"],
+    "focused_unit_tests_per_python": 5,
+    "owner_unit_tests": 13,
+    "workspace_unit_tests": 18,
+    "owner_git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/pv-distributed-standby-v1/freeze.json": "c837e782993b383de3391bd0016b2f3d4be4d9b925f0d8f0615273eec319e014",
+    "successors/pv-distributed-standby-v1/results/first-attempt.json": "7e550e5b7a95b9c9480c852b241c23ae1c61a9918edb5e4c400d7f0ebcc8fee1",
+    "successors/pv-distributed-standby-v1/results/study.json": "b56d710480dd363f02e28e69db002aa55a4ccd691054d57b34eb591b914f1041",
+    "docs/results/2026/11-26/pv-distributed-standby-findings.md": "30c0260e6eca480d728bcc0817cfbeb2d5afb8b3900ce048094394eb53bbd98a"
+  },
+  "scope": "Read-only transfer of the pinned EN-01 PV projection. Equal modeled auxiliary draw on the deliverable-stock side, independent of the AC converter. Exact robustness over the frozen summary sets and order obligations. Measured standby, converter response, calendar losses across gaps and unseen dates remain open."
+}

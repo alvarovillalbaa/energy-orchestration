@@ -1,0 +1,18 @@
+{
+  "accepted_quarters_checked": 8729,
+  "battery_reserve_steps_checked": 23328000,
+  "grid_lower_certificates": {
+    "stock": 675
+  },
+  "grid_reserve_steps_checked": 11664000,
+  "minimum_battery_designs_checked": 1350,
+  "minimum_grid_caps_checked": 675,
+  "projected_rows_checked": 794880,
+  "status": "PASS",
+  "study_sha256": "3161827e6f10c575270df398cf2bf83db167e0654c53771f11ae683fa37f95d0",
+  "unchanged_prefix_certificates": {
+    "absolute_peak": 225,
+    "original": 225,
+    "same_hour_headroom": 225
+  }
+}

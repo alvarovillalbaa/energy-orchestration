@@ -1,0 +1,13 @@
+{
+  "accepted_quarters_checked": 8729,
+  "exact_feasible_designs_and_lower_bounds": 675,
+  "increments_checked": 11664000,
+  "inherited_individual_failures_reconciled": 102,
+  "lower_certificates": {
+    "original_cap": 572,
+    "stock": 103
+  },
+  "projected_rows_checked": 794880,
+  "status": "PASS",
+  "study_sha256": "10cf6572c4478b0045e3196da2caf02568916ef9fee28dcaaa717fa888b8acac"
+}

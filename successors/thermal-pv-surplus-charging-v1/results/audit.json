@@ -1,0 +1,17 @@
+{
+  "accepted_quarters_checked": 8729,
+  "battery_cases_checked": 1350,
+  "battery_reserve_bins": 23328000,
+  "fixed_cap_status_counts": {
+    "feasible": 934,
+    "terminal_energy": 416
+  },
+  "grid_caps_checked": 675,
+  "grid_certificates": {
+    "stock": 675
+  },
+  "grid_reserve_bins": 11664000,
+  "projected_rows_checked": 794880,
+  "status": "PASS",
+  "study_sha256": "67bb4cf4cc0b028d72d713c3b8236bf9e631d17a65b955af3c16b4712792818a"
+}

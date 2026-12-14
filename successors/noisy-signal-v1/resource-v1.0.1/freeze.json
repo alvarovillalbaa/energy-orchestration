@@ -1,0 +1,19 @@
+{
+  "files_sha256": {
+    "README.md": "4e9caccd807912b487a529935a8bab6848834c88cab1d2372768d17297fe0455",
+    "archive.py": "049d04b3b54182bd287cc0a2c3a23d3019693ae4212a20b00644b0321730249e",
+    "audit.py": "9459b8c972b49a698146041e4ced43f028d9183f2ac8a01f8bbb7a375bc6ee9d",
+    "deviation.md": "e55184a43d62d6cc67db0f8f2d93feec927bde4dda369d3ff009efd575d0df81",
+    "parent-binding.json": "1cbda0a9648dda0cda4d471c702094d3a20561892c8a1781928a245ef02f2b6e",
+    "protocol.json": "445d3b055321929b6f9d3cfb81aa373756e2bef2ae865565d653f4ea980d757b",
+    "record.py": "0aaeea28ac2f36bf1b8c7733701e572f0158a7e60451063f241355cd501b4e58",
+    "study.py": "f6ffb9750184a6bd3ce823b94031ca257c754264467aa187206b7894614c40ec",
+    "tests/unit/test_resource.py": "d8d11946a4e0c95cb9466072f7263d420cf8670079b0593bf593c4c01190ba4f"
+  },
+  "first_attempt_partial_outcomes_exposed": true,
+  "first_complete_successful_matrix_pending": true,
+  "first_failed_execution_sha256": "66ff2cd4a768746dda3b7cb5a9c8bbbc6cdc27381b21f1e68ca02c24389cb36e",
+  "original_freeze_sha256": "8382213f2618c977bbd34f2b4e47b063e30b4c4eb87e5fd0de59f678e10eba41",
+  "recorded_at": "2026-11-20T18:40:50.087361+00:00",
+  "version": "en03/noisy-signal/1.0.1"
+}

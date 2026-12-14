@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "study": "en03/thermal-pv-surplus-charging/1.0.0",
+  "date": "2026-11-28",
+  "checkout_head": "da1ad4df12bcb0e9411cbfd34b3db4bdc881353e",
+  "freeze_sha256": "0ea12e071229326705af4c7c9270a0043092b47879748b1a58c7b9f03bca0968",
+  "study_sha256": "67bb4cf4cc0b028d72d713c3b8236bf9e631d17a65b955af3c16b4712792818a",
+  "source": {
+    "solar_dataset_doi": "10.48726/6hayh-x0h25",
+    "adjacent_date_pairs": 75,
+    "heating_scenarios": 3,
+    "thermal_paths": 3,
+    "years": [
+      2023
+    ],
+    "solar_sample_seconds": 10
+  },
+  "results": {
+    "paths_requiring_more_import": 675,
+    "range_additional_import_kW": [
+      0.753335222,
+      1.899488314
+    ],
+    "recovery_alternative_comparisons": {
+      "lower": 56,
+      "equal": 385,
+      "higher": 9,
+      "delta_range_kW": [
+        -0.419459526,
+        0.060630542
+      ]
+    },
+    "charged_to_terminal_floor_at_minimum_import": 64,
+    "fixed_cap_cases": {
+      "feasible": 934,
+      "terminal_energy": 416,
+      "discharge_power": 0
+    },
+    "maximum_finite_capacity_kWh": 5.471412512
+  },
+  "checks": {
+    "owner_unit_tests_passed": 13,
+    "workspace_unit_tests_passed": 23,
+    "preseal_control": "The initial reverse decoder consumed its load iterator during scale calculation. Materialization corrected it before sealing. Exact 0.38 kW terminal cut and independent reserve and sizing controls passed.",
+    "independent_audit": {
+      "accepted_quarters_checked": 8729,
+      "battery_cases_checked": 1350,
+      "battery_reserve_bins": 23328000,
+      "fixed_cap_status_counts": {
+        "feasible": 934,
+        "terminal_energy": 416
+      },
+      "grid_caps_checked": 675,
+      "grid_certificates": {
+        "stock": 675
+      },
+      "grid_reserve_bins": 11664000,
+      "projected_rows_checked": 794880,
+      "status": "PASS",
+      "study_sha256": "67bb4cf4cc0b028d72d713c3b8236bf9e631d17a65b955af3c16b4712792818a"
+    },
+    "export_files": 88,
+    "replay_python": "Python 3.11.16",
+    "audit_python": "Python 3.12.14",
+    "incorrect_pin_refusals": 2
+  },
+  "evidence_scope": "Deterministic comparison with measured historical solar, authored wind and heat, and pre-specified capacity and opening stock. Actual site charging constraints, stock provenance and field delivery remain open.",
+  "files_sha256": {
+    "successors/thermal-pv-surplus-charging-v1/README.md": "67cb1560fdcc6a2e08b24055ed4a2bfd2d06d7c08d515a80a695f08cd54bbb51",
+    "successors/thermal-pv-surplus-charging-v1/audit_surplus.py": "c5709ede4927b1925770f486165af61f4f06465fe205fd795e2ca91bc903e3a0",
+    "successors/thermal-pv-surplus-charging-v1/freeze.json": "0ea12e071229326705af4c7c9270a0043092b47879748b1a58c7b9f03bca0968",
+    "successors/thermal-pv-surplus-charging-v1/protocol.json": "b5ced24d1493c847cae31a16048f8db2541f6d161dfbaf4bd902d0c014e339f2",
+    "successors/thermal-pv-surplus-charging-v1/results/audit.json": "27f98b46b964940b611d3aa6df5495ac8fdcf11500e85bf5326a6635445deda0",
+    "successors/thermal-pv-surplus-charging-v1/results/export-manifest.json": "bd11d15501b4d45f8cdf4c671d259d1c8d57714fba7e7fc8a1c2eab38d49448a",
+    "successors/thermal-pv-surplus-charging-v1/results/first-attempt.json": "27a48d072f0d31349dbd79c29c2c75a905754c7ad71168636b551a8c0baa10d3",
+    "successors/thermal-pv-surplus-charging-v1/results/study.json": "67bb4cf4cc0b028d72d713c3b8236bf9e631d17a65b955af3c16b4712792818a",
+    "successors/thermal-pv-surplus-charging-v1/run_surplus.py": "f02f02d88abe09213eab7099f3c0a5f50cabfd059acdb3c23dc554c7c82a4d7e",
+    "docs/results/2026/11-28/thermal-pv-surplus-charging-findings.md": "a825738bf75fb8b8b297c182a861163ad17a598976af8e12c6f4b55b34628347"
+  }
+}

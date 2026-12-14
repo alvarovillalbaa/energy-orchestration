@@ -1,0 +1,7 @@
+{
+  "study": "en03/pv-standby-capacity-audit/1.0.1",
+  "source_study": "en03/pv-standby-capacity/1.0.0",
+  "source_freeze_sha256": "6d86315dc2ac736d29e2527ea67663fa03a9efb80102cd31417ffa73f2bd8881",
+  "source_study_sha256": "ddeb2487c44460a646bef8388c3cc98a9fb21cb58cea8254bbaedc0f57374943",
+  "deviation": "The parent independent audit imported the successor run.py under the generic run module name. A frozen source binder later imported run for a different owner. Load the existing runner and audit under distinct names and release the generic alias before the inherited binder runs. The locked source, independent numerical method, first capture, and all scientific results are preserved."
+}

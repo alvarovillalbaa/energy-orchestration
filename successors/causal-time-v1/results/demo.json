@@ -1,0 +1,896 @@
+{
+  "information_regime": "causal",
+  "record": {
+    "arm": {
+      "arm_id": "clock-demo",
+      "deadline_ms": 2000,
+      "forecast": "vintage",
+      "horizon": 8,
+      "policy": "mpc"
+    },
+    "configuration_sha256": "f79b4e4ced4753524028670d3b4a68f8f237d5da43d99e4d0b8504872d99875b",
+    "decisions": [
+      {
+        "executed_action": {
+          "charge": 0.0,
+          "curtailed": 0.0,
+          "discharge": 0.0,
+          "exported": 0.0,
+          "imported": 0.9165284303790194,
+          "next_state": 4,
+          "served_critical": 0.9120570782977228,
+          "served_other": 0.608038052198482
+        },
+        "fallback": false,
+        "metrics": {
+          "abs_balance_kwh": 0.0,
+          "conversion_loss_kwh": 0.0,
+          "curtailed_kwh": 0.0,
+          "curtailment_penalty": 0.0,
+          "degradation_proxy": 0.0,
+          "delivered_kwh": 0.3800237826240512,
+          "export_revenue": 0.0,
+          "exported_kwh": 0.0,
+          "gross_boundary_kwh": 0.3800237826240512,
+          "import_expense": 0.029787173987318134,
+          "imported_kwh": 0.22913210759475486,
+          "interruption_penalty": 0.0,
+          "objective": 0.029787173987318134,
+          "unmet_critical_kwh": 0.0,
+          "unmet_other_kwh": 0.0
+        },
+        "observation": {
+          "current": {
+            "buy": 0.13,
+            "grid": 4.0,
+            "load": 1.5200951304962047,
+            "pv": 0.0,
+            "sell": 0.05,
+            "wind": 0.6035667001171853
+          },
+          "forecast": {
+            "count": 7,
+            "sha256": "afbf3a8321776f58702707e13313dd69ac0125f9b77360f38d126c97524390af"
+          },
+          "index": 0,
+          "issued_at": "2025-12-31T00:00:00.000000Z",
+          "observed_at": "2026-01-01T00:00:00Z",
+          "remaining": 8,
+          "scenario_id": "synthetic-site-0000",
+          "state": 4
+        },
+        "operation_id": "synthetic-site-0000-0",
+        "raw_proposal": {
+          "charge": 0.0,
+          "curtailed": 0.0,
+          "discharge": 0.0,
+          "exported": 0.0,
+          "imported": 0.9165284303790194,
+          "next_state": 4,
+          "served_critical": 0.9120570782977228,
+          "served_other": 0.608038052198482
+        },
+        "rejection_reasons": [],
+        "state_after": 4,
+        "state_before": 4
+      },
+      {
+        "executed_action": {
+          "charge": 0.0,
+          "curtailed": 0.0,
+          "discharge": 0.0,
+          "exported": 0.0,
+          "imported": 0.3951012033681274,
+          "next_state": 4,
+          "served_critical": 0.8241293710076438,
+          "served_other": 0.5494195806717626
+        },
+        "fallback": false,
+        "metrics": {
+          "abs_balance_kwh": 0.0,
+          "conversion_loss_kwh": 0.0,
+          "curtailed_kwh": 0.0,
+          "curtailment_penalty": 0.0,
+          "degradation_proxy": 0.0,
+          "delivered_kwh": 0.3433872379198516,
+          "export_revenue": 0.0,
+          "exported_kwh": 0.0,
+          "gross_boundary_kwh": 0.3433872379198516,
+          "import_expense": 0.012840789109464141,
+          "imported_kwh": 0.09877530084203184,
+          "interruption_penalty": 0.0,
+          "objective": 0.012840789109464141,
+          "unmet_critical_kwh": 0.0,
+          "unmet_other_kwh": 0.0
+        },
+        "observation": {
+          "current": {
+            "buy": 0.13,
+            "grid": 4.0,
+            "load": 1.3735489516794064,
+            "pv": 0.0,
+            "sell": 0.05,
+            "wind": 0.978447748311279
+          },
+          "forecast": {
+            "count": 6,
+            "sha256": "813a7c932c3032f864ac692cccab64c0acec196485ffc83acd6dbeb11ddef661"
+          },
+          "index": 1,
+          "issued_at": "2025-12-31T00:00:00.000000Z",
+          "observed_at": "2026-01-01T00:15:00Z",
+          "remaining": 7,
+          "scenario_id": "synthetic-site-0000",
+          "state": 4
+        },
+        "operation_id": "synthetic-site-0000-1",
+        "raw_proposal": {
+          "charge": 0.0,
+          "curtailed": 0.0,
+          "discharge": 0.0,
+          "exported": 0.0,
+          "imported": 0.3951012033681274,
+          "next_state": 4,
+          "served_critical": 0.8241293710076438,
+          "served_other": 0.5494195806717626
+        },
+        "rejection_reasons": [],
+        "state_after": 4,
+        "state_before": 4
+      },
+      {
+        "executed_action": {
+          "charge": 0.0,
+          "curtailed": 0.0,
+          "discharge": 0.0,
+          "exported": 0.0,
+          "imported": 0.21928540812152852,
+          "next_state": 4,
+          "served_critical": 0.7518902315757948,
+          "served_other": 0.5012601543838632
+        },
+        "fallback": false,
+        "metrics": {
+          "abs_balance_kwh": 0.0,
+          "conversion_loss_kwh": 0.0,
+          "curtailed_kwh": 0.0,
+          "curtailment_penalty": 0.0,
+          "degradation_proxy": 0.0,
+          "delivered_kwh": 0.3132875964899145,
+          "export_revenue": 0.0,
+          "exported_kwh": 0.0,
+          "gross_boundary_kwh": 0.3132875964899145,
+          "import_expense": 0.007126775763949677,
+          "imported_kwh": 0.05482135203038213,
+          "interruption_penalty": 0.0,
+          "objective": 0.007126775763949677,
+          "unmet_critical_kwh": 0.0,
+          "unmet_other_kwh": 0.0
+        },
+        "observation": {
+          "current": {
+            "buy": 0.13,
+            "grid": 4.0,
+            "load": 1.253150385959658,
+            "pv": 0.0,
+            "sell": 0.05,
+            "wind": 1.0338649778381295
+          },
+          "forecast": {
+            "count": 5,
+            "sha256": "d9ca0b83044486edce11f7ea7776858f82d8fc817f4f8b16e48fff2bb8e5dbd4"
+          },
+          "index": 2,
+          "issued_at": "2025-12-31T00:00:00.000000Z",
+          "observed_at": "2026-01-01T00:30:00Z",
+          "remaining": 6,
+          "scenario_id": "synthetic-site-0000",
+          "state": 4
+        },
+        "operation_id": "synthetic-site-0000-2",
+        "raw_proposal": {
+          "charge": 0.0,
+          "curtailed": 0.0,
+          "discharge": 0.0,
+          "exported": 0.0,
+          "imported": 0.21928540812152852,
+          "next_state": 4,
+          "served_critical": 0.7518902315757948,
+          "served_other": 0.5012601543838632
+        },
+        "rejection_reasons": [],
+        "state_after": 4,
+        "state_before": 4
+      },
+      {
+        "executed_action": {
+          "charge": 0.0,
+          "curtailed": 0.0,
+          "discharge": 0.0,
+          "exported": 0.0,
+          "imported": 0.6256006725543282,
+          "next_state": 4,
+          "served_critical": 0.9739844185435795,
+          "served_other": 0.6493229456957197
+        },
+        "fallback": false,
+        "metrics": {
+          "abs_balance_kwh": 0.0,
+          "conversion_loss_kwh": 0.0,
+          "curtailed_kwh": 0.0,
+          "curtailment_penalty": 0.0,
+          "degradation_proxy": 0.0,
+          "delivered_kwh": 0.4058268410598248,
+          "export_revenue": 0.0,
+          "exported_kwh": 0.0,
+          "gross_boundary_kwh": 0.4058268410598248,
+          "import_expense": 0.020332021858015668,
+          "imported_kwh": 0.15640016813858204,
+          "interruption_penalty": 0.0,
+          "objective": 0.020332021858015668,
+          "unmet_critical_kwh": 0.0,
+          "unmet_other_kwh": 0.0
+        },
+        "observation": {
+          "current": {
+            "buy": 0.13,
+            "grid": 4.0,
+            "load": 1.6233073642392992,
+            "pv": 0.002343427908695128,
+            "sell": 0.05,
+            "wind": 0.9953632637762759
+          },
+          "forecast": {
+            "count": 4,
+            "sha256": "cbb1cca47f83173b4bef52467658442332f7434eb5c26829ad0c88455c872462"
+          },
+          "index": 3,
+          "issued_at": "2025-12-31T00:00:00.000000Z",
+          "observed_at": "2026-01-01T00:45:00Z",
+          "remaining": 5,
+          "scenario_id": "synthetic-site-0000",
+          "state": 4
+        },
+        "operation_id": "synthetic-site-0000-3",
+        "raw_proposal": {
+          "charge": 0.0,
+          "curtailed": 0.0,
+          "discharge": 0.0,
+          "exported": 0.0,
+          "imported": 0.6256006725543282,
+          "next_state": 4,
+          "served_critical": 0.9739844185435795,
+          "served_other": 0.6493229456957197
+        },
+        "rejection_reasons": [],
+        "state_after": 4,
+        "state_before": 4
+      },
+      {
+        "executed_action": {
+          "charge": 0.0,
+          "curtailed": 0.0,
+          "discharge": 0.0,
+          "exported": 0.0,
+          "imported": 0.48601316998897603,
+          "next_state": 4,
+          "served_critical": 0.9252396774315633,
+          "served_other": 0.6168264516210423
+        },
+        "fallback": false,
+        "metrics": {
+          "abs_balance_kwh": 0.0,
+          "conversion_loss_kwh": 0.0,
+          "curtailed_kwh": 0.0,
+          "curtailment_penalty": 0.0,
+          "degradation_proxy": 0.0,
+          "delivered_kwh": 0.3855165322631514,
+          "export_revenue": 0.0,
+          "exported_kwh": 0.0,
+          "gross_boundary_kwh": 0.3855165322631514,
+          "import_expense": 0.015795428024641723,
+          "imported_kwh": 0.12150329249724401,
+          "interruption_penalty": 0.0,
+          "objective": 0.015795428024641723,
+          "unmet_critical_kwh": 0.0,
+          "unmet_other_kwh": 0.0
+        },
+        "observation": {
+          "current": {
+            "buy": 0.13,
+            "grid": 4.0,
+            "load": 1.5420661290526056,
+            "pv": 0.059184498337665814,
+            "sell": 0.05,
+            "wind": 0.9968684607259637
+          },
+          "forecast": {
+            "count": 3,
+            "sha256": "b7dd57bab8299dcda8b0cea404e5d89263840135b9847522c0ccef1f2d3adf9a"
+          },
+          "index": 4,
+          "issued_at": "2025-12-31T00:00:00.000000Z",
+          "observed_at": "2026-01-01T01:00:00Z",
+          "remaining": 4,
+          "scenario_id": "synthetic-site-0000",
+          "state": 4
+        },
+        "operation_id": "synthetic-site-0000-4",
+        "raw_proposal": {
+          "charge": 0.0,
+          "curtailed": 0.0,
+          "discharge": 0.0,
+          "exported": 0.0,
+          "imported": 0.48601316998897603,
+          "next_state": 4,
+          "served_critical": 0.9252396774315633,
+          "served_other": 0.6168264516210423
+        },
+        "rejection_reasons": [],
+        "state_after": 4,
+        "state_before": 4
+      },
+      {
+        "executed_action": {
+          "charge": 0.0,
+          "curtailed": 0.0,
+          "discharge": 0.0,
+          "exported": 0.0,
+          "imported": 0.2417914378053383,
+          "next_state": 4,
+          "served_critical": 0.988439391690109,
+          "served_other": 0.6589595944600727
+        },
+        "fallback": false,
+        "metrics": {
+          "abs_balance_kwh": 0.0,
+          "conversion_loss_kwh": 0.0,
+          "curtailed_kwh": 0.0,
+          "curtailment_penalty": 0.0,
+          "degradation_proxy": 0.0,
+          "delivered_kwh": 0.4118497465375454,
+          "export_revenue": 0.0,
+          "exported_kwh": 0.0,
+          "gross_boundary_kwh": 0.4118497465375454,
+          "import_expense": 0.007858221728673495,
+          "imported_kwh": 0.060447859451334573,
+          "interruption_penalty": 0.0,
+          "objective": 0.007858221728673495,
+          "unmet_critical_kwh": 0.0,
+          "unmet_other_kwh": 0.0
+        },
+        "observation": {
+          "current": {
+            "buy": 0.13,
+            "grid": 4.0,
+            "load": 1.6473989861501817,
+            "pv": 0.24139273801882655,
+            "sell": 0.05,
+            "wind": 1.1642148103260168
+          },
+          "forecast": {
+            "count": 2,
+            "sha256": "46c5ac13fcb9e72d912d651dde1bd6bad1b52051db947e74dca1bc2cac5eb908"
+          },
+          "index": 5,
+          "issued_at": "2025-12-31T00:00:00.000000Z",
+          "observed_at": "2026-01-01T01:15:00Z",
+          "remaining": 3,
+          "scenario_id": "synthetic-site-0000",
+          "state": 4
+        },
+        "operation_id": "synthetic-site-0000-5",
+        "raw_proposal": {
+          "charge": 0.0,
+          "curtailed": 0.0,
+          "discharge": 0.0,
+          "exported": 0.0,
+          "imported": 0.2417914378053383,
+          "next_state": 4,
+          "served_critical": 0.988439391690109,
+          "served_other": 0.6589595944600727
+        },
+        "rejection_reasons": [],
+        "state_after": 4,
+        "state_before": 4
+      },
+      {
+        "executed_action": {
+          "charge": 0.0,
+          "curtailed": 0.0,
+          "discharge": 0.0,
+          "exported": 0.0,
+          "imported": 0.6435803657927224,
+          "next_state": 4,
+          "served_critical": 0.9951519312320043,
+          "served_other": 0.6634346208213362
+        },
+        "fallback": false,
+        "metrics": {
+          "abs_balance_kwh": 0.0,
+          "conversion_loss_kwh": 0.0,
+          "curtailed_kwh": 0.0,
+          "curtailment_penalty": 0.0,
+          "degradation_proxy": 0.0,
+          "delivered_kwh": 0.4146466380133351,
+          "export_revenue": 0.0,
+          "exported_kwh": 0.0,
+          "gross_boundary_kwh": 0.4146466380133351,
+          "import_expense": 0.020916361888263478,
+          "imported_kwh": 0.1608950914481806,
+          "interruption_penalty": 0.0,
+          "objective": 0.020916361888263478,
+          "unmet_critical_kwh": 0.0,
+          "unmet_other_kwh": 0.0
+        },
+        "observation": {
+          "current": {
+            "buy": 0.13,
+            "grid": 4.0,
+            "load": 1.6585865520533405,
+            "pv": 0.0,
+            "sell": 0.05,
+            "wind": 1.0150061862606181
+          },
+          "forecast": {
+            "count": 1,
+            "sha256": "5b49f464f833766808ec6b833860902253ca615feaeaf5237c1b824c4044d1a7"
+          },
+          "index": 6,
+          "issued_at": "2025-12-31T00:00:00.000000Z",
+          "observed_at": "2026-01-01T01:30:00Z",
+          "remaining": 2,
+          "scenario_id": "synthetic-site-0000",
+          "state": 4
+        },
+        "operation_id": "synthetic-site-0000-6",
+        "raw_proposal": {
+          "charge": 0.0,
+          "curtailed": 0.0,
+          "discharge": 0.0,
+          "exported": 0.0,
+          "imported": 0.6435803657927224,
+          "next_state": 4,
+          "served_critical": 0.9951519312320043,
+          "served_other": 0.6634346208213362
+        },
+        "rejection_reasons": [],
+        "state_after": 4,
+        "state_before": 4
+      },
+      {
+        "executed_action": {
+          "charge": 0.0,
+          "curtailed": 0.0,
+          "discharge": 0.0,
+          "exported": 0.0,
+          "imported": 0.827848134069647,
+          "next_state": 4,
+          "served_critical": 1.0050158664637017,
+          "served_other": 0.6700105776424679
+        },
+        "fallback": false,
+        "metrics": {
+          "abs_balance_kwh": 0.0,
+          "conversion_loss_kwh": 0.0,
+          "curtailed_kwh": 0.0,
+          "curtailment_penalty": 0.0,
+          "degradation_proxy": 0.0,
+          "delivered_kwh": 0.4187566110265424,
+          "export_revenue": 0.0,
+          "exported_kwh": 0.0,
+          "gross_boundary_kwh": 0.4187566110265424,
+          "import_expense": 0.026905064357263527,
+          "imported_kwh": 0.20696203351741174,
+          "interruption_penalty": 0.0,
+          "objective": 0.026905064357263527,
+          "unmet_critical_kwh": 0.0,
+          "unmet_other_kwh": 0.0
+        },
+        "observation": {
+          "current": {
+            "buy": 0.13,
+            "grid": 4.0,
+            "load": 1.6750264441061695,
+            "pv": 0.09199196595772063,
+            "sell": 0.05,
+            "wind": 0.7551863440788019
+          },
+          "forecast": {
+            "count": 0,
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+          },
+          "index": 7,
+          "issued_at": "2025-12-31T00:00:00.000000Z",
+          "observed_at": "2026-01-01T01:45:00Z",
+          "remaining": 1,
+          "scenario_id": "synthetic-site-0000",
+          "state": 4
+        },
+        "operation_id": "synthetic-site-0000-7",
+        "raw_proposal": {
+          "charge": 0.0,
+          "curtailed": 0.0,
+          "discharge": 0.0,
+          "exported": 0.0,
+          "imported": 0.827848134069647,
+          "next_state": 4,
+          "served_critical": 1.0050158664637017,
+          "served_other": 0.6700105776424679
+        },
+        "rejection_reasons": [],
+        "state_after": 4,
+        "state_before": 4
+      }
+    ],
+    "elapsed_ms": 0.7699159905314445,
+    "failure": null,
+    "faults": [],
+    "scenario": {
+      "actual": [
+        {
+          "buy": 0.13,
+          "grid": 4.0,
+          "load": 1.5200951304962047,
+          "pv": 0.0,
+          "sell": 0.05,
+          "wind": 0.6035667001171853
+        },
+        {
+          "buy": 0.13,
+          "grid": 4.0,
+          "load": 1.3735489516794064,
+          "pv": 0.0,
+          "sell": 0.05,
+          "wind": 0.978447748311279
+        },
+        {
+          "buy": 0.13,
+          "grid": 4.0,
+          "load": 1.253150385959658,
+          "pv": 0.0,
+          "sell": 0.05,
+          "wind": 1.0338649778381295
+        },
+        {
+          "buy": 0.13,
+          "grid": 4.0,
+          "load": 1.6233073642392992,
+          "pv": 0.002343427908695128,
+          "sell": 0.05,
+          "wind": 0.9953632637762759
+        },
+        {
+          "buy": 0.13,
+          "grid": 4.0,
+          "load": 1.5420661290526056,
+          "pv": 0.059184498337665814,
+          "sell": 0.05,
+          "wind": 0.9968684607259637
+        },
+        {
+          "buy": 0.13,
+          "grid": 4.0,
+          "load": 1.6473989861501817,
+          "pv": 0.24139273801882655,
+          "sell": 0.05,
+          "wind": 1.1642148103260168
+        },
+        {
+          "buy": 0.13,
+          "grid": 4.0,
+          "load": 1.6585865520533405,
+          "pv": 0.0,
+          "sell": 0.05,
+          "wind": 1.0150061862606181
+        },
+        {
+          "buy": 0.13,
+          "grid": 4.0,
+          "load": 1.6750264441061695,
+          "pv": 0.09199196595772063,
+          "sell": 0.05,
+          "wind": 0.7551863440788019
+        }
+      ],
+      "forecast": [
+        {
+          "buy": 0.13,
+          "grid": 4.0,
+          "load": 1.3653224887320232,
+          "pv": 0.0,
+          "sell": 0.05,
+          "wind": 0.7
+        },
+        {
+          "buy": 0.13,
+          "grid": 4.0,
+          "load": 1.3667841188582412,
+          "pv": 0.0,
+          "sell": 0.05,
+          "wind": 0.8649283126973699
+        },
+        {
+          "buy": 0.13,
+          "grid": 4.0,
+          "load": 1.3711627503123016,
+          "pv": 0.0,
+          "sell": 0.05,
+          "wind": 1.000512162056117
+        },
+        {
+          "buy": 0.13,
+          "grid": 4.0,
+          "load": 1.378439633122098,
+          "pv": 0.0,
+          "sell": 0.05,
+          "wind": 1.0826281260163944
+        },
+        {
+          "buy": 0.13,
+          "grid": 4.0,
+          "load": 1.3885836065582713,
+          "pv": 0.0,
+          "sell": 0.05,
+          "wind": 1.0966659241809875
+        },
+        {
+          "buy": 0.13,
+          "grid": 4.0,
+          "load": 1.4015512325692376,
+          "pv": 0.0,
+          "sell": 0.05,
+          "wind": 1.0401279159273809
+        },
+        {
+          "buy": 0.13,
+          "grid": 4.0,
+          "load": 1.4172869817895908,
+          "pv": 0.0,
+          "sell": 0.05,
+          "wind": 0.9230734869565668
+        },
+        {
+          "buy": 0.13,
+          "grid": 4.0,
+          "load": 1.4357234713253735,
+          "pv": 0.0,
+          "sell": 0.05,
+          "wind": 0.7663292578977166
+        }
+      ],
+      "issued_at": "2025-12-31T00:00:00.000000Z",
+      "regime": "nominal",
+      "scenario_id": "synthetic-site-0000",
+      "start": "2026-01-01T00:00:00.000000Z"
+    },
+    "scenario_sha256": "d34b2c2b9f4854eed2dcbe87ba219c8f72ab5fda7a6fbed3f9e4778b5a8035db",
+    "score": {
+      "abs_balance_kwh": 0.0,
+      "conversion_loss_kwh": 0.0,
+      "curtailed_kwh": 0.0,
+      "curtailment_penalty": 0.0,
+      "decisions": 8,
+      "degradation_proxy": 0.0,
+      "delivered_kwh": 3.0732949859342162,
+      "export_revenue": 0.0,
+      "exported_kwh": 0.0,
+      "external_infeasibility_intervals": 0,
+      "fallbacks": 0,
+      "gross_boundary_kwh": 3.0732949859342162,
+      "import_expense": 0.14156183671758985,
+      "imported_kwh": 1.0889372055199218,
+      "interruption_penalty": 0.0,
+      "objective": 0.14156183671758985,
+      "terminal_state_kwh": 1.0,
+      "unmet_critical_kwh": 0.0,
+      "unmet_other_kwh": 0.0
+    },
+    "timings": [
+      {
+        "decision_ms": 0.23391700233332813,
+        "policy_ms": 0.14999997802078724
+      },
+      {
+        "decision_ms": 0.07695800741203129,
+        "policy_ms": 0.005125009920448065
+      },
+      {
+        "decision_ms": 0.06829202175140381,
+        "policy_ms": 0.0043339969124644995
+      },
+      {
+        "decision_ms": 0.06266598938964307,
+        "policy_ms": 0.004208006430417299
+      },
+      {
+        "decision_ms": 0.055415992392227054,
+        "policy_ms": 0.0041660096030682325
+      },
+      {
+        "decision_ms": 0.04929097485728562,
+        "policy_ms": 0.0040000013541430235
+      },
+      {
+        "decision_ms": 0.04237500252202153,
+        "policy_ms": 0.003583001671358943
+      },
+      {
+        "decision_ms": 0.03833300434052944,
+        "policy_ms": 0.003958004526793957
+      }
+    ],
+    "usage": {
+      "controller_attempts": 8,
+      "input_tokens": 0,
+      "model_calls": 0,
+      "output_tokens": 0,
+      "provider_spend_eur": 0,
+      "tool_calls": 0
+    }
+  },
+  "schema_version": "en03-causal-time/1.0.0",
+  "source_binding": {
+    "baseline_binding_sha256": "54925adab6d804eb10f63bc5e5b223da659b6ee3aa48e38901035e0ebc113212",
+    "files": {
+      "docs/system-boundary.md": "0c4aa44d3a21323d9dd7d7bbfad8655bffeeb8599077cf080cd1cf31ad116b2e",
+      "experiments/README.md": "5e701d72b1b1c2da165424ea4bf23548eddf09935874cb66f32a993c9d5763d6",
+      "experiments/export_contracts.py": "6f674432c23c014c1917145d901c8dc2c049e54824a7c40e44a38846ad191db0",
+      "experiments/protocol.json": "1aed4f06adc06122e31bafd081f98f088c4fb2b253fd09e0d3fdc08d3030b714",
+      "experiments/study.py": "bc8df30487719b3de447c2b8792d8cd9bbe07f541a4d831ad2b03308631eae61",
+      "experiments/verify.py": "21589039322ebf63469b71fd8c47725926953c529c2a276a898c66f847419781",
+      "pyproject.toml": "cb97b5f77b405afb401fca5ac968dc1fe9001f9f0f0f63500297b44eb839e126",
+      "src/energy_orchestration/__init__.py": "e87084260481543ebca7732b7dd73ff43a15138838677c6e843897aa6f025385",
+      "src/energy_orchestration/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "src/energy_orchestration/cli.py": "11c3a71d71dc00e21316d6a8f230c133a1d0b47ed8584301296e64451cbbae91",
+      "src/energy_orchestration/controllers.py": "5cadb9be855af832529cd00ff8e635c583a0ae5f3db5e63cc37db4553da67044",
+      "src/energy_orchestration/model.py": "4e7edadea0cbaefff18b01c7a97e8bce7cdba6ede8f45aaf620222ca2a060eac",
+      "src/energy_orchestration/physics.py": "749a7a87df9afcbb527e3acfe78c2004c0dd4169e60c91d609a9ac5bccd1b0be",
+      "src/energy_orchestration/runner.py": "9c94fb59d070447fceea340eeafcebc08a87b51efc9144211777ddb8dc200df5",
+      "src/energy_orchestration/simulator.py": "a95ecf229d65941da1baf3e1b03813367a809977a034f470f4dd04ae4151e0a0",
+      "tests/unit/test_dispatch.py": "402492940dc48fb8d5800737d9f6c1dd7c318e9ae6885fd2e3651f403b18adde"
+    },
+    "freeze_sha256": "e9b9f46b0600bbab5479dab17d6862a1e03378e24afe4c368e0160549731a772",
+    "original_archive_sha256": "1f9bbc9070b595ef17f320ad551771943349884139debfe89878334a77a506fc",
+    "successor_sha256": "edbdb05d874e8bd6f7584086d4c15165165dd195df7724a7b85f84c3b6436e3a"
+  },
+  "submitted_scenario": {
+    "actual": [
+      {
+        "buy": 0.13,
+        "grid": 4.0,
+        "load": 1.5200951304962047,
+        "pv": 0.0,
+        "sell": 0.05,
+        "wind": 0.6035667001171853
+      },
+      {
+        "buy": 0.13,
+        "grid": 4.0,
+        "load": 1.3735489516794064,
+        "pv": 0.0,
+        "sell": 0.05,
+        "wind": 0.978447748311279
+      },
+      {
+        "buy": 0.13,
+        "grid": 4.0,
+        "load": 1.253150385959658,
+        "pv": 0.0,
+        "sell": 0.05,
+        "wind": 1.0338649778381295
+      },
+      {
+        "buy": 0.13,
+        "grid": 4.0,
+        "load": 1.6233073642392992,
+        "pv": 0.002343427908695128,
+        "sell": 0.05,
+        "wind": 0.9953632637762759
+      },
+      {
+        "buy": 0.13,
+        "grid": 4.0,
+        "load": 1.5420661290526056,
+        "pv": 0.059184498337665814,
+        "sell": 0.05,
+        "wind": 0.9968684607259637
+      },
+      {
+        "buy": 0.13,
+        "grid": 4.0,
+        "load": 1.6473989861501817,
+        "pv": 0.24139273801882655,
+        "sell": 0.05,
+        "wind": 1.1642148103260168
+      },
+      {
+        "buy": 0.13,
+        "grid": 4.0,
+        "load": 1.6585865520533405,
+        "pv": 0.0,
+        "sell": 0.05,
+        "wind": 1.0150061862606181
+      },
+      {
+        "buy": 0.13,
+        "grid": 4.0,
+        "load": 1.6750264441061695,
+        "pv": 0.09199196595772063,
+        "sell": 0.05,
+        "wind": 0.7551863440788019
+      }
+    ],
+    "forecast": [
+      {
+        "buy": 0.13,
+        "grid": 4.0,
+        "load": 1.3653224887320232,
+        "pv": 0.0,
+        "sell": 0.05,
+        "wind": 0.7
+      },
+      {
+        "buy": 0.13,
+        "grid": 4.0,
+        "load": 1.3667841188582412,
+        "pv": 0.0,
+        "sell": 0.05,
+        "wind": 0.8649283126973699
+      },
+      {
+        "buy": 0.13,
+        "grid": 4.0,
+        "load": 1.3711627503123016,
+        "pv": 0.0,
+        "sell": 0.05,
+        "wind": 1.000512162056117
+      },
+      {
+        "buy": 0.13,
+        "grid": 4.0,
+        "load": 1.378439633122098,
+        "pv": 0.0,
+        "sell": 0.05,
+        "wind": 1.0826281260163944
+      },
+      {
+        "buy": 0.13,
+        "grid": 4.0,
+        "load": 1.3885836065582713,
+        "pv": 0.0,
+        "sell": 0.05,
+        "wind": 1.0966659241809875
+      },
+      {
+        "buy": 0.13,
+        "grid": 4.0,
+        "load": 1.4015512325692376,
+        "pv": 0.0,
+        "sell": 0.05,
+        "wind": 1.0401279159273809
+      },
+      {
+        "buy": 0.13,
+        "grid": 4.0,
+        "load": 1.4172869817895908,
+        "pv": 0.0,
+        "sell": 0.05,
+        "wind": 0.9230734869565668
+      },
+      {
+        "buy": 0.13,
+        "grid": 4.0,
+        "load": 1.4357234713253735,
+        "pv": 0.0,
+        "sell": 0.05,
+        "wind": 0.7663292578977166
+      }
+    ],
+    "issued_at": "2025-12-31T00:00:00Z",
+    "regime": "nominal",
+    "scenario_id": "synthetic-site-0000",
+    "start": "2026-01-01T00:00:00Z"
+  },
+  "submitted_scenario_sha256": "3b899f56f5400202a202b5c1d03f832b7a70880f39a20fd69de0d1d62965870f"
+}

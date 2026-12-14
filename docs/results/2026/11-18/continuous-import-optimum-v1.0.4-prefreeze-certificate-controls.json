@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "runtime": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "geometry_controls": 160,
+  "rows": [
+    {
+      "condition": 1,
+      "status": "PASS",
+      "elapsed_s": 89.06751500000246,
+      "report": {
+        "verified_quarter_transforms": 7184,
+        "grouped_exact_applications": 3030787,
+        "unique_polygon_queries": 7184,
+        "memoized_polygon_queries": 0
+      }
+    },
+    {
+      "condition": 0,
+      "status": "PASS",
+      "elapsed_s": 24.515001583000412,
+      "report": {
+        "verified_quarter_transforms": 7184,
+        "grouped_exact_applications": 365482,
+        "unique_polygon_queries": 7184,
+        "memoized_polygon_queries": 0
+      }
+    },
+    {
+      "condition": 2,
+      "status": "PASS",
+      "elapsed_s": 45.54407016700134,
+      "report": {
+        "verified_quarter_transforms": 8592,
+        "grouped_exact_applications": 1133254,
+        "unique_polygon_queries": 8592,
+        "memoized_polygon_queries": 0
+      }
+    },
+    {
+      "condition": 3,
+      "status": "PASS",
+      "elapsed_s": 11.008287666001706,
+      "report": {
+        "verified_quarter_transforms": 8592,
+        "grouped_exact_applications": 93812,
+        "unique_polygon_queries": 8592,
+        "memoized_polygon_queries": 0
+      }
+    },
+    {
+      "condition": 4,
+      "status": "PASS",
+      "elapsed_s": 12.12714120799501,
+      "report": {
+        "verified_quarter_transforms": 5808,
+        "grouped_exact_applications": 195276,
+        "unique_polygon_queries": 5808,
+        "memoized_polygon_queries": 0
+      }
+    },
+    {
+      "condition": 5,
+      "status": "PASS",
+      "elapsed_s": 12.699087874992983,
+      "report": {
+        "verified_quarter_transforms": 5808,
+        "grouped_exact_applications": 224396,
+        "unique_polygon_queries": 5808,
+        "memoized_polygon_queries": 0
+      }
+    }
+  ],
+  "scope": "Development checks on all exposed immutable certificates; primary used only by toy geometry comparisons, so this process is not the independent accepted audit."
+}

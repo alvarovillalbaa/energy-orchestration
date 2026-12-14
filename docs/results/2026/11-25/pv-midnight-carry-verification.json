@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "study": "en03/pv-midnight-carry/1.0.0",
+  "inputs": {
+    "dataset_doi": "10.48726/6hayh-x0h25",
+    "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "frontier_freeze_sha256": "e03edbab63c53e86b3d8256f3a8a19d2d887993030ea2645310ca7216e793156",
+    "frontier_result_sha256": "9334647152b9e309f5796d1ed44191268ac72f7498a338f902a3a95cdd6a910d"
+  },
+  "freeze": {
+    "path": "successors/pv-midnight-carry-v1/freeze.json",
+    "sha256": "17a6bb07718a733231f29479eea4f5bf20368bdf7fcf3c70838cb07f4c256bb9"
+  },
+  "first_attempt": {
+    "path": "successors/pv-midnight-carry-v1/results/first-attempt.json",
+    "sha256": "e74de9bd784f2fa09192fd907a2aa05536652fce8670c936eceb1b9a41e6ace1"
+  },
+  "result": {
+    "path": "successors/pv-midnight-carry-v1/results/study.json",
+    "sha256": "8cc1d8287b4d1ba05d08161473c9d1da81728c5eee283ae4aafc8ad8cdb3d501",
+    "archive_dates": 62,
+    "previous_windows_reconciled": 17781,
+    "new_00_00_windows": 61,
+    "continuous_midnight_links": 60,
+    "expanded_windows": 17842,
+    "segment_stock_witnesses": 2680,
+    "carry_gain_versus_reset_discard_audits": 20,
+    "mutual_supporting_tangent_comparisons": 200,
+    "negative_schedule_intervals": 16,
+    "unresolved_schedule_intervals": 0
+  },
+  "checks": {
+    "focused_unit_tests_passed": 4,
+    "owner_unit_tests_passed": 13,
+    "workspace_unit_tests_passed": 18,
+    "owner_main_study_replayed": {"runs": 270, "decisions": 25920, "failed_runs": 0},
+    "git_diff_check": "PASS",
+    "gitless_cross_repository_export": {
+      "files": 28,
+      "bytes": 5361243,
+      "capture_python": "3.12",
+      "replay_python": "3.11.16",
+      "socket_and_dns_probes_denied": 2,
+      "byte_identical_result": true,
+      "wrong_external_pin_and_changed_parent_result_rejected": true
+    }
+  },
+  "scope": "Same-window modeled carry versus empty reset for the Jul-Aug inverter archive. Both start empty after a data gap. Nominal response within observed ten-second bins, zero standby loss and retrospective matched schedule volumes."
+}

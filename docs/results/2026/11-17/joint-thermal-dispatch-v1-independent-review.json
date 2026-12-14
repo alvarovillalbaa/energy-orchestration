@@ -1,0 +1,89 @@
+{
+  "schema_version": "joint-thermal-dispatch-pre-freeze-independent-review/1.0.0",
+  "recorded_local_date": "2026-11-17",
+  "stage": "pre-freeze implementation review and short authored software fixtures; no main study",
+  "status": "PASS_AT_RECORDED_SOURCE_HASH",
+  "optimizer_path": "successors/joint-thermal-dispatch-v1/optimizer.py",
+  "optimizer_sha256": "f6fe48f04a675b3dae7f0dbb0bfc1264979a35502f4a09b317fc71762d9d1c94",
+  "checker_path": "docs/results/2026/11-17/check_joint_thermal_dispatch_v1.py",
+  "checker_sha256": "dc3a5f3ccac5a97d45dc293131bb17592ae6b565d9bbf8f5f675025292fb9416",
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 docs/results/2026/11-17/check_joint_thermal_dispatch_v1.py --expected-optimizer-sha256 f6fe48f04a675b3dae7f0dbb0bfc1264979a35502f4a09b317fc71762d9d1c94",
+  "exit_code": 0,
+  "checks": {
+    "two_hour_graph": {
+      "candidate_middle_thermal_stocks": 7,
+      "locally_thermal_admissible_middle_stocks": 6,
+      "complete_feasible_battery_paths_enumerated": 35,
+      "seed_mid_thermal_kwh_th": 0,
+      "coordinate_mid_thermal_kwh_th": 1,
+      "joint_mid_thermal_kwh_th": 4,
+      "coordinate_nominal_import_kwh": "4240613/1550400",
+      "joint_nominal_import_kwh": "3138923/1162800",
+      "nominal_strict_gap_kwh": "166147/4651200",
+      "exact_stored_binary64_weight_cost_matches_independent_enumeration": true,
+      "nominal_rational_vs_binary64_arithmetic_relative_support": 2e-12
+    },
+    "quarter_kernel": {
+      "start_end_pairs": 81,
+      "complete_feasible_routes_enumerated": 6189,
+      "minimum_energy_and_lex_feasible_routes_separately_match": true,
+      "feasible_route_with_cost_above_optimal_demonstrated": true,
+      "tariff_changes_do_not_change_import_objective_or_feasible_seed": true
+    },
+    "midnight": {
+      "hours": 25,
+      "quarter_intervals": 100,
+      "required_battery_index_at_24h": 8,
+      "terminal_battery_index": 4,
+      "exact_import_kwh": "0",
+      "all_four_seed_coordinate_joint_paths_match": true
+    },
+    "necessary_bounds": {
+      "one_hour_interior_violation_margin_kwh_e": 0.35,
+      "whole_horizon_violation_margin_kwh_e": 5.0,
+      "whole_horizon_inventory_credits": "zero",
+      "prefix_initial_thermal_credit": "zero",
+      "suffix_battery_credit_kwh_e": 0.9,
+      "passing_bound_with_lattice_infeasibility": true,
+      "exact_continuous_nominal_witness_with_terminal_stock1kWh": true
+    },
+    "whitespace": "git diff --check PASS"
+  },
+  "mathematical_review": [
+    "The hourly63-state reduction is sufficient only with fixed20C and the stated absence of hidden thermal/startup/commitment states; four-quarter battery feasibility and full state carry remain explicit.",
+    "Lex feasible seed routes must remain separate from minimum-energy transfer routes; thermal updates fix all quarter-hour battery states and recompute grid flows.",
+    "Complete joint-graph seed search makes arm feasibility identical by construction. Conditional import energy and strict gaps are the method contrast; weak joint dominance is a graph-inclusion theorem.",
+    "Exact Fraction costs refer to sums of stored binary64 import powers times0.25h, not an exact rational physical plant or continuous optimum.",
+    "For a window, battery net output is bounded by eta_d*(B_start-B_end), and net thermal-store service by eta_d_th*(S_start-S_end). Credits1.8kWh_e and5.7kWh_th are optimistic interior bounds; matched whole-horizon inventories get no free credit.",
+    "Energy lower bound is base electricity plus max(0,requiredheat-thermalcredit)/COPmax; supply upper bound is grid-limit energy plus allPV/wind plus batterycredit. Thermal units must be converted through COP before comparing with electricity. Passing proves nothing.",
+    "A continuous battery witness can serve the authored grid0/PV[.5,0,0,0]/load[0,.3,0,0] case while its0.25kWh lattice cannot. Lattice refusal cannot be promoted to physical impossibility."
+  ],
+  "retained_development_findings": [
+    {
+      "kind": "rejected zero-production boundary oracle",
+      "initial_exact_rational_candidate": "Q1=0,Q2=3.762kW_th,COP3.4/2.4,base1/grid2,PV0/2",
+      "native_source_probe": "ThermalScenario(outdoor=-10,internal=2.238,H=.2,C=5,T=20) gives requiredheat3.7620000000000022kW; store4to0 gives discharge3.762kW.",
+      "difference_kw": 2.220446049250313e-15,
+      "consequence": "Positive residual heating activates the existing fixed0.20kW pump/fan auxiliary. The exact rational zero-HP prediction is not a bit-for-bit RC-forcing oracle.",
+      "resolution": "Use robust positive-heating Q1=1,Q2=5 for the independent optimizer fixture; no epsilon clipping or frozen/native physics edit."
+    },
+    {
+      "kind": "superseded hand-predicted robust candidate",
+      "candidate": "Q1=0,Q2=4,COP3.4/2.4,base1/grid2,PV0/2.5",
+      "independent_enumeration": "The actual joint optimum is middlethermal0 with batteryconstant4 and F211/150kWh; the coordinate result is middlethermal2 with battery[4,2,0,0,0,1,2,3,4] and F768947/465120kWh.",
+      "consequence": "Hand predictions of jointmiddle4 and constant battery for the coordinate arm were rejected before implementation reliance or any main capture.",
+      "resolution": "The final positive-heat fixture keeps a true joint thermal-storage/battery shift and a separately verified strict gap."
+    }
+  ],
+  "new_measurements": 0,
+  "full_registered_main_forcing_matrix_executed": false,
+  "native_or_optimizer_source_edits_by_reviewer": 0,
+  "source_copies": 0,
+  "new_environments_or_dependencies": 0,
+  "physical_validation": false,
+  "proof_limits": [
+    "This receipt covers only its exact optimizer/checker hashes. Later code changes require a new reviewed pin/check result.",
+    "Short manufactured graph fixtures do not validate the EN04/EN05 producer/consumer contract or the full registered48h study.",
+    "No measured model accuracy, continuous optimum, uncertain-weather reliability, plant feasibility or operating authority is established."
+  ]
+}

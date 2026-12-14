@@ -1,0 +1,92 @@
+{
+  "CSV": {
+    "posterior-closure-active-pieces.csv": {
+      "bytes": 3483,
+      "cells": 70,
+      "rows": 14,
+      "sha256": "21996da845e719cd5d57e478894b20155516f24b124b09014c69e2183b84b4f2"
+    },
+    "posterior-closure-additional-oracles.csv": {
+      "bytes": 687,
+      "cells": 10,
+      "rows": 2,
+      "sha256": "dc305c035a5cde2e776ba8cbc45fa2425e1bdf497ed372fa59327ae08cdc9563"
+    },
+    "posterior-closure-cover.csv": {
+      "bytes": 28408,
+      "cells": 590,
+      "rows": 59,
+      "sha256": "3713b43b8e3e01ee6dd442801b3616959cdb39e5793f08057f9a60a4c057bd13"
+    },
+    "posterior-closure-domain-difference.csv": {
+      "bytes": 2635,
+      "cells": 28,
+      "rows": 7,
+      "sha256": "d10f4102072a505feeecef5f3d94c9157e44e07d47524f52cdd8e441abc3fdc2"
+    },
+    "posterior-closure-reliability.csv": {
+      "bytes": 3005,
+      "cells": 70,
+      "rows": 14,
+      "sha256": "7fe55a907bf9ecea225168119fca1220ffd134d8e031cef6b4284e6c49d0372d"
+    },
+    "posterior-closure-summaries.csv": {
+      "bytes": 3845,
+      "cells": 144,
+      "rows": 24,
+      "sha256": "0aa72e72ed0680f3fe6eb7da50c228be712df38a479ccb7d0d07f91189386058"
+    }
+  },
+  "active_piece_counts": {
+    "continuous_inventory": 7,
+    "quarter_kwh_lattice": 7
+  },
+  "additional_weights": [
+    {
+      "$q": "415439798465889/949769715004259"
+    },
+    {
+      "$q": "315077231310059/861992275758637"
+    }
+  ],
+  "all_optimal_policies_enumerated": false,
+  "all_reliability_slopes_nonpositive": true,
+  "complete_domain_value_functions_equal": false,
+  "counts": {
+    "additional_oracle_weights": 2,
+    "additional_policy_vectors": 0,
+    "channel_joint_mass_roles": 24,
+    "cover_intervals": 59,
+    "exact_cover_intervals": 59,
+    "feasible_affine_policy_vectors": 16,
+    "new_compressed_scientific_bytes": 2087248,
+    "positive_gap_intervals": 0,
+    "posterior_oracle_weights": 15,
+    "reopened_source_compressed_bytes": 13436804,
+    "reused_oracle_weights": 13,
+    "source_branch_oracle_roles": 8,
+    "summary_roles": 24
+  },
+  "empirical_forecast_skill_established": false,
+  "feasible_sets_proved_equal": false,
+  "literal_perfect_endpoint_matches_full_support_limit": true,
+  "maximum_lattice_import_excess_kwh": {
+    "$q": "2129054794095833769581021731062286634731582827882351315661518557/5923816406356341897908052790296753638306332387909189473648246784"
+  },
+  "new_policies_needed": false,
+  "old_positive_gap_intervals": 10,
+  "physical_validation": false,
+  "pins": {
+    "freeze.json": "b789c0f1c0902b6199e1536343164aa5a54edf54afddb7303a0898585201d6a2",
+    "results/audit.json": "7738a9436577520b760f8818ab8ec4695084539b3b92683d0125115d18258535",
+    "results/study.json": "cc7dbb8ed6b414b2a72b3c24a895e14948341d14c7ac8cd1355644432ed52942"
+  },
+  "registered_summary_and_support_roles_unchanged": true,
+  "reliability_piece_counts": {
+    "continuous_inventory": 7,
+    "quarter_kwh_lattice": 7
+  },
+  "remaining_positive_gap_intervals": 0,
+  "status": "PASS",
+  "version": "en03/posterior-closure/1.0.1"
+}

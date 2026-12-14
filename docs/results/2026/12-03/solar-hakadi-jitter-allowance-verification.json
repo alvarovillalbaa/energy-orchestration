@@ -1,0 +1,52 @@
+{
+  "denial_probes_per_process": 8,
+  "exact_replay": true,
+  "files_sha256": {
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-charge-2c-origin-offset-sizing.json": "586ff209d000850f0d96832babb4a6aa3f6c021ca6aec502c6f3558f2eb8a78b",
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-jitter-allowance-findings.md": "8330a2cd39eac5f2fc92011f0b411bb695b52aa7f2bc1019971d07564e44a6ba",
+    "energy-orchestration/successors/solar-hakadi-jitter-allowance-v1/README.md": "e71788e75c45ab0ddbf68b9ab696bf274387aa6071af1154ee5f491e7aaaae57",
+    "energy-orchestration/successors/solar-hakadi-jitter-allowance-v1/freeze.json": "cdc3fc4a504a1bf23f360fc9b074242b3523fdf03da3bae1673ed533235f25b7",
+    "energy-orchestration/successors/solar-hakadi-jitter-allowance-v1/protocol.json": "e3ffc7f5a69ae51633afdea0a13791c4449bb9622811debf8865759c1355add6",
+    "energy-orchestration/successors/solar-hakadi-jitter-allowance-v1/results/first-attempt.json": "d10d05092bf7c099ea03c2ff93dce56fed419c00a505530ce817a1851087fee7",
+    "energy-orchestration/successors/solar-hakadi-jitter-allowance-v1/results/study.json": "6dbd266a18111911479c8ba6f684554d5518103c3c6b72bf55aec07cdb19da12",
+    "energy-orchestration/successors/solar-hakadi-jitter-allowance-v1/run_jitter_allowance_join.py": "94e3999fc80ba7f566698b4bf20c9e28178b59bcdfdc7629b8041a61fec0f018",
+    "energy-orchestration/successors/solar-hakadi-offset-voltage-v1/run_join.py": "11535214b8e6f387bd3a523b91618c441d825b7dbdecaa78d1623223a0eeef0d",
+    "energy-orchestration/tools/verify_hakadi_json_successor.py": "f95dee563733ccceaead96f5f70a4e8480b307d10f1af6ace827bf6ce59c926b",
+    "energy-orchestration/tools/verify_no_preview_export.py": "b835ab348b25aa747a692e31b6e464cdab1e7b32e76a0f473e09c4a617737d70",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-2c-jitter-allowance-verification.json": "e92e7aca61b6d319df34e06090649dae54b014e4e9eedb177a4884e1a22b9b60",
+    "storage-density/successors/hakadi-charge-2c-jitter-allowance-v1/freeze.json": "4d3f7354d07c05b350252fa53594ff879bf10577492384258ee23c9c4d8c2b76",
+    "storage-density/successors/hakadi-charge-2c-jitter-allowance-v1/results/study.json": "ab61df9e1ee029f06eb3c967b3cd43f51f97afebfc223df913594504d30ad76b"
+  },
+  "freeze_sha256": "cdc3fc4a504a1bf23f360fc9b074242b3523fdf03da3bae1673ed533235f25b7",
+  "gitless": true,
+  "independent_audit": {
+    "closed_power_intervals": 8,
+    "power_intervals": 8,
+    "producer_json_only": true,
+    "status": "PASS",
+    "study_sha256": "6dbd266a18111911479c8ba6f684554d5518103c3c6b72bf55aec07cdb19da12",
+    "witnesses": 16
+  },
+  "logical_bytes": 149885,
+  "native_en03": {
+    "decisions": 25920,
+    "failed_runs": 0,
+    "runs": 270,
+    "status": "PASS",
+    "unit_tests": 13
+  },
+  "payload_bytes_copied": 0,
+  "producer_json_only": true,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 13,
+  "status": "PASS",
+  "study_sha256": "6dbd266a18111911479c8ba6f684554d5518103c3c6b72bf55aec07cdb19da12",
+  "temporary_export_removed": true,
+  "wrong_pin_controls": {
+    "audit": "study",
+    "replay": "freeze"
+  }
+}

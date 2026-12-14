@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "diagnostic_channels": 150,
+    "interior_threshold_segments": 24,
+    "posterior_segments": 10601,
+    "prior_2kw_infeasible_roles": 700,
+    "report_hours": 25,
+    "warm_edge_segments": 28
+  },
+  "direct_report_checks": 150,
+  "freeze_sha256": "106eeb1674bee58af35799f83cc688079647385ffd6d597e6a59dcde9b27c8ab",
+  "hourly_transition_groups": 898,
+  "independent_suffix_inequalities": 5218790,
+  "independent_threshold_and_boundary_inequalities": 112180,
+  "physical_validation": false,
+  "status": "PASS"
+}

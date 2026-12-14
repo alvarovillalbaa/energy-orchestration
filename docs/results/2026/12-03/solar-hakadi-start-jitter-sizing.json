@@ -1,0 +1,59 @@
+{
+  "cells_per_series_string": 2,
+  "charge_AC_W": "809290368017/798000000",
+  "charge_efficiency": "9/10",
+  "charge_window_ms": 10000,
+  "current_bias_bound_A": "1/100000",
+  "discharge_rate_C": 2,
+  "pack_terminal_requirement_W": "2427871104051/2660000000",
+  "quarter_ms": 2500,
+  "reserve_target_pack_W": "2430531104051/2660000000",
+  "tolerance_A": "1/10000",
+  "voltage_bias_bound_V": "1/20000",
+  "voltage_tick_V": "1/10000",
+  "kind": "maximum_independent_archive_start_offset_on_a_grid",
+  "radius_tick_ms": "1/10",
+  "search_ceiling_ms": 100,
+  "radius_applies_to": "each separate nominal window start",
+  "reserve_W": 1,
+  "support": "fixed TalTech dispatch and independent archive windows at piecewise-linear interpolation, with four fixed quarters and static bounded sensor biases",
+  "status": "PASS",
+  "rows": [
+    {
+      "count": 80,
+      "cap_ticks": 40760,
+      "attained_radius_ms": "23",
+      "excluded_radius_ms": "231/10",
+      "maximum_error_separation_ms": "46",
+      "worst_witness_quarter_gap_A": "1034159753/10342400000000",
+      "witness_pack_reserve_lower_W": "5732766602308262766373/4167883776000000000000",
+      "radius_probes": 12
+    },
+    {
+      "count": 81,
+      "cap_ticks": 40400,
+      "attained_radius_ms": "21/2",
+      "excluded_radius_ms": "53/5",
+      "maximum_error_separation_ms": "21",
+      "worst_witness_quarter_gap_A": "413611997/4136960000000",
+      "witness_pack_reserve_lower_W": "688778070130460987810769/444574269440000000000000",
+      "radius_probes": 12
+    },
+    {
+      "count": 82,
+      "cap_ticks": 40400,
+      "attained_radius_ms": "141/5",
+      "excluded_radius_ms": "283/10",
+      "maximum_error_separation_ms": "282/5",
+      "worst_witness_quarter_gap_A": "103415912813/1034240000000000",
+      "witness_pack_reserve_lower_W": "1335943056182887515769997053/170716519464960000000000000",
+      "radius_probes": 12
+    }
+  ],
+  "source_sha256_from_workspace": {
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-rolling-span-sizing.json": "a67a87f59d6ff2290e31d5c445f316c3808bf4dbd85bd6efb986ec4f5548bdbb",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-start-jitter-verification.json": "e9962b3b88a583fe5760fe4806418099b7ab1c77eb04ad456f6de0cc20e651fc",
+    "storage-density/successors/hakadi-charge-start-jitter-v1/freeze.json": "69756f9c24021c4348fe396c1d6c7d0b9f705f21fa47237b6b0fbc16c1b574ec",
+    "storage-density/successors/hakadi-charge-start-jitter-v1/results/study.json": "83e3c4c8a549d1c03be1830042380a9d5dc69c0b20ae933b52e7636d0f882cfe"
+  }
+}

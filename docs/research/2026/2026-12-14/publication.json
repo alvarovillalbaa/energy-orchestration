@@ -1,0 +1,572 @@
+{
+  "scope": "Local source comparison. No assertion of physical validation or a complete independent historical replay.",
+  "remote_base": "d162b8ea6aa5f4a41c656ebe90bfbf64794c1e2f",
+  "local_parent": "da1ad4df12bcb0e9411cbfd34b3db4bdc881353e",
+  "review": "Retain authored methods, protocols and evidence. External source bodies require documented reuse. Exclude machine-specific content. Keep failed attempts. Original frozen receipts remain at their historical paths.",
+  "omissions": {
+    "docs/results/2026/11-17/continuous-battery-initial-development-checks.json": {
+      "sha256": "2c3104fb073e09e4dc7dd5ca4a24450ba38d326bc314f89e5634224c99dcba8d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-import-optimum-baseline.json": {
+      "sha256": "833e7d0531d9c9110bdaaabb4fe2a1f484b1eba6b664fb04a39b64cc1b83ac57",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-import-optimum-development-controls-v1.0.1.json": {
+      "sha256": "fa2f22960496bb39b0d11b85ffa98fa9b545e84df6e7b440197bb2ef8bac0e57",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-import-optimum-development-controls.json": {
+      "sha256": "eccdfb3e264c0fde4811c0267359f0e4da3ff54c7a5ad3b2f602c78573f68c0a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-import-optimum-first-phases.json": {
+      "sha256": "54c92f4a418256513277184dbf2cdb1f581d23df23591d61c5036c4fcb6e8f6c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-import-optimum-python312-analyze_continuous_import-readback.json": {
+      "sha256": "1ac08632b4b0a7df3b42e874f971086c20fa692df741c8e1a36cbf1e170c8edc",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-import-optimum-python312-check_continuous_import_contracts-readback.json": {
+      "sha256": "03f4649b552c9994b62c45ae57277596b8e8595eeedd4a2cc00605767999a88f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-import-optimum-replay-python312.json": {
+      "sha256": "8794f2f1092635451e77edaeb29e932127fb51d0f0cff2a01da9b85f5e7791a2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-import-optimum-runtime-metadata.json": {
+      "sha256": "c5fd2ba6f6ba3d71f8aca03ceed5ae5409f96c92566a9777ce9ed94dabe6d82e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-import-optimum-storage-end.json": {
+      "sha256": "bcd8bd18a419698f71c3379c78dc9395030e9e7ab9069430fdc867bc39f01c0e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-import-optimum-v1.0.1-final-development-controls.json": {
+      "sha256": "5c2bb188d11111cc975dcf5f80d00a330f7a3fa95252b6fb7759c05418371812",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-import-optimum-v1.0.1-first-phases.json": {
+      "sha256": "7416ebf99f1b83d1b290b40a1d34fdc88312def0580bfa5ccefaa77926a01873",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-import-optimum-v1.0.2-development-controls.json": {
+      "sha256": "4602412fda86741be676c5272815f1595ac93b1ceacd0556d12394e84c865fc5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-import-optimum-v1.0.2-first-phases.json": {
+      "sha256": "32d9978d15a1fa181d5232115ca9f50fc07faae8f184a625ef7c2a71f82b09ae",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-import-optimum-v1.0.3-first-phases.json": {
+      "sha256": "d026c709709cac1fa4d50704bdaf2620848815da1f8c577f4afb9a286d0318a5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-import-optimum-v1.0.4-development-controls.json": {
+      "sha256": "a747b27a8aed4aeb2235d4aa8f84d99307329fdda6bfbe84c69455115a475583",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-import-optimum-v1.0.4-first-phases.json": {
+      "sha256": "f437415bb0d3bb47e3d4b2699a53b16a1649fcd9ec57894a3bd5cd5f486b9000",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-import-optimum-verification.json": {
+      "sha256": "cd64dc7abefdd5b35dfb3dd96f01df6717b5a2933df9cabf4d805a8d1590ef45",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-import-optimum-verifier-profile.json": {
+      "sha256": "87e364e1e0b10bbc2bceeccda20959ed2b80776c43063773099c08f118a00e80",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/finite-support-causal-development-controls.json": {
+      "sha256": "ca7f64f6df72bfdfd2a57308bd3e2f5994955be828483da98420e32f5520878f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/finite-support-causal-first-phases.json": {
+      "sha256": "c3f66c68610f0449113821c6857db6a5a9179f4cf452e99b861f190028c19712",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/finite-support-causal-native-baseline.json": {
+      "sha256": "5738996f5a1f6898b9ec6ccd719f44f295003c91d10145252d889c5af3128447",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/finite-support-causal-observation-boundary-controls.json": {
+      "sha256": "d75e45e7c30b8a46749d2d32b93400b24d2150814e7794ebd06f720276c174e8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/finite-support-causal-replay-python311.json": {
+      "sha256": "0b7c58bfacd19543225fd976840dfeba374f6d99c2134d3bd75827a9c81a0a62",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/finite-support-causal-replay-python312.json": {
+      "sha256": "46057b8239a61b3c4fd104c03e0f63b3696cea105e787d05b2d7d84a558f9a29",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/finite-support-causal-runtime-readbacks.json": {
+      "sha256": "7af7c5aa4dfc7dd63d301abc386d717e19aca1f1f9023ab602c4ef4b987ab58e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/finite-support-causal-storage-end.json": {
+      "sha256": "8a5d2914633e452ca8a615d481532ac57cc96594cc7d38bcc208fdc1fd4fef6f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/finite-support-causal-verification.json": {
+      "sha256": "7c8a16b9a38e10abed7871fec4fccf808e2e30c3d21555d1f0a47d5449cf0ac8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/shared-prefix-development-controls.json": {
+      "sha256": "3eba2201db11addb959d2591cf3d5f0aca9067a56302de21b164d7432cb58996",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/shared-prefix-first-phases.json": {
+      "sha256": "65f07e1bb5da2f8674facc59b6fc6465b8d41b690e0c606d0f07e617d79d2c3f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/shared-prefix-native-baseline.json": {
+      "sha256": "87ef90d4227513b7054ade7f65faff47fb1a3ffa5f30fb12bc0f9308380f33fa",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/shared-prefix-replay-python311.json": {
+      "sha256": "6948054c0b0cfc7a4318a53cbca3059372a50e437cc74ea0e88904804d53cb8b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/shared-prefix-replay-python312.json": {
+      "sha256": "1e949eaacb7260ba382d043b147000c37e13530ac632a6ad76f8d5b2299dcb23",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/shared-prefix-runtime-readbacks.json": {
+      "sha256": "d665031c7de5638c9b324cb04508261a141cd761fcf2546c43cf847a7dcf2508",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/shared-prefix-verification-first-failure.json.partial": {
+      "sha256": "0861d2fbe5c7020e1ecce4629df099079cde60e5b83af5c15198d88614d8cf52",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-19/lead-time-development-v2.json": {
+      "sha256": "41b61226e88f42d7b45bab459b79005dc3b17836adb195a5284cb1a297332166",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/lead-time-development.json": {
+      "sha256": "67dd70c49341b955b3229a911e501d58e110bcbec4dc69ded381a6839979784b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/lead-time-first.json": {
+      "sha256": "352ff712219b8d56962c343c7604ed3de3831643edd90ab98830eb5be4a9ebbc",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/lead-time-native.json": {
+      "sha256": "a01340f4c543d66debdab14ae15e20c3f3b982701b8ca13511fc383601f5b04d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/lead-time-python311.json": {
+      "sha256": "42ea8c52ac62fbd6ef00f08fa51a2d42adbf33491ce2df4b5d68bb688b2f464f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/lead-time-python312.json": {
+      "sha256": "ae5a68e6ada2f7727955cc3dcb99d98d7fb289bf2238e2adc0569e929fedb312",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/lead-time-readbacks.json": {
+      "sha256": "1131e5bd7bcc200cf853033482a9a8f8a013b0f467d8c371037bb6ab2bea1e9d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/lead-time-verification.json": {
+      "sha256": "ad15870c5f6996a49b027532350c415f93afc10c21533f0ff9e35e57fe082cc8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/noisy-signal-contract-execution.json": {
+      "sha256": "8071ec78e06ad5c864ba6d17280df9f5a25fda2ce97c5f7a0db9a24d87719344",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/noisy-signal-development.json": {
+      "sha256": "c093e8bc91ba084c4951c3007ab45a3dcbf44916271de47028f5efd77c4e01e4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/noisy-signal-first.json": {
+      "sha256": "66ff2cd4a768746dda3b7cb5a9c8bbbc6cdc27381b21f1e68ca02c24389cb36e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/noisy-signal-native.json": {
+      "sha256": "a17d619aaffb42b0f6079148ff7f0e8c0ec141a62ce95a3cc25bc2c809de2ff6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/noisy-signal-negative-execution.json": {
+      "sha256": "d9a2cb0041d534022857d25e13d390f1f7c409136a12e3fe891683570bf65599",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/noisy-signal-python311.json": {
+      "sha256": "511101372c752bcdde948ac79129325b4c5ee837ec15e97f6103eebfde01b7c0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/noisy-signal-python312.json": {
+      "sha256": "899468e602d2e205865385e28c9dd8f47d551023c022b107bfc89a3ef1c095e5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/noisy-signal-readbacks.json": {
+      "sha256": "3b923615c73c7bf21272236f8a7c8ed921ea5438758fd4916270fa06c4951888",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/noisy-signal-resource-development.json": {
+      "sha256": "316283ca2a4c664c58be0f431df30c12f4d55bd8964d6cee28a7c737bac45ecd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/noisy-signal-resource-first.json": {
+      "sha256": "4ef8882b5c1adb886f08e550cf91c01ee49277a7ce6af90dbe9d7012015ceb3b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/noisy-signal-resource-frozen-snapshot.json": {
+      "sha256": "550f7edb12af7cec1f9fc515fd5b86883c8a7083c05c2235e84d08ca2c0275a4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/noisy-signal-verification.json": {
+      "sha256": "3caedfcdf83245152201c3cf386a83cd4c6604323b5f503d82b3ba179a13155f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/posterior-closure-development-02.json": {
+      "sha256": "f7c5cd6739415e7045597a660f8db960f0ca4bc326481a54834f92b5f485e105",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/posterior-closure-development-03.json": {
+      "sha256": "8e4fea31c66c1c75949bd880c8b4afb4b37afe6bf5157fb9f55e044007c2be81",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/posterior-closure-exact-readback.json": {
+      "sha256": "c9ad9f5ff003a96c38f9950c3250c1b2f6a5b150abf748e2a78cb7946ddc4f03",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/posterior-closure-first.json": {
+      "sha256": "020958cad31544ccd276fe59638092d9b8ee35f846d23b85480336fa497743bd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/posterior-closure-native.json": {
+      "sha256": "4f4632e4b52bb5c947a121fabee1ad2e0bbb3586dd678d291660f55a201f0e17",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/posterior-closure-python311.json": {
+      "sha256": "c5611d8a6463318133655e5c56845d61f8c9945a13a57ab76363ba5105ea500f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/posterior-closure-python312.json": {
+      "sha256": "5d0733e3f3fea045820ab3b021923c1f9152efa83b697a8d2f6aea50430433a2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/posterior-closure-readbacks.json": {
+      "sha256": "fe0145e28bf2c82b1c2b598ea932f888ef903d39d1af6d9bd73b5cf50df52415",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/posterior-closure-supporting.json": {
+      "sha256": "1d40b07ae68f4575f77f7d850738c054a62251f7f488729e44168b0f4107a6ba",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/posterior-closure-v101-first.json": {
+      "sha256": "19727861b82ee3782eb88ae3e32a959a974b4db16f91bcdcea3e05c5126caa16",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/posterior-closure-verification.json": {
+      "sha256": "3791d9f1127d344b1aeb6785ec9fb68834fd20e13795fbaf25316905459a74d4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/delayed-alert-development.json": {
+      "sha256": "a0b9c5aa509aa29111f12f7b54700199de48e2f6a389e866cc031f0b119f0990",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/delayed-alert-first.json": {
+      "sha256": "8e3b749e669c1e2609348133d1aa3ba8edee59f552cbef1ea69dcab683cf1f6d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/delayed-alert-native.json": {
+      "sha256": "957f42bd50e81634d8e4d917266e502b4cc71f5631709363e3cb6142efe497be",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/delayed-alert-python311.json": {
+      "sha256": "28d8b67ce3fb03e162692c15a25a39f55f2680b9c8638083f759b09ee45b34b5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/delayed-alert-python312.json": {
+      "sha256": "0aecbabd10cc2cfca7b6dac2db656c5cd6a680976e9d599cf40029c6ea342619",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/forecast-channel-development-01.json": {
+      "sha256": "7bf154c979ae6ba58cb516527ff2ddc579adc0ccc2113af62c5a062aca6fdd2a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/forecast-channel-development-02.json": {
+      "sha256": "d071b535105826fb87bb12f7a4c7c592cbeec40c2588f9a680574ca800752c91",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/forecast-channel-first.json": {
+      "sha256": "8a5b02baf47d6fc7f492558079d72154df8acf1daafb5a3f7e12bda511e6d44a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/forecast-channel-native.json": {
+      "sha256": "cd6eefcb74cbfac7bb6c52523a7c51d2b834fbd12b52fb45db5082af5136a6a5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/forecast-channel-python311.json": {
+      "sha256": "bf88bba55be4890a387206054eb008256024bdce355b86368e0176feb8ce9707",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/forecast-channel-python312.json": {
+      "sha256": "da0b8f8561ce3fd50bed8b942d51a753fd97f891c46094112e3208768bdedfa3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/forecast-channel-verification.json": {
+      "sha256": "c562ff0f463d0dc05e015a18551cd8ee318c95f7f366dee59fa2bd88c545ed35",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/information-budget-corrected-first.json": {
+      "sha256": "87058d3c353c94961381a5c9e749d186accf17608558d8efc5b4e2a1552341f5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/information-budget-development-01.json": {
+      "sha256": "0ea7e4bc7f654d7ca3d0960ef78d00a50b9240725d63e324a673245ffd2f4ccb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/information-budget-development-correction.json": {
+      "sha256": "0417e1c930cd57e4ed1574caf94d5469cdfcd4d76b98170fa32cf1152ba21a27",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/information-budget-first.json": {
+      "sha256": "677cfb140d3fe47997a1f7773b3488894ac8bad64a4e350c337367962aa5a006",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/information-budget-native.json": {
+      "sha256": "6e12e768425d56fad8eb4c0dbeb7a87f36a24a973c252cbb6504509b5d598079",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/information-budget-python311.json": {
+      "sha256": "e8cc5ce15bdf72fa342b51ccbeed25f2ccf31cca31b1cb03112b3d46dc50f259",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/information-budget-python312.json": {
+      "sha256": "ba79e3a688031ee63e5fe4cef2de2d2e2350bb8db785853a9c002b352daf0956",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/information-budget-verification.json": {
+      "sha256": "86f1a633b2e8ceeb257f9e1043778b71b641d2e23a90bb86c845b2951ae91d39",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/prior-accuracy-development.json": {
+      "sha256": "45a1fce457d023b79c7348fbb678a3ebf1ef2c2da865fbf372299985364f9bf4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/prior-accuracy-first.json": {
+      "sha256": "244f2cc1edfaa7819509f65648a628f64c92ac1ebd7b54dd03e9d30c4a74825c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/prior-accuracy-native.json": {
+      "sha256": "3941008e2421f38ce26b13be4b067cf2cda6c3b0570a8beb51c3ec356da7ad77",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/prior-accuracy-python311.json": {
+      "sha256": "f999405b37697699c294f1e1f54a2fdaabbb813b76c924628bf6f81a1206f75f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/prior-accuracy-python312.json": {
+      "sha256": "c06a9b9704254790c70c79498e4c1c760717b54fd2be57065fe4b5a8a3924c9a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/prior-accuracy-verification.json": {
+      "sha256": "b2acb10b8cfe03d80f27de693c3b8226da9acb70b046a70111da27c27afa2763",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/alert-false-positive-development-retry.json": {
+      "sha256": "ff4832644da3f1d51bb60d8d04e2d76a98657a9d1041b0b2dff7fe66b7f53b2f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/alert-false-positive-development.json": {
+      "sha256": "32e990c0f16e70888b637d325e0b5baa24ce37ca043a01973fe792dd3f30d811",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/alert-false-positive-first.json": {
+      "sha256": "b1730776be1623f4c49b05748d0271dfc6a986479ae1fd1c723856b2257cd98e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/alert-false-positive-native.json": {
+      "sha256": "aae27434d2ee752bbdad3cf2509bcfe64bcff1e1966bb53b45627ac2ce69be23",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/alert-false-positive-python311.json": {
+      "sha256": "9d947a44a34df67eb40bcabb6d5191fabb191eabc84e2e99b7dd1e1421d74b6c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/alert-false-positive-python312.json": {
+      "sha256": "01da2aba77af1bdad8da91ba81fb7b1fa878f0cc07ee3b97892b787a86ecfc9f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/alert-sensitivity-development.json": {
+      "sha256": "170d421fb554f29f592da2d408bf251610c14e38db53fb6a008026077bb63901",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/alert-sensitivity-first.json": {
+      "sha256": "9430e1a58f01b36d010753148b4f4787de4846475c8adebbf707f44ca245ef9d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/alert-sensitivity-native.json": {
+      "sha256": "911d7943ba3b10205b95f09690e2adf5a3e0f07d4321dfff40566a529a0709bc",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/alert-sensitivity-v1.0.1-development.json": {
+      "sha256": "e1915d67c1379a86b438dcac6fca8c7ea3c0f0ffcc0df290dd77e850a05c901e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/alert-sensitivity-v1.0.1-first.json": {
+      "sha256": "4410c6cf9ef6cf5c3fc81f3f32591cf565e7f30ddab5349b86ba0cad800c5cd4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/alert-sensitivity-v1.0.2-development.json": {
+      "sha256": "a3846fbaa76bd98e09022f5c4bd16f124a59e5caeee3d3e8c5de9148264725e2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/alert-sensitivity-v1.0.2-first.json": {
+      "sha256": "fed4d7997286b4943b034a37f22ec85f2c70aea6f6aec197587c09bfa562c5e0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/alert-sensitivity-v1.0.2-python311.json": {
+      "sha256": "e9fa5f09a50d3cb5e4048aefd9204b0d7168df88e458ce8948715ece8a475d69",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/alert-sensitivity-v1.0.2-python312.json": {
+      "sha256": "191ab6e38cd41f82174dccd55e68870570dca6120da4cc9120fee92fe0a4d7a2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/continuous-alert-threshold-development-retry.json": {
+      "sha256": "3bc719809e0d378bc4bb3e52f2faed440593e1bbf2f9eaa160c7810f1fa9b6f0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/continuous-alert-threshold-development.json": {
+      "sha256": "60f8bfe8b7e79347aa366df79abd3e76e3658f0f9eb81d623dc0c1519f3036b2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/continuous-alert-threshold-first-retry.json": {
+      "sha256": "fe5d545ddfaa952622e2abfc06846fe521614f863cb3aa8725228758da269868",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/continuous-alert-threshold-first.json": {
+      "sha256": "20f0593e2702bb973e96b23a37eeb927298e9b9330e7e18b42fe5d2437e601e4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/continuous-alert-threshold-native.json": {
+      "sha256": "d6764163b6c5b373f3b26002a8d0031b9e6d49b334cfd486455b90c13ef15892",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/continuous-alert-threshold-python311.json": {
+      "sha256": "1795bb7559c21deeaf2203757b27940a73fc8b80eccf940dd0b50dc5bc655022",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/continuous-alert-threshold-python312.json": {
+      "sha256": "bc489a0939054591a550904016627f6b02990db45c60be33c2c80129e759f60e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-overnight-development-corrected.json": {
+      "sha256": "56514534e74f7c98364737212d2941b7d1d9decb5e9f2f999714964960aeaa06",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-overnight-development.json": {
+      "sha256": "00cec4345cbf6225436503aa0bc265dc516b9d6d3d33885f3e4da134cffb1253",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-overnight-first-corrected.json": {
+      "sha256": "592e0394deb7fd8ae44f611c43602dd2387f7dd38b7993f494b33f0bfa06fa68",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-overnight-first.json": {
+      "sha256": "f90d218bb0059c6f896fd04d08b3cef1b3825fac21976db47c90bfb1cfb26df9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-overnight-native.json": {
+      "sha256": "c47e1d1f6fcc874353c544091107b3347452cc550c803b1a97049a1f00444d21",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-overnight-python311.json": {
+      "sha256": "074f0ec06d641cab24afae2137cbbdd9625e3c4439882549a21dfe7bf280846c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-overnight-python312.json": {
+      "sha256": "66a1e2f9c5d16e62bafe83f1fafda17f499beb83ce6c77f673d9917b90303219",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-peak-floor-development.json": {
+      "sha256": "020a2fc3cce4ffb5eb87dfb6999793e6375c6b97ff5a9ded0822d716ec802a12",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-peak-floor-first.json": {
+      "sha256": "35c9bcc3fe0b5179a08be0f1e325f0c073a031d0dc1b7032efaf79e27932f05e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-peak-floor-native.json": {
+      "sha256": "f6c1bb658e604edae7f48d09168ca743f5bb2b85958e72b870771c6880f96cbd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-peak-floor-python311.json": {
+      "sha256": "50b5b67a6ca1c2889e32c21584b5984fa19f3e6debacc675cbd8e394a30c845d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-peak-floor-python312.json": {
+      "sha256": "34214a3d7ae3d5ac98d13f035a9a3d5e2a03cce0937a29444b3d9938d9cc1bcb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-peak-shaving-development.json": {
+      "sha256": "08c65a1ce7abedb4623877e1a963eb62f37d4c0432024e315b0a4661a5f30fcb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-peak-shaving-first.json": {
+      "sha256": "78fee9e64007cfc053b1af73448b429f82d006b0afaaeec35a5bc0310179a4cd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-peak-shaving-native.json": {
+      "sha256": "243001b616a61a5da47f326123561ba297e54c962d831c2ef86ee4fe5365e3e2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-peak-shaving-python311.json": {
+      "sha256": "1a520dc2034fcd14a3a34cfad23b76c08a7a26b25c2114327fc70b938c29dd9a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-peak-shaving-python312.json": {
+      "sha256": "1486c0d19b0ef56fb0a5e14af5bf856b67d485177e10c248afa646d081a9b118",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-peak-shaving-timing-check.json": {
+      "sha256": "a7b10b8972d8e1f3a40b9bdc078d3199e8a7964c5ac6329908e74a104e872f6a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-telemetry-delay-development.json": {
+      "sha256": "5ea594dcfe4360a9de419e70b05ba767aeee93af03fb0062cff0b30e60296603",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-telemetry-delay-first.json": {
+      "sha256": "4d8458b8cdcfff83e43de6d8dc0d2e533cce1b9b57eb8ecbc90d698b44f64aeb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-telemetry-delay-native.json": {
+      "sha256": "6f856c6df077fef2415df88cf6fa8097d8ec4b4c9ce4ed168f7b04a976a1d6a2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-telemetry-delay-python311.json": {
+      "sha256": "775889922ef880f852a565bb214b509b2ac67eaba6519d33c7b80e34cffdb476",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-telemetry-delay-python312.json": {
+      "sha256": "87cd597b746b0d3e1752dbf14d111a4da5025663f86d91514aeb83ae95e06c4a",
+      "reason": "host or secret pattern"
+    },
+    "successors/causal-time-v1/history/1.0.0/source-evidence.tar.gz": {
+      "sha256": "4305ec1930d8bcb3fb414aaf56ba072b629d12b14eb43b35e27557d8000be06e",
+      "reason": "source material"
+    },
+    "successors/metered-peak-shaving-v1/raw/datapackage.json": {
+      "sha256": "93500241f4bb19f84f2668b100f53ec531e0c7dcbfa5d8759425c1375d588670",
+      "reason": "third-party source"
+    },
+    "successors/metered-peak-shaving-v1/raw/household-hourly.csv": {
+      "sha256": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+      "reason": "third-party source"
+    },
+    "successors/metered-peak-shaving-v1/raw/processing.ipynb": {
+      "sha256": "355932c852148b845dca679acdf855d3f2d01128dc5a38e1df794163d63a3116",
+      "reason": "third-party source"
+    }
+  }
+}

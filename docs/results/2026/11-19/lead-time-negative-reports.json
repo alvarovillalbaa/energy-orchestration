@@ -1,0 +1,150 @@
+{
+  "checker_sha256": "6b8aa206e64e0ace3b2686cfe89bd6a81eb2c98db4f4f89d75bfed4bb369d845",
+  "checks": [
+    {
+      "mutation": "freeze",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "AUDITED_REPORT_INTEGRITY"
+        },
+        {
+          "code": "FREEZE_BINDING"
+        }
+      ]
+    },
+    {
+      "mutation": "physical",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "AUDITED_REPORT_INTEGRITY"
+        },
+        {
+          "code": "EVIDENCE_BOUNDARY"
+        }
+      ]
+    },
+    {
+      "mutation": "actuation",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "AUDITED_REPORT_INTEGRITY"
+        },
+        {
+          "code": "EVIDENCE_BOUNDARY"
+        }
+      ]
+    },
+    {
+      "mutation": "measurements",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "AUDITED_REPORT_INTEGRITY"
+        },
+        {
+          "code": "NO_NEW_MEASUREMENTS"
+        }
+      ]
+    },
+    {
+      "mutation": "missing_role",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "AUDITED_REPORT_INTEGRITY"
+        },
+        {
+          "code": "COMPLETE_ROLE_MATRIX"
+        }
+      ]
+    },
+    {
+      "mutation": "missing_frontier",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "AUDITED_REPORT_INTEGRITY"
+        },
+        {
+          "code": "COMPLETE_FRONTIER"
+        },
+        {
+          "code": "FRONTIER_RECONSTRUCTION"
+        }
+      ]
+    },
+    {
+      "mutation": "missing_certificate",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "AUDITED_REPORT_INTEGRITY"
+        },
+        {
+          "code": "COMPLETE_CERTIFICATES"
+        }
+      ]
+    },
+    {
+      "mutation": "wrong_signal",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "AUDITED_REPORT_INTEGRITY"
+        },
+        {
+          "code": "FRONTIER_RECONSTRUCTION"
+        }
+      ]
+    },
+    {
+      "mutation": "cold_support_promotion",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "AUDITED_REPORT_INTEGRITY"
+        }
+      ]
+    },
+    {
+      "mutation": "battery_reset",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "AUDITED_REPORT_INTEGRITY"
+        }
+      ]
+    },
+    {
+      "mutation": "false_import",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "AUDITED_REPORT_INTEGRITY"
+        },
+        {
+          "code": "FRONTIER_RECONSTRUCTION"
+        }
+      ]
+    },
+    {
+      "mutation": "false_frontier",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "AUDITED_REPORT_INTEGRITY"
+        },
+        {
+          "code": "FRONTIER_RECONSTRUCTION"
+        }
+      ]
+    }
+  ],
+  "complete_report_integrity_mutations_refused": 12,
+  "scope": "Audited byte/semantic binding;does not independently repeat global proof for forged reports.",
+  "status": "PASS",
+  "study_sha256": "ba03264e4961c9515aed0cc687d3ad99daae6037fd100c4fe3787c85384cbc4e"
+}

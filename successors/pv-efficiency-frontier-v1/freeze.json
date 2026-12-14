@@ -1,0 +1,11 @@
+{
+  "before_first_efficiency_frontier": true,
+  "files_sha256": {
+    "README.md": "c05f370b4873b656ce7ff492a735908e5e93557546759166d6851ab35ab6c273",
+    "frontier.py": "c58e16a18962e594ad628dee5397aec8e08851753b87580005fb2a31a901c4a1",
+    "protocol.json": "79628f482e1519f40b9447bee3107ad85ca15e27699fb68651e9d9e9fc9f34fb",
+    "run.py": "712ffe0d611ff11629951e0802ff93dabbce24ecd2837e7f403e696a4eb45f55",
+    "tests/test_frontier.py": "a84abc4e6816a113bd67ad7374f81cf93161c3b51775e4b9a73ee0d77377e7e9"
+  },
+  "version": "en03/pv-efficiency-frontier/1.0.0"
+}

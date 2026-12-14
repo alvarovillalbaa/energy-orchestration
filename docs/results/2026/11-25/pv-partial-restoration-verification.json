@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "version": "en03/pv-partial-restoration/1.0.0",
+  "source": {
+    "producer": "solar-capture",
+    "producer_version": "en01/pv-ten-second-ramps/1.0.0",
+    "dataset_doi": "10.48726/6hayh-x0h25",
+    "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "native_AC_mean_units": "mW",
+    "native_seconds": 10,
+    "delivery_target_seconds": 300,
+    "parent_receipt_sha256": "9528803b7821c2e162085a7c01c705bd7fdd54efa0bb53310d35afb05822624e"
+  },
+  "files_sha256": {
+    "successors/pv-partial-restoration-v1/freeze.json": "e423249301f908e8a93eac195ec78a87112450a7308b785c1f9862722385aa32",
+    "successors/pv-partial-restoration-v1/results/first-attempt.json": "96276ece97d7a86da4cdbc9a7208a895d91898728ce9c957fd2a08358df43d71",
+    "successors/pv-partial-restoration-v1/results/selection.json": "17093fed511e2e80e912181e21db3f6e1b364c5d2ae68367aaffdf95be51ecf5",
+    "successors/pv-partial-restoration-v1/results/study.json": "e8a1cfccf16065a49942d626a478f34b2446e06a158972ac6b3dfbf06407f2b3",
+    "docs/results/2026/11-25/pv-partial-restoration-findings.md": "09520967a8203beadd851e70f683246e62781e053c0b5d36c6558e998b4e8f9c"
+  },
+  "primary": {
+    "criterion_met": false,
+    "cap_W": 2100,
+    "reference_and_selected_retained_fraction": "1",
+    "reference_and_selected_support_days": 13,
+    "reference_and_selected_passing_days": 55,
+    "evaluation_days": 56,
+    "selected_minus_reference_delivered_Wh": "0"
+  },
+  "secondary_4620_W": {
+    "selected_retained_fraction": "1/4",
+    "selected_support_days": 13,
+    "reference_passing_days": 54,
+    "selected_passing_days": 51,
+    "selected_minus_reference_delivered_kWh_rounded": 363.334,
+    "retrospective_best_month_matched_fraction": "1/2",
+    "retrospective_best_month_matched_support_days": 14,
+    "retrospective_best_month_matched_passing_days": 55,
+    "retrospective_best_month_matched_gain_kWh_rounded": 325.647
+  },
+  "checks": {
+    "june_seed_dates": 14,
+    "june_selection_dates": 11,
+    "retained_excluded_dates": 10,
+    "selection_persisted_before_evaluation": true,
+    "endpoint_policy_day_commitments_and_stock_reconciled": 224,
+    "independent_development_policy_days": 220,
+    "independent_evaluation_policy_days": 1120,
+    "independent_dispatch_bins": 11577600,
+    "distinct_backward_stock_envelopes": 3221,
+    "capture_python": "3.12.14",
+    "replay_python": "3.11.16",
+    "byte_identical_replay_in_existing_checkout": true,
+    "socket_creation_and_dns_probes_denied": 2,
+    "wrong_pin_and_duplicate_capture_refused": true,
+    "successor_unit_tests_per_python": 4,
+    "owner_unit_tests": 13,
+    "owner_native_runs_replayed": 270,
+    "owner_native_decisions_replayed": 25920,
+    "owner_native_failed_runs": 0,
+    "workspace_unit_tests": 18,
+    "owner_git_diff_check": "PASS"
+  },
+  "scope": "Retrospective selection and evaluation on a single archived AC source and modeled terminal inventory. Historical support is a rule and same-period fixed-grid gains are diagnostic. Real telemetry timing, converter and battery response, and prospective replication remain open."
+}

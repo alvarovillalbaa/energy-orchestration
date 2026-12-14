@@ -1,0 +1,9 @@
+{
+  "version": "en03/pv-window-timing-oracle/1.0.0",
+  "question": "How much delivery can perfect within-window timing recover while preserving every causal window energy budget and actual ten-second power constraints?",
+  "parent_freeze_sha256": "93facab89dcda83258dd1e39a66500a9dc5c9c2042e9a84fc0795a01ff048cc1",
+  "parent_result_sha256": "3f34a5db15aff974f2d85f1170b469513e48a321a588e901f330a491b7becdc9",
+  "registration": "Derived after the fixed causal comparison. The coarse bounds are known. Freeze the constructive solver before evaluating the ten-second witness.",
+  "design": "Share the original clocks, dates, stock carry, requested energy in every five-minute window, upper request power and converter settings. The retrospective arm additionally knows all thirty generation values in its own five-minute block. Construct ten-second requests under the original target cap and verify exact service and service-plus-stock bounds at every block boundary.",
+  "deliverable": "Exact per-segment service, inventory and digest-bound witness, paired differences from flat and remaining distance to the parent coarse upper bound. Exact optimality is conditional on realized window totals and the admitted modeled battery."
+}

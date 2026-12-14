@@ -1,0 +1,38 @@
+{
+  "study": "en03/pv-learned-window-shape/1.0.0",
+  "status": "PASS",
+  "artifacts_sha256": {
+    "successors/pv-learned-window-shape-v1/freeze.json": "09d64abd376059fc40237310ff9c457393ce7de98ceead66957108658dc1db00",
+    "successors/pv-learned-window-shape-v1/results/first-attempt.json": "7571353a2c634a90839bb1abc696f1089b2cb3b52fd95ed14bd2b435afb773ae",
+    "successors/pv-learned-window-shape-v1/results/model.json": "ae513fc6fe6f8ae31b1512fb40a20bd9dc5c19225b676aefbd9723d9ebb477e4",
+    "successors/pv-learned-window-shape-v1/results/selection.json": "592aaf4e401e905a96fee60f8619a7d7ddb4158016e8458b99f337da47f7de31",
+    "successors/pv-learned-window-shape-v1/results/study.json": "19e4544d12652b7aea055c2c44f392a52db1a11fcf40e5a7c567695eb4a4746f",
+    "successors/pv-causal-window-shape-v1.0.1/results/study.json": "3f34a5db15aff974f2d85f1170b469513e48a321a588e901f330a491b7becdc9",
+    "successors/pv-window-timing-oracle-v1/results/study.json": "dc545bb916a55ac794e3397971940d2f208a9d5a8fdc66cdc76696d1c845e769"
+  },
+  "checks": {
+    "fitting_windows_redecoded_from_raw_timestamp_labels": 2592,
+    "exact_hourly_fit_outputs_reconciled": 144,
+    "ridge_normal_equations_checked_within_propagated_coefficient_rounding": 108,
+    "preholdout_selection_windows": 1726,
+    "holdout_days": 62,
+    "holdout_windows": 17842,
+    "heldout_window_arm_exact_energy_checks": 124894,
+    "parent_flat_exact_segment_checks": 201,
+    "selected_and_flat_roles_with_independent_stock_witness": 6,
+    "selected_and_flat_witness_bin_updates": 3211560,
+    "positive_selected_gain_each_month": true,
+    "focused_unit_tests": 4,
+    "owner_unit_tests": 13
+  },
+  "isolated_replay": {
+    "capture_python": "3.12",
+    "replay_python": "3.11",
+    "files": 19,
+    "bytes": 5142693,
+    "denied_python_socket_and_dns_probes": 2,
+    "byte_identical_model_selection_and_results": true,
+    "refusals": ["wrong freeze pin", "repeat capture", "changed timing optimum", "changed fitted model", "changed source projection"]
+  },
+  "scope": "One historical inverter with ordered fitting, selection and evaluation dates. Results report modeled AC delivery at fixed energy budgets. Other sites, measured storage and field telemetry remain unverified."
+}

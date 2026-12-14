@@ -1,0 +1,7 @@
+{
+  "study": "en03/solar-hakadi-persistence/1.0.0",
+  "producer_receipt_sha256": "af9e178c0bce8c358614c4c43900b38927b3a126654f52e8234eac4590430e1f",
+  "producer_study_sha256": "7bc051a0005eed05616f44c22f9ea3493b8a5fba14b0e6376f13de11dce29e29",
+  "persistence_equivalent_ms": [0, 1, 50, 100, 200, 500, 1000, 2000],
+  "purpose": "Join the verified EN-02 traced power and work with the frozen TalTech request. Certify the integer minima on the entire continuous persistence interval using adjacent-duration corners. Bound the maximum common derating over the tested durations and over the full duration interval."
+}

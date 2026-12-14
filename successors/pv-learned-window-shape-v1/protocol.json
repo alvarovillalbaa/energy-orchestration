@@ -1,0 +1,19 @@
+{
+  "version": "en03/pv-learned-window-shape/1.0.0",
+  "question": "Can a forecast fitted before July improve delivered energy over the flat five-minute commitment at identical per-window energy?",
+  "parent_freeze_sha256": "93facab89dcda83258dd1e39a66500a9dc5c9c2042e9a84fc0795a01ff048cc1",
+  "parent_result_sha256": "3f34a5db15aff974f2d85f1170b469513e48a321a588e901f330a491b7becdc9",
+  "oracle_freeze_sha256": "7834e1603ddd4c4480449818f2393b469a59216b3db2c61bfe0d677789a99275",
+  "oracle_result_sha256": "dc545bb916a55ac794e3397971940d2f208a9d5a8fdc66cdc76696d1c845e769",
+  "fit_dates": ["2023-06-16", "2023-06-25"],
+  "selection_dates": ["2023-06-25", "2023-07-01"],
+  "ridge_power_mW": 100000,
+  "quiet_spread_mW": 300000,
+  "coefficient_scale": 1000000000,
+  "arms": ["flat", "clock", "history_half", "history_full", "combined_half", "combined_full", "combined_quiet_half"],
+  "fit": "Build six outcomes from nonoverlapping fifty-second means minus the realized target-window mean. Hourly climatology averages these centered outcomes by source-clock hour on fitting dates. History regression uses the six centered fifty-second means of the preceding block, its last ten-second reading minus its mean, its mean, and its maximum-minus-minimum spread. Fit a shared ridge matrix with diagonal N times the square of the registered power scale in feature units. The combined arm adds hourly climatology to a history regression fitted on the residuals. Store coefficients at the registered fixed-point precision before selection.",
+  "timing": "At issue use only source-clock hour, thirty completed nonnegative generation means, and the frozen coefficients. Form six target levels by adding the forecast deviations to the baseline mean, then shrink the entire centered shape to the original zero and 4620 W limits if required. Quantize by floor and largest remainder on the inherited exact power grid so that thirty bins request exactly the baseline's energy. Candidate blends are named in arms. On the quiet-gated arm the forecast weight is zero above the registered history spread.",
+  "selection": "For each inherited converter mode including zero stock, choose the candidate delivering most total AC energy on the six selection dates. Ties follow arms order. Inventory starts empty in each split and after gaps, and carries through observed continuity. Persist both the fitted model and selection before scoring the holdout.",
+  "evaluation": "Retain all fixed arms, selected-versus-flat delivered energy, day signs, directional power, exact aggregate and per-segment requested energy, and fraction of the exact same-tape oracle gain recovered. The primary comparison is the June-selected candidate at 4620 W. Validate segment equality of the flat reference and upper bound for every fixed arm. Report forecast shape error in the six centered groups as a separate descriptive diagnostic.",
+  "scope": "Same TalTech archive as the parent. This is a new chronological analysis of previously used holdout dates. The modeled storage conditions, ideal local generation measurement for dispatch, and flexible intrablock service assumptions are inherited."
+}

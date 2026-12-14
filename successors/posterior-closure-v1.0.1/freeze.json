@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "archive.py": "7963b2fcb91c244861a4f0ca6d3c95366043ff21e8a097547380d2a6fdfbb630",
+    "audit.py": "d3c81c72c674fa96c26528e235bf406e8b6c062fc26d5eef698be7eb6ab12208",
+    "deviation.md": "1a94d2d3c52067071c197302b3c5b11c59cb393f1455fe06b2367e5417895eb3",
+    "kernel.py": "3cee10a876379deff769848d47f87cd713b6a72853e15ce4fc6a6d27e57495de",
+    "protocol.json": "c1de57be3b4a19b23d4468dbf7976688b6b760f34944e88421ba92dd616042ae",
+    "record.py": "ea6a05e32ba6ddfa1dddaa27c5aa43b572a369d626c8b91b11d8f287e3b337d6",
+    "reference.md": "dea597da86b8b6d5e091cecb16ffc6b2818c4491bfa549a48b6ba91fe192de0f",
+    "source-binding.json": "1aa43f427ad72fca736921b49852129cd9f9b2dce6b61677a612349f311a29a5",
+    "study.py": "cbe01fde49d87be7afec702d73cb26ec2e9b6c2d5f34b7c8056c53193fb14c67",
+    "tests/unit/test_closure.py": "f39d714a88db6ee948cc7f22895770692739f5ea266a708fb8b6779946e53727"
+  },
+  "recorded_at": "2026-11-21T22:58:28.805646+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "en03/posterior-closure/1.0.1"
+}

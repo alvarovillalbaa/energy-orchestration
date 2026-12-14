@@ -1,0 +1,13 @@
+{
+  "study": "en03/solar-sodium-lossy-stock/1.0.0",
+  "ideal_receipt_sha256": "765c32cd500d7ea9a46a9d3a89c6aad60c5605041a8f85f7ed4fddaeac6b8563",
+  "solar": {
+    "study_path": "successors/pv-slew-lossy-stock-v1/results/study.json",
+    "study_sha256": "e9e8c940d76b77bbaf7a54af063cbe103690e859e58cae99946ba76a499a5a4b",
+    "receipt_path": "docs/results/2026/12-02/pv-slew-lossy-stock-verification.json",
+    "receipt_sha256": "f562841777ecad7539e3a3b9fc12cd70aef2426536a201b51572a366e603cb9b"
+  },
+  "charge_ratings": ["minimum", "midpoint", "inherited"],
+  "cutoffs_mV": [2050, 3800, 5],
+  "reference_cutoffs_mV": [2700, 3000, 3200, 3500]
+}

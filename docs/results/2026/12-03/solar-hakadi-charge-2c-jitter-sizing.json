@@ -1,0 +1,102 @@
+{
+  "cells_per_series_string": 2,
+  "charge_AC_W": "809290368017/798000000",
+  "charge_efficiency": "9/10",
+  "charge_window_ms": 10000,
+  "current_bias_bound_A": "1/100000",
+  "pack_terminal_requirement_W": "2427871104051/2660000000",
+  "quarter_ms": 2500,
+  "reserve_target_pack_W": "2430531104051/2660000000",
+  "reserve_W": 1,
+  "tolerance_A": "1/10000",
+  "voltage_bias_bound_V": "1/20000",
+  "voltage_tick_V": "1/10000",
+  "preceding_discharge_label_C": 2,
+  "kind": "post_2c_archive_charge_and_start_offset_sizing",
+  "producer_study": "en02/hakadi-charge-2c-jitter/1.0.0",
+  "support": "fixed TalTech dispatch and post-2C archive recharge with independent constant start shifts, fixed quarter compatibility, static sensor biases, and inherited even-sharing discharge bounds",
+  "status": "PASS",
+  "radius_tick_ms": "1/10",
+  "charge_rows": [
+    {
+      "count": 83,
+      "cap_V": "80731/20000",
+      "attained_radius_ms": "129/5",
+      "excluded_radius_ms": "259/10",
+      "max_relative_start_error_ms": "258/5",
+      "worst_bias_adjusted_peak_V": "80709/20000",
+      "worst_quarter_gap_A": "51703851631/517120000000000",
+      "witness_terminal_power_lower_W": "458967336507182190844267439/501399552000000000000000",
+      "witness_reserve_lower_W": "175981561209392124687569387/66686140416000000000000000"
+    },
+    {
+      "count": 83,
+      "cap_V": "101/25",
+      "attained_radius_ms": "129/5",
+      "excluded_radius_ms": "259/10",
+      "max_relative_start_error_ms": "258/5",
+      "worst_bias_adjusted_peak_V": "80709/20000",
+      "worst_quarter_gap_A": "51703851631/517120000000000",
+      "witness_terminal_power_lower_W": "458967336507182190844267439/501399552000000000000000",
+      "witness_reserve_lower_W": "175981561209392124687569387/66686140416000000000000000"
+    },
+    {
+      "count": 83,
+      "cap_V": "1019/250",
+      "attained_radius_ms": "129/5",
+      "excluded_radius_ms": "259/10",
+      "max_relative_start_error_ms": "258/5",
+      "worst_bias_adjusted_peak_V": "80709/20000",
+      "worst_quarter_gap_A": "51703851631/517120000000000",
+      "witness_terminal_power_lower_W": "458967336507182190844267439/501399552000000000000000",
+      "witness_reserve_lower_W": "175981561209392124687569387/66686140416000000000000000"
+    },
+    {
+      "count": 84,
+      "cap_V": "101/25",
+      "attained_radius_ms": "129/5",
+      "excluded_radius_ms": "259/10",
+      "max_relative_start_error_ms": "258/5",
+      "worst_bias_adjusted_peak_V": "80709/20000",
+      "worst_quarter_gap_A": "51703851631/517120000000000",
+      "witness_terminal_power_lower_W": "38708088621087654649516531/41783296000000000000000",
+      "witness_reserve_lower_W": "75952937084171463585698623/5557178368000000000000000"
+    }
+  ],
+  "minimum_count_certificate": {
+    "minimum_parallel_strings": 83,
+    "excluded_smaller_through_count": 82,
+    "closed_cell_cap_interval_V": [
+      "80709/20000",
+      "1019/250"
+    ],
+    "closed_supported_radius_interval_ms": [
+      "0",
+      "129/5"
+    ],
+    "first_excluded_radius_ms_at_minimum_count": "259/10"
+  },
+  "same_cap_comparison": {
+    "cap_V": "101/25",
+    "compared_counts": [
+      83,
+      84
+    ],
+    "shared_witness_additional_reserve_W": "5529726945869664949930933/501399552000000000000000"
+  },
+  "inherited_discharge": {
+    "discharge_AC_requirement_W": "1015",
+    "stock_AC_requirement_Wh": "814529999/15000000",
+    "minimum_discharge_AC_lower_W_over_15_settings": "47016972567/31250000",
+    "minimum_discharge_work_AC_lower_Wh_over_15_settings": "271181069649/2500000000",
+    "archived_profile_count": 56,
+    "discharge_settings": 15,
+    "reference_join_charge_cap_ticks_for_discharge_rows": 41000
+  },
+  "source_sha256_from_workspace": {
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-charge-2c-count-sizing.json": "e04fe891636e30bfa1b87f22075324e2806aa18b6edac82896dbbe47c7b6f436",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-2c-jitter-verification.json": "b6398556f4753ba5588f8ab05ee6e8879b9cdf0106f56ca61a9818ecbb4921ad",
+    "storage-density/successors/hakadi-charge-2c-jitter-v1/freeze.json": "1701dc7ce13fec29509bf31197bfd3585b48b34c0caec786fc4f554fa938a10d",
+    "storage-density/successors/hakadi-charge-2c-jitter-v1/results/study.json": "1c0e5ae7548d426bd94745cbf8ef5e557704db8091946b32e5ba9fb5fab65226"
+  }
+}

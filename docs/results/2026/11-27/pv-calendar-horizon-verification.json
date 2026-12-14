@@ -1,0 +1,137 @@
+{
+  "study": "en03/pv-calendar-horizon/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "a4b89b165e33f32ff7bea9da9e0e5be942f56f2e90dd2df93f84e54066248d99",
+  "source": {
+    "dataset": "https://data.taltech.ee/records/6hayh-x0h25",
+    "doi": "10.48726/6hayh-x0h25",
+    "producer": "solar-capture",
+    "producer_version": "en01/pv-ten-second-ramps/1.0.0",
+    "producer_receipt": "solar-capture/docs/results/2026/11-25/pv-ten-second-ramps-verification.json",
+    "producer_receipt_sha256": "da1e2e10c971ec4420f467e78cf49dcbf5683f54554b174af3a9bc279bdce296",
+    "producer_projection": "solar-capture/successors/pv-ten-second-ramps-v1/power.csv.gz",
+    "producer_projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "consumer_calendar_receipt": "docs/results/2026/11-27/pv-calendar-handoff-verification.json",
+    "consumer_calendar_receipt_sha256": "aedfd66fd87579b143a86dc87226f1e6093f8e67556941790f652d3637b1bb9d",
+    "stock_units": "Wh of deliverable modeled stock",
+    "profile_count": 56
+  },
+  "primary": {
+    "cases": 1488,
+    "finite_first_failures": 798,
+    "indefinite_guarantees": 690,
+    "cutoff_only": 0,
+    "case_examples": {
+      "90pct_conversion_55pct_retention_radius_8": {
+        "parent_invariant_retention": "921253090/1759368863",
+        "status": "indefinite"
+      },
+      "90pct_conversion_55pct_retention_radius_9": {
+        "failure_opening_Wh": "24142843965511512461/2764800000000000000",
+        "first_failure_day": 10,
+        "profile_path": [
+          "2023-08-15",
+          "2023-08-19",
+          "2023-08-19",
+          "2023-08-19",
+          "2023-08-19",
+          "2023-08-19",
+          "2023-08-19",
+          "2023-08-19",
+          "2023-08-19",
+          "2023-08-28"
+        ],
+        "required_opening_Wh": "98299079/11250000",
+        "status": "finite_failure"
+      },
+      "90pct_conversion_55pct_retention_radius_38": {
+        "failure_opening_Wh": "78884977567/10800000000",
+        "first_failure_day": 2,
+        "profile_path": [
+          "2023-07-12",
+          "2023-08-19"
+        ],
+        "required_opening_Wh": "92125309/12000000",
+        "status": "finite_failure"
+      },
+      "88pct_conversion_full_retention_radius_38": {
+        "failure_opening_Wh": "23268391673/2700000000",
+        "first_failure_day": 3,
+        "profile_path": [
+          "2023-07-12",
+          "2023-08-19",
+          "2023-08-28"
+        ],
+        "required_opening_Wh": "700750607/75000000",
+        "status": "finite_failure"
+      },
+      "87pct_conversion_full_retention_radius_0": {
+        "first_failure_day": 83,
+        "failure_opening_Wh": "12850817669/1800000000",
+        "required_opening_Wh": "307943349/40000000"
+      }
+    }
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": 5,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "independent_backward_audit": {
+      "failing_path_days_verified": 4161,
+      "finite_failure": 798,
+      "graph_cases": 1488,
+      "indefinite": 690,
+      "invariant_edge_checks": 1418214,
+      "planning_horizons": 168,
+      "status": "PASS",
+      "study_sha256": "2a2ea1d0dc899c255f306115fd6d89b1638a99fd1dcbfc23ceeb9f3419acfeff"
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 26,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 3941163,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "false witness stock",
+        "impossible shorter guarantee",
+        "false first radius"
+      ]
+    },
+    "native_unit_tests": 13,
+    "native_replay": {
+      "runs": 270,
+      "decisions": 25920,
+      "failed_runs": 0,
+      "status": "PASS"
+    },
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/pv-calendar-horizon-v1/freeze.json": "a4b89b165e33f32ff7bea9da9e0e5be942f56f2e90dd2df93f84e54066248d99",
+    "successors/pv-calendar-horizon-v1/results/first-attempt.json": "d66782b9a3fc1f9e11894dd1706b2faee8bdb9c2131c0ecbecc9203567fa38c2",
+    "successors/pv-calendar-horizon-v1/results/study.json": "2a2ea1d0dc899c255f306115fd6d89b1638a99fd1dcbfc23ceeb9f3419acfeff",
+    "successors/pv-calendar-horizon-v1/results/audit.json": "1a2d7d1e82beaca3495451dec50e5bb6cc30391b870b9806bb63e83fcbb2f707",
+    "successors/pv-calendar-horizon-v1/results/export-manifest.json": "42cb4ca043042982b123ae6ad895d374b0bf4ed86e8042e0a39845956fa9e379",
+    "docs/results/2026/11-27/pv-calendar-horizon-findings.md": "9d543ced70d948f0b36c1081f985bcab60081a27c74b01c33d1b556354c4d975"
+  },
+  "evidence_boundary": "Exact first failures and indefinite certificates for a retrospective graph of reused TalTech profiles. Daily stock maps are inherited from an independently audited source comparison. All paths start full. Model assumptions about uncertainty support, measured battery retention and field delivery remain unverified."
+}

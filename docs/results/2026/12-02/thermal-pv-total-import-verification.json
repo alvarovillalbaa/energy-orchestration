@@ -1,0 +1,174 @@
+{
+  "checks": {
+    "cross_runtime_isolated_export": {
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory write"
+      ],
+      "focused_unit_tests_per_runtime": 3,
+      "fresh_installation": false,
+      "gitless": true,
+      "incorrect_pins_refused": [
+        "freeze",
+        "study"
+      ],
+      "independent_audit": {
+        "accepted_quarters_checked": 8729,
+        "freeze_sha256": "39a17d26c465f8d0bd02588d6a1de35ca83ef419fa8a191668131107b5bc2903",
+        "independent_grid_optima": 2025,
+        "projected_rows_checked": 794880,
+        "status": "PASS",
+        "study_sha256": "8983c458ebb718b4ca8ae1f9c14859c433265afd38ba93a4a8b1a7754602c4b2",
+        "ten_second_slots": 34992000
+      },
+      "logical_bytes": 15477353,
+      "payload_bytes_copied": 0,
+      "runtimes": {
+        "3.11": "Python 3.11.16",
+        "3.12": "Python 3.12.14"
+      },
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "temporary_tree_removed": true
+    },
+    "exhaustive_fixture_cases": 2000,
+    "owner_unit_tests": 13,
+    "staged_hashes": 114,
+    "temporary_verification_script_removed": true
+  },
+  "date": "2026-12-02",
+  "files_sha256": {
+    "docs/results/2026/12-02/thermal-pv-total-import-findings.md": "87bf977b638ee810fc81031447cc6f47bcbad8185d5b8296e93a73ac703545f5",
+    "successors/thermal-pv-total-import-v1/README.md": "cd6d35287de8d788c93a07bf95a1d03bcc4539d063345a14daf445a3b30b8a0c",
+    "successors/thermal-pv-total-import-v1/audit_total_import.py": "4e23a36c6cc6b245178139b5839ab1c3a4708dd050b07682c49c067408701fbf",
+    "successors/thermal-pv-total-import-v1/dispatch_import.py": "841f2bd27e85367d20ab63d68d13f2d068353f45f379c8104b75e7e824d5e8e7",
+    "successors/thermal-pv-total-import-v1/freeze.json": "39a17d26c465f8d0bd02588d6a1de35ca83ef419fa8a191668131107b5bc2903",
+    "successors/thermal-pv-total-import-v1/protocol.json": "3de8d75083a1ce6254a1c21a713035d48152a92adb0dc49680eb74204510a550",
+    "successors/thermal-pv-total-import-v1/results/export-manifest.json": "eaa1ecbccea3b321bad706336455b8f8892a75ef342262ea38a15a718b73d77c",
+    "successors/thermal-pv-total-import-v1/results/first-attempt.json": "9154d149e99f568e5027d6af0d41e55f7df86dc68871cc560f3e02b97590025c",
+    "successors/thermal-pv-total-import-v1/results/study.json": "8983c458ebb718b4ca8ae1f9c14859c433265afd38ba93a4a8b1a7754602c4b2",
+    "successors/thermal-pv-total-import-v1/run_total_import.py": "172daa9f1d8b9f3c1c1c2a271817ded6454b0ab8aab2fe6fa5b2b4d5b23de7e6",
+    "successors/thermal-pv-total-import-v1/tests/test_import.py": "1bba6fa1ab757e6062f55255f30398ff3b128171dfb9841bd61f8466ed354ee3"
+  },
+  "ledger_explanation_checks": {
+    "closing_stock_1_kWh": 2025,
+    "equal_local_battery_charging_by_path": 675,
+    "exact_nineteen_percent_cap_savings": 1350,
+    "matched_cap_previous_minimum_grid_charge": 2025,
+    "prior_midpoint_increases_that_now_decrease": 253
+  },
+  "parent_receipt": {
+    "path": "docs/results/2026/11-28/thermal-pv-grid-charge-energy-verification.json",
+    "sha256": "f058614d212010a633fff98895ce4821762be8d99d460627c39622f02c8d34c1"
+  },
+  "primary": {
+    "assisted_minimum": {
+      "attaining_grid_charge_AC_kWh": {
+        "max": "8660441280182656659499/1749600000000000000000",
+        "median": "10/9",
+        "min": "10/9"
+      },
+      "attaining_grid_charge_premium_AC_kWh": {
+        "max": "0",
+        "median": "0",
+        "min": "0"
+      },
+      "change_from_assisted_minimum_AC_kWh": {
+        "max": "0",
+        "median": "0",
+        "min": "0"
+      },
+      "grid_first_paths_higher_than_assisted_minimum": 0,
+      "matched_cap_reduction_from_grid_first_AC_kWh": {
+        "max": "966701054596531888996028672475746984269306609044801955392624567627344069680451174973674578394175706478162082774368284857122547341303739896237941/130143506465949156190236434946497766054064683774472079572956135207715420968370601978414592938492658594142748946517483224133200000000000000000000",
+        "median": "647952681320900620691/240000000000000000000",
+        "min": "0"
+      },
+      "minimum_total_import_AC_kWh": {
+        "max": "783468837334102033693111/5832000000000000000000",
+        "median": "23072396727463562096861/400000000000000000000",
+        "min": "15037655829825792827031363136743351595972485818174686893660247578248820863013062614145125553565368092291697044111825232845594802229789991/551811061000359502647794053307597322237512731685437760250047640983056479720398151763981419189355231483122296677155600000000000000000000"
+      },
+      "paid_premium_paths": 0,
+      "paths_higher_than_assisted_minimum": 0,
+      "paths_lower_than_assisted_minimum": 0,
+      "strictly_lower_than_grid_first": 593
+    },
+    "midpoint": {
+      "attaining_grid_charge_AC_kWh": {
+        "max": "3629466503337744541/1944000000000000000",
+        "median": "3078177916394645651/5832000000000000000",
+        "min": "39372302740459130021/83980800000000000000"
+      },
+      "attaining_grid_charge_premium_AC_kWh": {
+        "max": "0",
+        "median": "0",
+        "min": "0"
+      },
+      "change_from_assisted_minimum_AC_kWh": {
+        "max": "-19/180",
+        "median": "-720532609908709782968941/6269749920000000000000000",
+        "min": "-5685833781464650631015689/8748000000000000000000000"
+      },
+      "grid_first_paths_higher_than_assisted_minimum": 253,
+      "matched_cap_reduction_from_grid_first_AC_kWh": {
+        "max": "559825883360729047242101308227715622190041769199869943543665520015561887965918941509666766632856851375031138567797533700621648411044956993/71513825944823166135338733604436972132155068709160259722687325957058473351388394663046521715127595819923844248972563600000000000000000000",
+        "median": "1204603137122800286517739373079805802368079423229994751624036996962354135618817/396978813664513065440993410929469573749251011251714875041800000000000000000000",
+        "min": "0"
+      },
+      "minimum_total_import_AC_kWh": {
+        "max": "1040163345261521267993273/7776000000000000000000",
+        "median": "495288405435542014669222210203454148011791258972030385815234757969870902893747301057852734063426093203537243764233473/8606480313280796157929419530014257840742544766953124003515657330803615855205849404589855305828520000000000000000000",
+        "min": "14971623334767704300099396082482859659177487421298206244727421602011092206779220634301153563443515604790839647459728086058889699116922491/551811061000359502647794053307597322237512731685437760250047640983056479720398151763981419189355231483122296677155600000000000000000000"
+      },
+      "paid_premium_paths": 0,
+      "paths_higher_than_assisted_minimum": 0,
+      "paths_lower_than_assisted_minimum": 675,
+      "strictly_lower_than_grid_first": 604
+    },
+    "surplus_minimum": {
+      "attaining_grid_charge_AC_kWh": {
+        "max": "0",
+        "median": "0",
+        "min": "0"
+      },
+      "attaining_grid_charge_premium_AC_kWh": {
+        "max": "0",
+        "median": "0",
+        "min": "0"
+      },
+      "change_from_assisted_minimum_AC_kWh": {
+        "max": "-19/90",
+        "median": "-19/90",
+        "min": "-164548384323470476530481/174960000000000000000000"
+      },
+      "grid_first_paths_higher_than_assisted_minimum": 223,
+      "matched_cap_reduction_from_grid_first_AC_kWh": {
+        "max": "559825883360729047242101308227715622190041769199869943543665520015561887965918941509666766632856851375031138567797533700621648411044956993/71513825944823166135338733604436972132155068709160259722687325957058473351388394663046521715127595819923844248972563600000000000000000000",
+        "median": "2304923681845229516017/720000000000000000000",
+        "min": "0"
+      },
+      "minimum_total_import_AC_kWh": {
+        "max": "480683734007532317047/3600000000000000000",
+        "median": "164812713159328265252338744906446222768978801982198502550268983848969890894286357789419171646626395437220147166071241/2868826771093598719309806510004752613580848255651041334505219110267871951735283134863285101942840000000000000000000",
+        "min": "14919418196304825921660653867106034314541631910948907864698643863728128324052953161872128608812271243779401659800406795106322106824274991/551811061000359502647794053307597322237512731685437760250047640983056479720398151763981419189355231483122296677155600000000000000000000"
+      },
+      "paid_premium_paths": 0,
+      "paths_higher_than_assisted_minimum": 0,
+      "paths_lower_than_assisted_minimum": 675,
+      "strictly_lower_than_grid_first": 611
+    }
+  },
+  "producer_roots": [
+    "solar-capture",
+    "demand-flexibility"
+  ],
+  "scope": "Perfect-foresight optimization on the same overlapping two-day site paths. Measured PV input and synthetic wind, site and thermal inputs. No field or tariff claim.",
+  "source_doi": "10.48726/6hayh-x0h25",
+  "status": "PASS",
+  "study": "en03/thermal-pv-total-import/1.0.0"
+}

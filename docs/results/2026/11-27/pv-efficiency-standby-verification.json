@@ -1,0 +1,57 @@
+{
+  "study": "en03/pv-efficiency-standby/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "6c62f827061f7f8b21dcbcf09c4d20b98b87a2d513a9d34537862659e53d1e06",
+  "source": {
+    "dataset": "https://data.taltech.ee/records/6hayh-x0h25",
+    "producer": "solar-capture",
+    "producer_projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "standby_capacity_receipt_sha256": "3f86feef6619663012d9e76f6440d5b4ef7564af5a312ddde408a6715bc8cbb1",
+    "inherited_source_lock_sha256": "a390f3f1c4fcbaf79daaf3d147237662123ef748f7ed4e9fa5792b8130c25945",
+    "admitted_dates": 56,
+    "excluded_dates": 6,
+    "observed_run_lengths": [1, 2, 10, 43],
+    "settlement_seconds": 10
+  },
+  "primary": {
+    "gate_W": 2100,
+    "summary": "mean_and_extrema",
+    "fixed_deliverable_capacity_Wh": "693/2",
+    "minimum_efficiency_at_1_W": {
+      "chronological": "22368623720/25891897141",
+      "any_order": "12856527967/14557587275"
+    },
+    "maximum_standby_W_at_81_percent": {"chronological": "30235081/4792000000", "any_order": null},
+    "maximum_standby_W_at_100_percent": {"chronological": "66349349/19368000", "any_order": "181724879/68310000"},
+    "chronological_active_date_span_at_1_W": ["2023-07-12", "2023-07-13"],
+    "arbitrary_active_handoff_dates_at_1_W": ["2023-07-12", "2023-08-28"]
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "independent_continuous_regions": 8,
+    "independent_attaining_cuts": 52,
+    "independent_final_vertex_checks": 47,
+    "independent_slice_intercepts": 64,
+    "matched_inherited_81_percent_controls": 24,
+    "focused_unit_tests_per_runtime": 3,
+    "native_unit_tests": 13,
+    "native_replay": {"retained_runs": 270, "decisions": 25920, "failed_runs": 0},
+    "gitless": {
+      "primary_replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "files": 137,
+      "bytes": 10524328,
+      "denial_probes": ["socket creation", "DNS", "original workspace reads", "file writes", "directory creation"],
+      "tamper_refusals": ["wrong freeze pin", "changed first attempt", "changed EN-01 extract", "false separator coefficient"]
+    }
+  },
+  "files_sha256": {
+    "successors/pv-efficiency-standby-v1/freeze.json": "6c62f827061f7f8b21dcbcf09c4d20b98b87a2d513a9d34537862659e53d1e06",
+    "successors/pv-efficiency-standby-v1/results/first-attempt.json": "da89b224b51f56d7c8fb5be65e4650bb1325118c5f4465ba446548db677d8fe3",
+    "successors/pv-efficiency-standby-v1/results/study.json": "78fa3fa08d62f45de9ef11c8bb456e365bef656db138ea56c8892eb648ff5bd7",
+    "successors/pv-efficiency-standby-v1/results/audit.json": "108ba8b1b643a9a5e1982c3edcf7c6f7e10cb4d1bfb67ee9259ee9f6d23b70c0",
+    "successors/pv-efficiency-standby-v1/results/export-manifest.json": "576d8ea55d68f46441228d8711c60698546d206d679c88d21d3dc8e7d45f0dd4",
+    "docs/results/2026/11-27/pv-efficiency-standby-findings.md": "c7921d6ac856d6034b0d23d90aff29f80647f2e9b97f9cfff124e6da4888270f"
+  },
+  "remaining_scientific_evidence": "Real efficiency and auxiliary power maps, forecasts or telemetry enabling prospective summaries, initial inventory acquisition, continuous plant validation, and transfer to days and installations beyond the admitted catalogue."
+}

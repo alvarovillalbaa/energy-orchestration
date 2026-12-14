@@ -1,0 +1,13 @@
+{
+  "study": "en03/pv-calendar-horizon/1.0.0",
+  "calendar_receipt_sha256": "aedfd66fd87579b143a86dc87226f1e6093f8e67556941790f652d3637b1bb9d",
+  "producer_receipt_sha256": "da1e2e10c971ec4420f467e78cf49dcbf5683f54554b174af3a9bc279bdce296",
+  "producer_projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+  "efficiencies": ["0.87", "0.88", "0.90", "0.95"],
+  "retentions": ["0.50", "0.55", "0.60", "0.95", "0.99", "1.00"],
+  "planning_horizons_days": [2, 3, 7, 14, 30, 90, 366],
+  "max_operating_days": 366,
+  "calendar_radius_endpoints_days": [0, 61],
+  "start": "Full admitted stock on any of the 56 profiles.",
+  "scope": "Retrospective finite-horizon and certificate reuse at fixed conversion and retention. Each calendar-local transition costs one operating midnight. No new data fitting or empirical validation."
+}

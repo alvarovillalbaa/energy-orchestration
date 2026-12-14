@@ -1,0 +1,131 @@
+{
+  "CSV": {
+    "lead-time-battery-stocks.csv": {
+      "data_rows": 19300,
+      "sha256": "7ea977377c862265fcbc60ba86c0d424ba7e3aab1728888efc0a901ddfec4203"
+    },
+    "lead-time-frontier.csv": {
+      "data_rows": 100,
+      "sha256": "341f47801a480d724737dbfa9f233a2ed7db0d12b2ac0b1e91300a5878302c3f"
+    },
+    "lead-time-roles.csv": {
+      "data_rows": 200,
+      "sha256": "a02e1988e838b60827208e40ee743e8c3561c372e5c594395a7071735794ad7c"
+    },
+    "lead-time-thermal-stocks.csv": {
+      "data_rows": 4900,
+      "sha256": "e10c38bae5fb12c4c6ea3399879f63013955ee7af0ccae66e0266dbf42e87cbf"
+    }
+  },
+  "compressed_scientific_bytes": 9393088,
+  "counts": {
+    "attaining_trajectories": 100,
+    "exact_bus_quarters_checked": 19200,
+    "infeasible_support_role_rows": 100,
+    "nonanticipating_pairs": 50,
+    "thermal_hours_checked": 4800,
+    "thermal_scalar_comparisons": 72200
+  },
+  "frontier_points": 100,
+  "grouped_exact_applications": 1861214,
+  "groups": [
+    {
+      "arm": "continuous_inventory",
+      "first_import_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "last_hour_retaining_oracle_value": 17,
+      "last_import_kwh": {
+        "$q": "166364480621239943035915413627579088099782167705535/2923003274661805836407369665432566039311865085952"
+      },
+      "positive_delay_hours": [
+        17,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "total_information_value_kwh": {
+        "$q": "2205840740081513/18014398509481984"
+      },
+      "zero_delay_hours": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18
+      ]
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "first_import_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "last_hour_retaining_oracle_value": 17,
+      "last_import_kwh": {
+        "$q": "9411434503433779570195454133685551142302794620763/164418934199726582354396464410915924500742668288"
+      },
+      "positive_delay_hours": [
+        17,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "total_information_value_kwh": {
+        "$q": "2205840740081513/18014398509481984"
+      },
+      "zero_delay_hours": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18
+      ]
+    }
+  ],
+  "mean_terminal_checks": 2096,
+  "new_global_prefixes": 23,
+  "new_measurements": 0,
+  "old_proofs_reused_in_place": true,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "pins": {
+    "freeze.json": "54d9fd43a5ae3dc132a245bde07b02224c87ec7e2443224d356f2a9001482b0f",
+    "results/audit.json": "dbadb925d2af92700e26c56e2d13587280688950a77277279aa4b494470aa295",
+    "results/study.json": "ba03264e4961c9515aed0cc687d3ad99daae6037fd100c4fe3787c85384cbc4e",
+    "source-binding.json": "2db4638dcc6fc5e0725eab7b0c18105d4ddd8e9343705b9ea135e23051f62ff5"
+  },
+  "status": "PASS",
+  "trajectory_role_rows": 200,
+  "verified_quarter_transforms": 42248,
+  "version": "en03/perfect-signal-lead-time/1.0.0"
+}

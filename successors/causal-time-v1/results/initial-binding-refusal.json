@@ -1,0 +1,8 @@
+{
+  "cause": "Clean committed release had terminal-newline normalization and documented export/verifier maintenance after the study; all16 current byte hashes differ from original manifest.",
+  "errors": 5,
+  "first_error": "baseline frozen source mismatch: docs/system-boundary.md",
+  "resolution": "Verified all original archive member hashes and owner14-path newline-normalized comparison; pinned exact current release in new baseline-binding.json. Original freeze/archive unchanged.",
+  "stage": "Initial successor source binding against original study manifest",
+  "tests_run": 10
+}

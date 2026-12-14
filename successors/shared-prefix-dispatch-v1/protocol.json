@@ -1,0 +1,40 @@
+{
+  "version": "en03/shared-prefix-dispatch/1.0.0",
+  "question": "What import-energy value does perfect branch information have when both synthetic futures share the first 24 hours and every supported future must preserve service and terminal stocks?",
+  "logical_research_time": "2026-01-01T00:00:00Z",
+  "horizon_hours": 48,
+  "reveal_hour": 24,
+  "prefix": {"source_scenario": "heating-mild", "source_hours": [0, 23]},
+  "branches": [
+    {"source_scenario": "heating-cold", "source_hours": [24, 47], "authored_weight_exact": "1/2"},
+    {"source_scenario": "heating-warm", "source_hours": [24, 47], "authored_weight_exact": "1/2"}
+  ],
+  "grid_limits_kw": [4, 2],
+  "battery_domains": ["continuous_inventory", "quarter_kwh_lattice"],
+  "policies": ["causal", "oracle"],
+  "scheduled_trajectory_rows": 16,
+  "scheduled_prefix_certificates": 6,
+  "information": "Complete two-branch authored support and weights are public. Until hour24 only the shared current forcing/electric information and carried stocks are observed. Branch identity, source scenario IDs and source perfect forecasts are unavailable. Current outdoor forcing reveals the branch at hour24; thereafter this finite support fixes its complete suffix.",
+  "objective": "Minimize authored-weight expected imported kWh with full service and terminal battery1kWh/thermal0kWh in every branch. Oracle knows branch at hour0 and may choose a different prefix for each branch. Value of perfect information equals causal optimum minus weighted branchwise oracle optima, only when both are feasible.",
+  "coefficient_contract": "Interpret source native-rounded binary64 coefficients as exact real rationals. Battery2kWh,3kW,quarter-hour,eta exact binary64 0.9; thermal hourly states0..6kWh and original admitted edges. Carry raw thermal state through composition without resetting. Native thermal replay and independent private70digit Decimal audit retain source tolerances.",
+  "method": "Reuse accepted source Bellman layers at hour24 for each complete suffix; hard-feasible causal terminal is their pointwise arithmetic mean on the intersection of both feasible domains. Solve24hour mild prefix globally for cold,warm and causal terminal cards, with continuous and matched lattice inventories. Independently verify new prefix envelopes by direct polygon vertices and exact lattice recurrence, verify the mean and every composed witness.",
+  "units": {"energy": "kWh", "power": "kW", "temperature": "degC", "time": "hour"},
+  "hypothesis": "No directional gain is assumed. Zero information value and all infeasible outcomes are retained.",
+  "stopping": "Execute all six prefix conditions once. Retain all16 scheduled trajectory rows, failures and negatives. No outcome-dependent branch,weight,reveal-time or grid changes. Code/protocol correction after first capture needs a successor version and deviation record.",
+  "compressed_certificate_total_cap": 8388608,
+  "expanded_certificate_cap": 67108864,
+  "report_byte_cap": 4194304,
+  "new_evidence_byte_cap": 16777216,
+  "primary_seconds_per_condition": 120,
+  "audit_seconds_per_condition": 240,
+  "seconds_per_phase": 900,
+  "resource_scope": "Bounded stdlib numerical work only; source certificates read in place. No installation,build,source-tree export or fresh-installation when Storage Guard fails. No storage reserve override.",
+  "limits": [
+    "New composed synthetic finite-model scenarios, not new measurements, untouched holdout, calibrated probability, empirical forecasting skill or physical validation.",
+    "Causal policy is optimal only on this complete known two-branch support with a deterministic reveal after24hours; no claims about unmodeled future paths or stochastic equipment.",
+    "Thermal graph, source physics and rounded coefficients are inherited assumptions; global continuous battery optimality is conditional on that finite thermal graph.",
+    "Source suffix proofs and original270episode native study are retained bound evidence, not globally recomputed or newly sampled this turn.",
+    "Source forecasts remain provenance but are not causal observations. The composed case receives a new EN03 admission, not a fabricated new EN05 producer admission.",
+    "Local digest freeze is not external preregistration, human review, formal proof or operating authority."
+  ]
+}

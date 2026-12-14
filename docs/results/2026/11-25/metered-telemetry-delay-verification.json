@@ -1,0 +1,44 @@
+{
+  "assumed_local_current_hour_limit": true,
+  "counts": {
+    "complete_days": 627,
+    "dispatched_hours": 105336,
+    "longest_run_days": 167,
+    "policy_cases": 7,
+    "positive_peak_days": 623,
+    "runs": 27,
+    "site_days": 1098,
+    "unavailable_days": 471
+  },
+  "files_sha256": {
+    "energy-orchestration/docs/results/2026/11-25/metered-telemetry-delay-development.json": "5ea594dcfe4360a9de419e70b05ba767aeee93af03fb0062cff0b30e60296603",
+    "energy-orchestration/docs/results/2026/11-25/metered-telemetry-delay-findings.md": "8a8ee8c78bb2218bb1fe0c5554a6fd389f867af850004090e31fc2eeacbb2ed7",
+    "energy-orchestration/docs/results/2026/11-25/metered-telemetry-delay-first.json": "4d8458b8cdcfff83e43de6d8dc0d2e533cce1b9b57eb8ecbc90d698b44f64aeb",
+    "energy-orchestration/docs/results/2026/11-25/metered-telemetry-delay-native.json": "6f856c6df077fef2415df88cf6fa8097d8ec4b4c9ce4ed168f7b04a976a1d6a2",
+    "energy-orchestration/docs/results/2026/11-25/metered-telemetry-delay-python311.json": "775889922ef880f852a565bb214b509b2ac67eaba6519d33c7b80e34cffdb476",
+    "energy-orchestration/docs/results/2026/11-25/metered-telemetry-delay-python312.json": "87cd597b746b0d3e1752dbf14d111a4da5025663f86d91514aeb83ae95e06c4a",
+    "energy-orchestration/docs/results/2026/11-25/metered-telemetry-delay-workspace.json": "41b07a640735ae797aaafab8281661e57fa7de072c242e6093994f6cd81ed3a1",
+    "energy-orchestration/successors/metered-telemetry-delay-v1/README.md": "37db79b5daf1cd55e971559684023e52207aad404cad86e604ffdb52e321c627",
+    "energy-orchestration/successors/metered-telemetry-delay-v1/freeze.json": "8ecc9f4ed2f04e0586f0a11b466914203b0061431f359ea605c5b3b6fbe4858e",
+    "energy-orchestration/successors/metered-telemetry-delay-v1/local_audit.py": "dde205f06f0d4e96265c051428a378e078cb0a1ce06d6acc9987dd21f2b68719",
+    "energy-orchestration/successors/metered-telemetry-delay-v1/protocol.json": "9f637cc0770b1e35f15da461339bd53cb1f8d64860eb7281020a8c3ec3486968",
+    "energy-orchestration/successors/metered-telemetry-delay-v1/results/audit.json": "9687c4de0fb216dfd297fc7ea12e36a449e29c0947935669082e30ac8afe15bf",
+    "energy-orchestration/successors/metered-telemetry-delay-v1/results/first-attempt.json": "d1fff9e3937680bdd08827ec4ab62ad52cc8b57c3c90a0a1b5e349393c7705f7",
+    "energy-orchestration/successors/metered-telemetry-delay-v1/results/study.json": "58c1c57e017a898db76e08193ae2b2d0de1fbf8244b968dbe4e68ec3230d12f7",
+    "energy-orchestration/successors/metered-telemetry-delay-v1/run.py": "36bb96acf9d07ebd07b86d3102afec0607e7447c1836b61528ef5ced927f5ffb",
+    "energy-orchestration/successors/metered-telemetry-delay-v1/telemetry.py": "00651377504d05f76881b4f0f81013a4ded062ba4f5281299b8d103a1ab170f1",
+    "energy-orchestration/successors/metered-telemetry-delay-v1/tests/test_latency.py": "38a4c2334e45e182564da8f87a0ca8485880bedbb0bad6c536ef802f88ee345d"
+  },
+  "freeze_sha256": "8ecc9f4ed2f04e0586f0a11b466914203b0061431f359ea605c5b3b6fbe4858e",
+  "fresh_installation": false,
+  "metered_net_profiles": true,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 1689,
+  "scientific_sha256": {
+    "audit": "9687c4de0fb216dfd297fc7ea12e36a449e29c0947935669082e30ac8afe15bf",
+    "study": "58c1c57e017a898db76e08193ae2b2d0de1fbf8244b968dbe4e68ec3230d12f7"
+  },
+  "status": "PASS"
+}

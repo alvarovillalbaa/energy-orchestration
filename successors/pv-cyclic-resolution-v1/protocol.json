@@ -1,0 +1,23 @@
+{
+  "version": "en03/pv-cyclic-resolution/1.0.0",
+  "question": "By how much does energy-preserving five-minute averaging change the feasible fraction of a causal PV delivery schedule when the store must close each day at its initial inventory?",
+  "producer_version": "en01/pv-ten-second-ramps/1.0.0",
+  "dataset_doi": "10.48726/6hayh-x0h25",
+  "producer_receipt_sha256": "da1e2e10c971ec4420f467e78cf49dcbf5683f54554b174af3a9bc279bdce296",
+  "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+  "projection_columns": ["source_time", "signed_total_mW"],
+  "first_day": "2023-07-01",
+  "end_exclusive": "2023-09-01",
+  "native_seconds": 10,
+  "target_seconds": 300,
+  "usable_stock_Wh": "346.5",
+  "round_trip_efficiency": "81/100",
+  "directional_cap_W": [2100, 4620],
+  "fraction_scale": 10000,
+  "admission": "Retain each July-August source-clock date with all 8640 ten-second values and a complete preceding midnight-history window. Keep omitted date and missing-bin counts. Floor signed aggregate AC power at zero as in the producer. No interpolation or imputation.",
+  "matched_service": "Set each five-minute target to the mean generation of the preceding completed five-minute window. Both resolutions use the same target and the same generation energy in every window. The coarser resolution holds the current window's measured mean constant. Find the maximum uniform target fraction between zero and one on a 1-basis-point grid. If short of full service, certify impossibility of the next grid point and retain the binding conditions.",
+  "plant": "Use deliverable AC stock with 81 percent of charged surplus turned into deliverable energy, one-for-one discharge and curtailment allowed. Each converter cap applies to charging and discharging separately. The day begins at some feasible opening stock and ends at exactly that stock. No import, off-schedule export, standing loss or simultaneous charging and discharging. The recorded day and opening stock are retrospective, including for the finer grid.",
+  "primary": "At the 2100 W gate, count days when the coarse maximum target fraction strictly exceeds the finer maximum. Report paired differences at both gates, the full-service counts and the limiting constraints. The five-minute case must always be an outer relaxation of the finer model. Do not treat days from this site as independent sites.",
+  "proof": "Certify the least cyclic stock capacity from the maximum circular deficit of capped net inventory increments when the total is nonnegative. Refuse if discharge power is exceeded or net replenishment is negative. Independently reconstruct both source resolutions, check both bracket endpoints with a backward required-stock recurrence over two passes, and verify an explicit periodic dispatch at the lower bracket endpoint.",
+  "limits": "Recorded ten-second mean inverter AC power at one site. Daily cyclic accounting does not demonstrate forecast availability, realizable controller behavior, finer-resolution power, battery temperature and wear, or actual battery efficiency."
+}

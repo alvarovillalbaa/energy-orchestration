@@ -1,0 +1,129 @@
+{
+  "compressed_scientific_bytes": 9611240,
+  "control_authority": "none",
+  "formal_proof_checker": false,
+  "inherited_witness_audit": {
+    "exact_bus_quarters_checked": 1728,
+    "maximum_thermal_discrepancy": 3.805512109667358e-14,
+    "thermal_hours_checked": 432,
+    "thermal_scalar_comparisons": 6498
+  },
+  "interpretation": "Exact minimum of the registered finite thermal graph with quarter-hour real-coefficient battery dynamics and known invented forcing. Matched lattice uses identical coefficients. Rounded display values are descriptive; full exact fractions remain in every row. No continuous-thermal or physical plant optimum follows.",
+  "new_measurements": 0,
+  "new_untouched_holdout": false,
+  "physical_validation": false,
+  "pins": {
+    "freeze.json": "4e879f7221e5d5aea2ed367360249616e661ad8489add333bb23d289118b26f8",
+    "results/audit.json": "5252582cb3cd600d5acf651a4daa8b41a20b87b847f4a33f9136808b99f482e4"
+  },
+  "rows": [
+    {
+      "continuous_import_kwh": 50.83321609931674,
+      "continuous_import_kwh_exact": "148585657119894063060852998595357528037153602341067/2923003274661805836407369665432566039311865085952",
+      "continuous_off_lattice_boundary_states": 63,
+      "continuous_status": "optimal",
+      "grid_limit_kw": 4.0,
+      "lattice_import_kwh": 51.46644904370001,
+      "lattice_import_kwh_exact": "8462058698809692639651635567946465747794155511643/164418934199726582354396464410915924500742668288",
+      "lattice_minus_continuous_kwh": 0.6332329443832663,
+      "lattice_minus_continuous_kwh_exact": "15004622819931703840679123221416201659875337372559197029628522865/23695265625425367591632211161187014553225329551636757894592987136",
+      "lattice_off_lattice_boundary_states": 0,
+      "lattice_status": "optimal",
+      "relative_to_lattice_percent": 1.2303800945069867,
+      "scenario_id": "heating-mild"
+    },
+    {
+      "continuous_import_kwh": 50.83321609931674,
+      "continuous_import_kwh_exact": "148585657119894063060852998595357528037153602341067/2923003274661805836407369665432566039311865085952",
+      "continuous_off_lattice_boundary_states": 161,
+      "continuous_status": "optimal",
+      "grid_limit_kw": 2.0,
+      "lattice_import_kwh": null,
+      "lattice_import_kwh_exact": null,
+      "lattice_minus_continuous_kwh": null,
+      "lattice_minus_continuous_kwh_exact": null,
+      "lattice_off_lattice_boundary_states": null,
+      "lattice_status": "infeasible",
+      "relative_to_lattice_percent": null,
+      "scenario_id": "heating-mild"
+    },
+    {
+      "continuous_import_kwh": 92.90617132759395,
+      "continuous_import_kwh_exact": "271565043026847890238602710076862236457871104856005/2923003274661805836407369665432566039311865085952",
+      "continuous_off_lattice_boundary_states": 152,
+      "continuous_status": "optimal",
+      "grid_limit_kw": 4.0,
+      "lattice_import_kwh": 93.01147098122779,
+      "lattice_import_kwh_exact": "1886496752279423166747732516150471/20282409603651670423947251286016",
+      "lattice_minus_continuous_kwh": 0.1052996536338386,
+      "lattice_minus_continuous_kwh_exact": "307791232392464138125742032526582031024956059707/2923003274661805836407369665432566039311865085952",
+      "lattice_off_lattice_boundary_states": 0,
+      "lattice_status": "optimal",
+      "relative_to_lattice_percent": 0.1132114700724289,
+      "scenario_id": "heating-cold"
+    },
+    {
+      "continuous_import_kwh": null,
+      "continuous_import_kwh_exact": null,
+      "continuous_off_lattice_boundary_states": null,
+      "continuous_status": "infeasible",
+      "grid_limit_kw": 2.0,
+      "lattice_import_kwh": null,
+      "lattice_import_kwh_exact": null,
+      "lattice_minus_continuous_kwh": null,
+      "lattice_minus_continuous_kwh_exact": null,
+      "lattice_off_lattice_boundary_states": null,
+      "lattice_status": "infeasible",
+      "relative_to_lattice_percent": null,
+      "scenario_id": "heating-cold"
+    },
+    {
+      "continuous_import_kwh": 33.433406710327276,
+      "continuous_import_kwh_exact": "678110049344334204794101598395591/20282409603651670423947251286016",
+      "continuous_off_lattice_boundary_states": 50,
+      "continuous_status": "optimal",
+      "grid_limit_kw": 4.0,
+      "lattice_import_kwh": 33.442033212848735,
+      "lattice_import_kwh_exact": "5498503458328446544480772378188360519190807289691/164418934199726582354396464410915924500742668288",
+      "lattice_minus_continuous_kwh": 0.008626502521452565,
+      "lattice_minus_continuous_kwh_exact": "39367407957082840854681225721/4563542160821625957978122223616",
+      "lattice_off_lattice_boundary_states": 0,
+      "lattice_status": "optimal",
+      "relative_to_lattice_percent": 0.025795388894411433,
+      "scenario_id": "heating-warm"
+    },
+    {
+      "continuous_import_kwh": 33.433406710327276,
+      "continuous_import_kwh_exact": "678110049344334204794101598395591/20282409603651670423947251286016",
+      "continuous_off_lattice_boundary_states": 114,
+      "continuous_status": "optimal",
+      "grid_limit_kw": 2.0,
+      "lattice_import_kwh": 33.442033212848735,
+      "lattice_import_kwh_exact": "5498503458328446544480772378188360519190807289691/164418934199726582354396464410915924500742668288",
+      "lattice_minus_continuous_kwh": 0.008626502521452565,
+      "lattice_minus_continuous_kwh_exact": "39367407957082840854681225721/4563542160821625957978122223616",
+      "lattice_off_lattice_boundary_states": 0,
+      "lattice_status": "optimal",
+      "relative_to_lattice_percent": 0.025795388894411433,
+      "scenario_id": "heating-warm"
+    }
+  ],
+  "source_pins": {
+    "freeze.json": "d00a7cde67999cbcb38e5b02272f5c392e6cd846bed8d5414ec72ba7bfc28061",
+    "results/manifest.json": "b943cc73e83cc797c1c3f7969e89c3e6249ccd7483d554aa6d36b76a007cc1d3"
+  },
+  "source_version": "en03/continuous-import-optimum/1.0.1",
+  "status": "PASS",
+  "summary": {
+    "both_infeasible": 1,
+    "conditions": 6,
+    "continuous_only_feasible": 1,
+    "continuous_optimal": 5,
+    "largest_lattice_minus_continuous_kwh": 0.6332329443832663,
+    "largest_relative_to_lattice_percent": 1.2303800945069867,
+    "lattice_optimal": 4,
+    "paired_conditions": 4
+  },
+  "verified_quarter_transforms": 43168,
+  "version": "en03/continuous-import-optimum/1.0.4"
+}

@@ -1,0 +1,11 @@
+{
+  "command": [
+    "/opt/homebrew/bin/python3.11",
+    "-B",
+    "tools/analyze_continuous_import.py",
+    "--check"
+  ],
+  "returncode": 0,
+  "stdout": "{\"both_infeasible\": 1, \"conditions\": 6, \"continuous_only_feasible\": 1, \"continuous_optimal\": 5, \"largest_lattice_minus_continuous_kwh\": 0.6332329443832663, \"largest_relative_to_lattice_percent\": 1.2303800945069867, \"lattice_optimal\": 4, \"paired_conditions\": 4}\n",
+  "stderr": ""
+}

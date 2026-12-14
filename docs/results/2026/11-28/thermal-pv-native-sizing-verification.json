@@ -1,0 +1,72 @@
+{
+  "study": "en03/thermal-pv-native-sizing/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "8bf1aa951e37e3d7530fb8d579299d979beeb906b6583782394414d71efa8aa6",
+  "source": {
+    "parent_receipt": "docs/results/2026/11-28/thermal-pv-battery-sizing-verification.json",
+    "parent_receipt_sha256": "4d50d771ace97e664731d4e9dab45575bf9974b9a976c314cea35c4fa156b531",
+    "solar_owner": "EN-01",
+    "solar_source_doi": "10.48726/6hayh-x0h25",
+    "solar_native_seconds": 10,
+    "solar_projection_path": "solar-capture/successors/pv-ten-second-ramps-v1/power.csv.gz",
+    "solar_projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "solar_projection_receipt_sha256": "da1e2e10c971ec4420f467e78cf49dcbf5683f54554b174af3a9bc279bdce296",
+    "solar_summary_sha256": "cd30ec9caeedb6571001b8c3128feeb81f4781b0eb0b4d5ec4101cbf85d09113",
+    "thermal_owner": "EN-05",
+    "thermal_payload_sha256": "53444bb8cbbc48115eeefe951119ab17469aa84186f73594727d5e60ab2a4b29"
+  },
+  "primary": {
+    "case_count": 450,
+    "cases_with_finite_native_design": 450,
+    "cases_where_inherited_design_fails_at_quarter_boundaries": 90,
+    "cases_where_inherited_design_fails_in_native_order": 102,
+    "additional_failures_requiring_intraquarter_order": 12,
+    "maximum_native_discharge_kW": "286363567387624141997/114885000000000000000",
+    "native_discharge_peak_increases": 432,
+    "maximum_increase_in_capacity_kWh": "15680502102993628811/2006937000000000000000",
+    "maximum_increase_in_opening_kWh": "1849323091146044621/245592000000000000000",
+    "maximum_decrease_in_unbounded_48_hour_increment_kWh": "3273483686969048608928191/1302480000000000000000000",
+    "change_in_common_capacity_at_fixed_caps_kWh": {
+      "heating-cold": "0",
+      "heating-mild": "0",
+      "heating-warm": "1152900501862040751223/11722320000000000000000000"
+    }
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests": {"3.11.16": 4, "3.12.14": 4},
+    "exact_small_profile_checks_per_runtime": 130,
+    "native_en03_tests": 13,
+    "native_en01_tests": 20,
+    "workspace_tests": 23,
+    "independent_audit": {
+      "status": "PASS",
+      "projected_rows_checked": 794880,
+      "accepted_quarters_checked": 8729,
+      "exact_native_case_bounds": 450,
+      "ordered_native_increments_checked": 7776000
+    },
+    "isolated_stage": {
+      "gitless": true,
+      "input_files": 44,
+      "logical_bytes": 8418424,
+      "duplicated_payload_bytes": 0,
+      "source_and_stage_hashes_verified": true,
+      "byte_identical_replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "denial_probes": ["socket", "DNS", "original workspace read", "file write", "directory creation"],
+      "incorrect_pins_refused": ["method SHA-256", "study SHA-256"],
+      "stage_removed": true
+    },
+    "git_diff_check": "PASS"
+  },
+  "evidence_boundary": "Ten-second stock and power bounds within the inherited model. Demand and wind are authored, held by quarter and aligned relative to a separate solar clock. Physical synchronization, transients and field delivery remain untested.",
+  "files_sha256": {
+    "successors/thermal-pv-native-sizing-v1/freeze.json": "8bf1aa951e37e3d7530fb8d579299d979beeb906b6583782394414d71efa8aa6",
+    "successors/thermal-pv-native-sizing-v1/results/first-attempt.json": "8abbcd491161b725b66deb66741c4314599f552d2d208d664f35ce1005311e70",
+    "successors/thermal-pv-native-sizing-v1/results/study.json": "875ec5294666a5f3133e2de9a8fd2d3e6c369fb197782dfae9321a65e8432914",
+    "successors/thermal-pv-native-sizing-v1/results/audit.json": "ee387ea8e38afac6b7cbe39c3525b169692f68f1637c0ccc787e50ecf045f326",
+    "successors/thermal-pv-native-sizing-v1/results/export-manifest.json": "8c44e8e442df192ca909725085ccb5497ba9666c7b29d2293a74da1b6b1d439c",
+    "docs/results/2026/11-28/thermal-pv-native-sizing-findings.md": "5ba431a76bd7003f46ba5d316c07fae6c7e1d23f6a20e5931324114b0b2ea555"
+  }
+}

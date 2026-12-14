@@ -1,0 +1,39 @@
+{
+  "version": "en03/pv-compact-cyclic-service/1.0.0",
+  "exchange_sha256": "cd30ec9caeedb6571001b8c3128feeb81f4781b0eb0b4d5ec4101cbf85d09113",
+  "source": {
+    "band_width_mW": 256000,
+    "dataset_doi": "10.48726/6hayh-x0h25",
+    "distribution": "local_research_rights_review_pending",
+    "modeled_support_mW": 4620000,
+    "native_seconds": 10,
+    "producer_receipt_sha256": "928fa8aa2e498688d75dfec2e18a6edfb80be5e1e0989e45dd16fb4c836aab40",
+    "producer_study": "en01/pv-export-summary-bounds/1.0.0",
+    "producer_study_sha256": "a69edfde8d7d546f11fa5c22270051aa1600055c18fb9400e2dd542239de9b05",
+    "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "quarter_seconds": 900,
+    "schema": "en01/pv-compact-dispatch-exchange/1.0.0",
+    "slots_per_date": 95
+  },
+  "parent_files_sha256": {
+    "successors/pv-cyclic-resolution-v1/protocol.json": "6140edb3f9f46b795b5d9aa86f6899418701b737ae9a92ef613ebb8abc3ae36b",
+    "successors/pv-cyclic-resolution-v1/cyclic.py": "f4995af6ab2f0720be142342c86285eee6fd5d92a21f6e0e4cbf72122d32fb28",
+    "successors/pv-summary-bounds-v1/robust.py": "54add28f29c617bcc7e457ac60ac643389681de78190f492e7f4fa211cd801bf"
+  },
+  "first_date": "2023-06-01",
+  "end_exclusive": "2023-09-01",
+  "target_seconds": 900,
+  "native_seconds": 10,
+  "usable_stock_Wh": "346.5",
+  "round_trip_efficiency": "81/100",
+  "directional_cap_W": [
+    2100,
+    4620
+  ],
+  "fraction_scale": 10000,
+  "cohort": "Admit only source dates with all 95 quarter positions. Use 00:00 as initial target history and serve 00:15 to 23:45. Retain the indices of missing quarters on excluded dates.",
+  "summary_sets": "Use integer milliwatt generation, with nested constraints for mean only, attained extrema, and attained extrema plus counts and sums in fixed 256 W bands. Arbitrary within-quarter order.",
+  "plant": "Ideal AC tracking, quarter target equal to preceding mean before scaling, charge efficiency 81 percent and trace-dependent opening stock restored at the end of the service window. No interday carry, standing loss or physical forecast claim.",
+  "primary": "Compare exact daily service floor on a one-basis-point grid at 2100 W, then at 4620 W. Keep the optimistic constant-mean ceiling, exact candidate and next-blocked gate facts, average floors and counts of improved dates.",
+  "design": "Retrospective. Keep the known producer summaries and predecessor plant claims immutable. No whole-site holdout is implied."
+}

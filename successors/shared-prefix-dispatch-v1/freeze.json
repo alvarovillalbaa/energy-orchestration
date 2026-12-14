@@ -1,0 +1,17 @@
+{
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "a9e1523d0831ac27e2d863c16fe25b4a7ea83bdcccdfabb2a987e07e4a71b47c",
+    "common.py": "cc9b804aa54963e0eb2e70cd43bdadc8027ee7923cf5875c2c8266b8b070b1c2",
+    "planner.py": "7cbc2d780d1f85169c6a3d0c34bbbaff1d469b6e8dcf6e39145f67603b6b229b",
+    "protocol.json": "3b16dfc28c62a4b8d562f10e7fb3e8239f15f1219faed1dd153b89cdbf6bab5d",
+    "reference.md": "4a010438a467928f87cb30e897310ec18b1c155d88437b9d0c24aba89585e69d",
+    "source-binding.json": "cc67bbd515e69a3e85bbe21e586ca240f44395a630be7f7a099deeedba2bbe46",
+    "study.py": "625c880231cb4d84c538bce3b3049d3643bdc4852b0f99130e7530dc169e56dc",
+    "tests/test_prefix.py": "754c5a1f120266d80311e0b2eb39f7db10bff5d942624fc67ed062a4a858e787",
+    "verification.py": "dbf34d5d22eed1bce4fcd3eab1dc68cd3edb96161ca002d4c82518cb6ff43edf"
+  },
+  "local_freeze_before_first_capture": true,
+  "recorded_at": "2026-11-18T22:55:54.469248+00:00",
+  "version": "en03/shared-prefix-dispatch/1.0.0"
+}

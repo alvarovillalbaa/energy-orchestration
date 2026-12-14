@@ -1,0 +1,17 @@
+{
+  "version": "en03/pv-cyclic-commitment/1.0.0",
+  "question": "With carried battery stock and a target fraction committed before each day, does a trailing historical calibration improve PV delivery while maintaining daily replenishment?",
+  "parent_receipt_sha256": "1d209d35a33174410b9ba4e5f118059c4e20fa9ec72d3355b24c49bae3563124",
+  "producer_version": "en01/pv-ten-second-ramps/1.0.0",
+  "calibration_from": "2023-06-02",
+  "evaluation_from": "2023-07-01",
+  "recent_complete_days": 14,
+  "historical_support_fraction": "9/10",
+  "commitment_stride_basis_points": 100,
+  "plant": "Reuse the parent ten-second AC power, five-minute targets from the preceding observed window, 346.5 Wh deliverable stock, 81% round-trip efficiency and the 2100/4620 W directional converter settings. Begin the first evaluated day and each day following a gap empty. Otherwise carry the preceding day's ending stock exactly. Report stock left at discontinuities and all excluded dates. The predecessor's free-opening optimum supplies the retrospective comparison.",
+  "forecasts": "At the issue time, the current day is unseen and the opening stock is known. For each day select the greatest whole percentage of the preceding-window target that could be delivered in every bin while replenishing the same opening stock on at least ceil(90% of n) historical complete days. One arm always uses admitted June days. The other uses the last 14 complete days before the issue. Historical tests substitute today's measured opening stock into each past day. The selection receives no future day tapes.",
+  "replay": "During the day accept up to the allowed charge surplus, deliver up to the allowed stock and discharge power, and record unmet energy. The within-bin feedback assumes current-bin mean is available at dispatch. Full service with ending stock at least the opening counts as delivery and replenishment. Record exact closure separately. The potentially feasible policy and the realized execution occupy separate fields.",
+  "bounds": "For fixed requested fraction, compute the full interval of opening stocks allowing the schedule and exact equal terminal stock, using a capped net-inflow prefix ledger and monotone spill. Check whether each actual opening lies in the interval. After replay, compute the 1-basis-point hindsight maximum on that same opening. Verify each stock match, historical maximum and next-grid refusal independently using a backward required-stock recurrence.",
+  "primary": "At 2100 W the rolling policy improves the primary comparison only if it delivers more total scheduled Wh and passes the full-delivery-and-replenishment gate on at least as many matched days. Keep failure counts, actual delivered energy, unmatched scheduling volumes, end-stock preservation, comparator outcomes at 4620 W and same-opening hindsight gaps. Past support is a design target, not a statistical guarantee.",
+  "limits": "The same 56 test dates in July-August at one inverter site. Complete-date selection relies on the archive and no performance is assigned to excluded dates. This model does not demonstrate real-time measurements of within-bin generation or actual storage behavior. No field dispatch or extrapolation to a site population."
+}

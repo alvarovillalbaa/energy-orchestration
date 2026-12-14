@@ -1,0 +1,29 @@
+{
+  "files": {
+    "assess.py": "eee931d60d73b2120d6337d3731dea19775650a2ddc8a7ac5e137646d7926f9a",
+    "baseline.json": "f9b0d318349a474737a38991e6129aa92770040b953362a6265bc062966fccaa",
+    "dispatch.py": "5b9cba9feb22d2fb78c66424bfee52131f055d88c0b5f728382efa753a0e06fd",
+    "protocol.json": "c58b3b5ff2df4943cc5674da9e768ec3362abd5a9f089a39611b6b71b507d520",
+    "tests/test_exchange.py": "8b3a12601d9cd37f60b39d1989edaaa70d29fefda769b2f52903486d5e8250db"
+  },
+  "frozen_at": "2026-11-16T21:49:18.085964Z",
+  "owner": "EN-03",
+  "registered_producer_protocol_canonical_sha256": "85281c1e36f9b42d22776be94ffae9abee9396781345ed53a3c2e3dfd05d2b7b",
+  "registration": "Local source/input seal after exposed development tests and same-team source/equation review, before first registered48h study. Not a committed preregistration, independent observation or physical confirmation.",
+  "related_stages": {
+    "EN-03": {
+      "path": "energy-orchestration/successors/thermal-dispatch-exchange-v1/dispatch.py",
+      "sha256": "5b9cba9feb22d2fb78c66424bfee52131f055d88c0b5f728382efa753a0e06fd"
+    },
+    "EN-04": {
+      "path": "thermal-efficiency/successors/thermal-response-exchange-v1/producer.py",
+      "sha256": "a810a5979703fb6eb73560fcf4e3b200d3259f93739902ae9f98134173a8a014"
+    },
+    "EN-05": {
+      "path": "demand-flexibility/successors/thermal-offer-exchange-v1/thermal_offer.py",
+      "sha256": "cf1988d1528c043bbb5ad542436b17678df06c67554996003e7a00a91c77d0ae"
+    }
+  },
+  "study_stopping": "Retain all3scenarios,9thermalprograms,3offers,12busrows; no outcome-driven v1tuning.",
+  "version": "thermal-dispatch-exchange-v1/1.0.0"
+}

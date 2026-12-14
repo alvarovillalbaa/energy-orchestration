@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "study": "en03/pv-summary-bounds/1.0.0",
+  "scope": "Exact one-basis-point cyclic service bounds over compatible ten-second generation sequences with matched five-minute energy totals. Opening stock may depend on the profile. Field operation and control with a shared opening stock remain outside this proof.",
+  "source": {
+    "producer": "solar-capture",
+    "producer_version": "en01/pv-ten-second-ramps/1.0.0",
+    "dataset_doi": "10.48726/6hayh-x0h25",
+    "producer_receipt_sha256": "da1e2e10c971ec4420f467e78cf49dcbf5683f54554b174af3a9bc279bdce296",
+    "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "parent_receipt_path": "docs/results/2026/11-25/pv-cyclic-resolution-verification.json",
+    "parent_receipt_sha256": "1d209d35a33174410b9ba4e5f118059c4e20fa9ec72d3355b24c49bae3563124",
+    "complete_days": 56,
+    "excluded_days": 6,
+    "native_period_s": 10,
+    "summary_period_s": 300,
+    "plant_stock_Wh": 346.5,
+    "plant_round_trip_efficiency": "81/100"
+  },
+  "means_by_gate_W": {
+    "2100": {"mean_only_pct": 50.66, "mean_and_extrema_pct": 80.90, "measured_pct": 80.97, "ceiling_pct": 92.06, "extrema_equals_measured_days": 40},
+    "4620": {"mean_only_pct": 86.31, "mean_and_extrema_pct": 96.87, "measured_pct": 97.24, "ceiling_pct": 97.68, "extrema_equals_measured_days": 0}
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "frozen_files": 6,
+    "verified_and_blocked_endpoints_checked": 448,
+    "explicit_cyclic_witness_profiles": 384,
+    "parent_measured_and_coarse_endpoint_checks": 672,
+    "parent_periodic_witnesses": 224,
+    "parent_backwards_audit_bins": 999936,
+    "gitless_replay": {
+      "python": "3.11.16",
+      "files": 24,
+      "bytes": 3556231,
+      "socket_and_dns_probes_denied": 2,
+      "byte_identical": true,
+      "independent_audit_replayed": true,
+      "refused_wrong_pin_duplicate_freeze_duplicate_capture_and_changed_projection": 4
+    },
+    "successor_unit_tests_per_interpreter": 3,
+    "consumer_unit_tests": 13,
+    "producer_unit_tests": 20,
+    "consumer_native_runs_replayed": 270,
+    "consumer_native_decisions_replayed": 25920,
+    "consumer_native_failed_runs": 0,
+    "consumer_git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/pv-summary-bounds-v1/freeze.json": "74c594a2d884de32d378831bb95f4079875a1d6d127e5b94094fcb9a543a10b6",
+    "successors/pv-summary-bounds-v1/results/first-attempt.json": "b45c1793f99b7b76a55db558c0b84769bce8853c9828ce2e168bea0622db2c9e",
+    "successors/pv-summary-bounds-v1/results/study.json": "8b4b8ff215ab4681c4fe8828f99bf5b60d39f47d8e18b0789556dbfd55e94600",
+    "docs/results/2026/11-26/pv-summary-bounds-findings.md": "c3ab70c3a9a902fb74b5a79e449ba204b3d059a050c2a704308d6143a26a8a16"
+  }
+}

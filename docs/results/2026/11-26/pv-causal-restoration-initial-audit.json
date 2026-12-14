@@ -1,0 +1,11 @@
+{
+  "study": "en03/pv-causal-restoration/1.0.0",
+  "capture_status": "PASS",
+  "independent_audit_status": "FAIL",
+  "failure": "ValueError: exact online charge and curtailment ledger",
+  "cause": "Both ordered-tape generators captured the same loop variable. When evaluated, both used descending order.",
+  "affected": "The early_low policy ledger and its independent replay. The critical-state certificate calculation uses neither ordered tape.",
+  "first_freeze_sha256": "2ecd5a107dcd56e9f1355de951728b3ba10f69c518848a25af3d09c29de7a324",
+  "first_attempt_sha256": "f96e62b7d6ac0a3a0266abbaab716feb8f26d34db93cba4f13f794c66947edb3",
+  "first_study_sha256": "1d2c8c6d4cf90698c674e64527765f42367ff20b7ed82b6a18913f7d80278686"
+}

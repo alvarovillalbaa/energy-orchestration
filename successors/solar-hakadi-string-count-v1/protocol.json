@@ -1,0 +1,35 @@
+{
+  "study": "en03/solar-hakadi-string-count/1.0.0",
+  "inputs": {
+    "fixed": {
+      "owner": "solar-capture",
+      "receipt": "docs/results/2026/12-02/pv-slew-lossy-stock-verification.json",
+      "receipt_sha256": "f562841777ecad7539e3a3b9fc12cd70aef2426536a201b51572a366e603cb9b",
+      "study": "successors/pv-slew-lossy-stock-v1/results/study.json",
+      "study_sha256": "e9e8c940d76b77bbaf7a54af063cbe103690e859e58cae99946ba76a499a5a4b"
+    },
+    "rescheduled": {
+      "owner": "solar-capture",
+      "receipt": "docs/results/2026/12-02/pv-slew-stock-reoptimization-verification.json",
+      "receipt_sha256": "151ca2235658bfe61faaeac576d58441109baad1ee425a69a47103bc66251d3b",
+      "study": "successors/pv-slew-stock-reoptimization-v1.1/results/study.json",
+      "study_sha256": "1ddadc9ce1da994de281fa193e5edd3ecee8778584e21f72b2ff0c0fb45528af"
+    },
+    "series": {
+      "owner": "storage-density",
+      "receipt": "docs/results/2026/12-02/hakadi-series-window-verification.json",
+      "receipt_sha256": "f8a0de184a69d36c52081c26a45aac993dfb1035d02a236beb1bdb432c29230d",
+      "study": "successors/hakadi-series-window-v1/results/study.json",
+      "study_sha256": "055ca5af9758bf87689c323f25b1b3d07cdfcf2d143eb99db372395844f5b2fb"
+    }
+  },
+  "reader": {
+    "path": "successors/solar-hakadi-series-v1/run_series_screen.py",
+    "sha256": "fe14feffa46b76e81dc07f08cafdbbda65ac37fe6644299831ccba1ffbf909da"
+  },
+  "cutoffs_mV": [2050, 3725, 5],
+  "rates": ["1", "2"],
+  "units": {"capacity": "AC_deliverable_Wh", "power": "AC_discharge_W", "cutoff": "mV", "work_source": "terminal_nWh"},
+  "comparison": "Whole parallel copies of the modeled two-cell string, at the same AC discharge rating for both PV export schedules. Apply the registered conservative per-string power floor. Use bounds on the worst admitted work of a string, with a common nominal cutoff.",
+  "outcomes": ["minimum count at each capacity endpoint", "largest supported stock by count", "uniform resource derating margin at the sufficient minimum count"]
+}

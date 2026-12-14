@@ -1,0 +1,18 @@
+{
+  "version": "en03/metered-peak-shaving/1.0.0",
+  "question": "What minimum battery capacity can reduce daily peak nominal-hour net import by 20% on published household meter profiles when charging only from same-day net exports?",
+  "registration": "Inspect publisher metadata, headers and resampling code before freezing. Freeze before opening measurement values or computing any study outcome.",
+  "dataset_version": "2020-04-15",
+  "date_start_utc": "2016-01-01",
+  "date_end_exclusive_utc": "2017-01-01",
+  "sites": ["DE_KN_residential3", "DE_KN_residential4", "DE_KN_residential6"],
+  "site_selection": "All residential series whose release header has directional grid import, grid export, and separately documented PV generation. The 2016 UTC calendar is fixed for all sites. PV identifies available meter coverage but does not enter dispatch arithmetic.",
+  "target_peak_fraction": "4/5",
+  "battery_power_kW": ["1", "3"],
+  "charge_and_discharge_efficiency": ["1", "9/10"],
+  "comparison_capacity_kWh": ["2", "5", "10"],
+  "meter_admission": "Read whole-hour UTC labels in order. Difference the cumulative import and export from the prior label to the current label. Refuse absent labels, missing meter readings, a publisher interpolation marker for either grid channel at either endpoint, and negative increments. A UTC date is evaluated only if each of its 24 hour labels yields both increments. The publisher takes the last reading in each left-labelled hourly bucket, so increments are assigned to the later bucket. Actual subhour endpoints are unavailable.",
+  "model": "Use the signed net of the two directional increments, interpreted as a nominal one-hour average. At deficit labels, allow battery discharge to reduce import without exporting. At surplus labels, use only that surplus for charging up to its power bound, with unused surplus allowed to export. Equal one-way charge and discharge efficiencies. Continuous state, zero initial and terminal inventory per UTC day, no grid charging, no standby loss, no change to the recorded external load. Perfect foresight gives a minimum technical size for that idealized episode.",
+  "metrics": "Distinguish missing data, zero baseline peak, power obstruction, chronology obstruction and feasible capacity. Record the maximum mandatory discharge and the minimum initial inventory even on refused model arms. For feasible arms record the exact minimum capacity and check the 2, 5 and 10 kWh cards. Retain all site-days and all four crossed model arms per admitted day.",
+  "limits": "Published, processed, pseudonymous field data from one regional project. No guarantee about subhour timing, independently calibrated meter coverage, paired solar attribution, tariff demand charges, battery aging, transfer to other regions or deployable control."
+}

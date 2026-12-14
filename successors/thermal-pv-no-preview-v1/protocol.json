@@ -1,0 +1,12 @@
+{
+  "study": "en03/thermal-pv-no-preview/1.0.0",
+  "total_import_receipt_sha256": "edffe718da0e1b6e1e70861a2590ad626e746fdd4728e5b6230dd0170fd4ae62",
+  "site_paths": 675,
+  "step_seconds": 10,
+  "steps_per_quarter": 90,
+  "slots_per_path": 17280,
+  "primary": "Find the smallest import cap that guarantees every inherited path's electrical demand and end inventory for arbitrary nonnegative solar power, conditional on the authored 48-hour net load without solar. Check which of the three inherited caps already provides this guarantee.",
+  "secondary": "At each exact no-solar minimum, replay a controller with the authored non-solar path and only current-slot PV available. Compare its realized AC import against the perfect-preview optimum at the same cap and attribute the difference to grid charging, local charging and ending stock. Keep all 675 paths and the inherited source screening.",
+  "control": "Use the maximum-power zero-solar suffix reserve. At each slot use available renewable charge first and satisfy mandatory discharge. Use grid charging only to reach the next reserve. Above the reserve allow as much optional discharge as converter and current positive net load permit.",
+  "boundary": "The current ten-second PV mean is revealed for its slot, an idealized telemetry assumption. The non-solar site path and usable battery parameters remain authored and known. The guarantee varies only nonnegative PV. No forecast-error bound for load, wind or state of charge, deployment readiness or measured field performance is asserted."
+}

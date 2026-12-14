@@ -1,0 +1,5 @@
+# Independent arithmetic precision
+
+The original audit refused to enclose the witness information at the 10% entropy budget and cold prior 1/10. Its independent upper bound extended 3.55 × 10⁻³⁵ nat past the published upper witness bound. The computed intervals overlapped. The numerical case uses a mixture whose chosen budget bound lies on the primary reporting grid. The original stop and its numeric reason remain in the [first phase receipt](../../docs/results/2026/11-24/information-budget-first.json).
+
+This correction uses a directed integer grid of 10⁻⁷⁵, 94 terms for the log series and an alternating exponential polynomial through order 65. The log series keeps floor and ceiling powers with a geometric tail. Exponentials use positive term-magnitude bounds, alternating addition and outward squaring. The stronger audit proves original enclosure containment and capacity feasibility without changing any scientific inputs, primal witnesses, tolerances or dual prices. The corrected audit is a replay of exposed results, with an independently computed enclosure.

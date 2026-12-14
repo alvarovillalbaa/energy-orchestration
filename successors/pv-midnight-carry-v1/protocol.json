@@ -1,0 +1,14 @@
+{
+  "version": "en03/pv-midnight-carry/1.0.0",
+  "question": "How much modeled PV service is gained by carrying stock across fully observed midnights, and does the equal-energy schedule ranking change?",
+  "frontier_freeze_sha256": "e03edbab63c53e86b3d8256f3a8a19d2d887993030ea2645310ca7216e793156",
+  "frontier_result_sha256": "9334647152b9e309f5796d1ed44191268ac72f7498a338f902a3a95cdd6a910d",
+  "source_start": "2023-07-01",
+  "source_end_exclusive": "2023-09-01",
+  "after_midnight_windows": "Admit original windows exactly, including archive gaps. Add 00:00 only when its whole prior and target halves are observed across the two calendar dates. Use the prior mean on both added schedules.",
+  "initial_and_terminal": "Start empty on the first supported block. A gap empties both policies. At a consecutive midnight, either carry the observed end stock of the modeled prior segment or reset it to empty. Terminal stock has no credit. Store inventory in deliverable AC Wh, with zero standby loss.",
+  "primary": "At 81 percent and both directional power limits, compare delivered Wh with carry and daily empty reset on the same expanded tape. Preserve actual linked dates, positive reset discard, carried stock and per-date gains. Check the exact cumulative upper bound from reset-discarded inventory.",
+  "secondary": "Repeat on the five inherited efficiency anchors and certify the aggregate equal-energy ranking of the two fixed schedules continuously in each reset mode and at both converter limits. Retain full and partial archive dates under common support.",
+  "verification": "Hash-bind parent and imported data. Check previous windows and original scheduled Wh. Audit exposed original cohort at 81 percent using frozen parent scores. Compare each point against a separate stock implementation, check the discarded-stock upper bound and certify the complete parameter cover.",
+  "limits": "No inference through unobserved gaps, standing consumption, measured AC battery efficiency, independent weather/site replication or live operation."
+}

@@ -1,0 +1,20 @@
+{
+  "version": "en03/alert-false-positive/1.0.0",
+  "question": "For a binary alert with false positives, what cold-detection sensitivity guarantees strictly positive import savings at each report hour?",
+  "registration": "Exploratory follow-up after the exact zero-false-positive sensitivity study. Freeze before computing two-sided alert results.",
+  "source_files_sha256": {
+    "successors/alert-sensitivity-v1.0.2/freeze.json": "b243fd7c51ef86ea0defd6f8194f9640ae0ca4ad082beffd07d6e32f40999567",
+    "successors/alert-sensitivity-v1.0.2/protocol.json": "d63e35d4596d31f3b9417d3b95cb30c3ae03a14ac1682f96a61f46d3cb100764",
+    "successors/alert-sensitivity-v1.0.2/results/study.json": "0087bcfe9ce7e37f16921f3377503e3a7f3980af700e8474433ecbc49114e072",
+    "successors/alert-sensitivity-v1.0.2/results/audit.json": "733c7c808f39aeafc40ff1a4af7b77becb086bbca4dd7155a91076ac6d0fd45c",
+    "successors/alert-sensitivity-v1.0.2/results/lattice.json": "a2acf7e0b60d27c7e3757756f8f359d5a04c2a45ee90b2a93782584e0f085e18",
+    "docs/results/2026/11-25/alert-sensitivity-verification.json": "47d0b5185992a7918c68ca49886dba3e55e7b9ad29e4941b339f3f6a9b539dd3"
+  },
+  "hours": 25,
+  "prior_cold": "1/2",
+  "likelihood_domain": "0 <= beta <= alpha <= 1, where alpha is the detection probability under cold and beta the false alarm probability under warm. Swapping report labels covers alpha < beta.",
+  "targets": "Exact quarter-kWh value over the full likelihood triangle at all report hours and exact interior gain thresholds. Handle both certainty boundaries with their own support. For continuous inventory retain exact hour-zero values and zero-false-positive and no-information edges, plus all-delay upper and zero-gain certificates from experiment comparison.",
+  "diagnostic_beta": ["0","1/10","1/5","1/2","4/5","9/10"],
+  "diagnostic_pairs": [["3/10","1/5"],["1/2","1/5"],["4/5","1/5"],["1","1/5"],["9/10","4/5"],["1","4/5"]],
+  "scope": "Same synthetic 4 kW weather tree, common observations until hour 24 and hard service and terminal inventories. Keep the earlier infeasibility of cold support at 2 kW. Probabilities are authored. No physical dispatch qualification or empirical forecast calibration."
+}

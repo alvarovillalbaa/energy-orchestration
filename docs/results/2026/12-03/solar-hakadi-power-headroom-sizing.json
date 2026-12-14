@@ -1,0 +1,155 @@
+{
+  "below_reserve_grid_bands": {
+    "last_cap_ticks": 39963,
+    "necessary_strings": 83,
+    "sufficient_strings": null
+  },
+  "cells_per_series_string": 2,
+  "charge_AC_W": "809290368017/798000000",
+  "charge_efficiency": "9/10",
+  "charge_window_ms": 10000,
+  "discharge_rate_C": 2,
+  "kind": "terminal_power_margin_and_reserve_cap_bands",
+  "pack_terminal_requirement_W": "2427871104051/2660000000",
+  "quarter_ms": 2500,
+  "reserve_grid_bands": [
+    {
+      "first_cap_ticks": 39964,
+      "last_cap_ticks": 40373,
+      "minimum_strings": 82
+    },
+    {
+      "first_cap_ticks": 40374,
+      "last_cap_ticks": 40752,
+      "minimum_strings": 81
+    },
+    {
+      "first_cap_ticks": 40753,
+      "last_cap_ticks": 41000,
+      "minimum_strings": 80
+    }
+  ],
+  "reserve_target_pack_W": "2430531104051/2660000000",
+  "rows": [
+    {
+      "additional_reserve_cap_ticks": 47,
+      "caps": [
+        {
+          "cap_ticks": 40706,
+          "max_pack_margin_enclosure_W": [
+            "54605131679925833/2170772800000000000",
+            "84281614647564161/3256159200000000000"
+          ]
+        },
+        {
+          "cap_ticks": 40716,
+          "max_pack_margin_enclosure_W": [
+            "54605131679925833/2170772800000000000",
+            "84281614647564161/3256159200000000000"
+          ]
+        }
+      ],
+      "count": 80,
+      "first_attained_reserve_cap_ticks": 40753,
+      "gain_for_additional_1_mV_enclosure_W": [
+        "0",
+        "35698001919931/48964800000000000"
+      ],
+      "last_excluded_reserve_cap_ticks": 40752,
+      "reserve_W": "1",
+      "reserve_witness_pack_margin_W": "471674637739587/335825000000000"
+    },
+    {
+      "additional_reserve_cap_ticks": 0,
+      "caps": [
+        {
+          "cap_ticks": 40374,
+          "max_pack_margin_enclosure_W": [
+            "6884834981274631329/3473236480000000000",
+            "5380881971610972999/2713466000000000000"
+          ]
+        },
+        {
+          "cap_ticks": 40384,
+          "max_pack_margin_enclosure_W": [
+            "6884834981274631329/3473236480000000000",
+            "5380881971610972999/2713466000000000000"
+          ]
+        }
+      ],
+      "count": 81,
+      "first_attained_reserve_cap_ticks": 40374,
+      "gain_for_additional_1_mV_enclosure_W": [
+        "0",
+        "506380148010171/652864000000000000"
+      ],
+      "last_excluded_reserve_cap_ticks": 40373,
+      "reserve_W": "1",
+      "reserve_witness_pack_margin_W": "6884834981274631329/3473236480000000000"
+    },
+    {
+      "additional_reserve_cap_ticks": 152,
+      "caps": [
+        {
+          "cap_ticks": 39812,
+          "max_pack_margin_enclosure_W": [
+            "602027664800014689198721/5420332850688000000000000",
+            "7296556903345958603/65123184000000000000"
+          ]
+        },
+        {
+          "cap_ticks": 39822,
+          "max_pack_margin_enclosure_W": [
+            "602027664800014689198721/5420332850688000000000000",
+            "7296556903345958603/65123184000000000000"
+          ]
+        }
+      ],
+      "count": 82,
+      "first_attained_reserve_cap_ticks": 39964,
+      "gain_for_additional_1_mV_enclosure_W": [
+        "0",
+        "1587777256925154059/1630175293440000000000"
+      ],
+      "last_excluded_reserve_cap_ticks": 39963,
+      "reserve_W": "1",
+      "reserve_witness_pack_margin_W": "14728426460910915101/4070199000000000000"
+    }
+  ],
+  "source_sha256_from_workspace": {
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-bidirectional-verification.json": "047c1df71d570569391932317a48b0fd3b16f5bc20056fb71871c40f2a3cd710",
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-quarter-exact-sizing.json": "4cf881f2fd40ace8c9080bd191fffeea1039ca27482936fa48c1b30b08e87868",
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-quarter-frontier-sizing.json": "6b5e33248eee952df26d3d906c8ce700bf16173aad92b5d8d50912c01041bd18",
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-quarter-tolerance-sizing.json": "4af0af045e23c0f7a3237b312cb6a8109924f5f101ed4022bbc95718cce30628",
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-quarter-window-sizing.json": "696077e1ea94d39f2f8b2ca5de90fa1aed33b4a1873cbed9722edb78dc1a8041",
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-voltage-tolerance-sizing.json": "2c99fb53b067d1742de4d48639a03eab26ece5aaf6629923881179baa27ba344",
+    "energy-orchestration/successors/solar-hakadi-bidirectional-v1/results/study.json": "a5c21f45f1bfb2d55c8390b3fd045b633bb790b22afa380c557e71a708d003a9",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-power-headroom-verification.json": "04a85c294837b549edfb29ae4ec7be592ee911ac7188502d6b9039f394a8b8f9",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-power-reserve-verification.json": "6638ab866eeaf14b1e5f0a08adcd37c226b7e763c7e45743987ad4054ddd290e",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-quarter-critical-tolerance-verification.json": "f4aabb11ddadb98570c4a552fc0499a7366dbb43a5c2b828e847aadfa90030bb",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-quarter-exact-verification.json": "e6846324e674316e2474067d3a996b49e6806dd617493d5e628582726eb3d5df",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-quarter-frontier-verification.json": "c7c50d8e50d75beffbec325993e8c9d30e04b47791c7f4a900488fd4a0b15375",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-quarter-tolerance-verification.json": "7ef870e9799e665095e39b37a0c82254425061bbc55a7443b9e2aef654e33943",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-quarter-window-verification.json": "0ac28a19a01f8da5004f558e0f829e6293719073b9826dd231a8fa7664656293",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-voltage-tolerance-verification.json": "7c4bc30f3d5b653a67e886aa2e9314ab5789f16869612e773c6cb23b2fd316b8",
+    "storage-density/successors/hakadi-charge-power-headroom-v1.2/freeze.json": "bad62b4f015be92743fb62ca31057433cee4837b77b70586a0982dc9e7043e4f",
+    "storage-density/successors/hakadi-charge-power-headroom-v1.2/results/study.json": "612c69b0aac596fba560ab04d9c56b3b3bcbc7602783d82d2d935042472f7f29",
+    "storage-density/successors/hakadi-charge-power-headroom-v1/freeze.json": "ce5f48e426548088d7a1be1f21a41ed9fe2c8e20ef8d9b80340a2e7af46169fe",
+    "storage-density/successors/hakadi-charge-power-headroom-v1/results/study.json": "220c640578869f467ee44ab4b87708838ae9944944f5a23a51e29c01d8b7130b",
+    "storage-density/successors/hakadi-charge-quarter-exact-v1/freeze.json": "98253038ac52a7548b9a87cc7138273e0936cfaaf7f019f125ed78eeb327eec4",
+    "storage-density/successors/hakadi-charge-quarter-exact-v1/results/study.json": "39ec08698005908608b353baf21bc7fdf898c8598ed68551e31813889c398c52",
+    "storage-density/successors/hakadi-charge-quarter-frontier-v1/freeze.json": "55f72fa659c2029621dc3559b14cda1142f50172af84a9e805afccda546b217a",
+    "storage-density/successors/hakadi-charge-quarter-frontier-v1/results/study.json": "1c5205a2b851cfa7cc33966ab4f5da6f45c0930c84bc05f3722333c0e28f7f5c",
+    "storage-density/successors/hakadi-charge-quarter-tolerance-v1.1/freeze.json": "f6faec90ace51f81e86546b85332244c6f230bebd9beb8c2f9bfec24c017a21d",
+    "storage-density/successors/hakadi-charge-quarter-tolerance-v1.1/results/study.json": "491b42361a6b24639eced63aa9fc0545eb9e86e17f5ef5bed96f4be9d067d19d",
+    "storage-density/successors/hakadi-charge-quarter-tolerance-v1/freeze.json": "8ff05f33b45029b246c5d55c68a4d43c369b393791f313263244c5b33411b382",
+    "storage-density/successors/hakadi-charge-quarter-tolerance-v1/results/study.json": "9048acd46d4f2ac63399f82cfe867a14a6778031c5c0d8c4475bfc2dd0fef8c9",
+    "storage-density/successors/hakadi-charge-quarter-window-v1/results/study.json": "065173fd09f6f04a48fffd34ba51a78356792c2df479f8fd6c39465d4d3f7fa6",
+    "storage-density/successors/hakadi-charge-voltage-tolerance-v1/freeze.json": "c42333b292ccb11e6a8a1687183d44e4372c295f0e62b6fbbca95c82e14c614e",
+    "storage-density/successors/hakadi-charge-voltage-tolerance-v1/results/study.json": "9caea5f6a6f6ec352f7fad1adf5ab90165cdb4df4ef24176e03e3e294db1e6cf"
+  },
+  "status": "PASS",
+  "support": "fixed dispatch and archived piecewise-linear windows",
+  "tolerance_A": "1/10000",
+  "voltage_tick_V": "1/10000"
+}

@@ -1,0 +1,17 @@
+{
+  "version": "en03/pv-firming/1.0.1",
+  "previous_failure": "../pv-firming-v1/results/failure.json",
+  "producer_artifact": "solar-capture/successors/pv-firming-input-v1/schedules.json",
+  "producer_version": "en01/pv-firming-input/1.0.0",
+  "producer_artifact_sha256": "f400acd62b74afeeb2b864c973a109495969b6075c04c22df30963d10f8463bb",
+  "expected_runs": 144,
+  "expected_links": 2163,
+  "charge_efficiency": "9/10",
+  "discharge_efficiency": "9/10",
+  "power_gate_W_each_direction": [50, 100],
+  "primary_gate_W": 50,
+  "study_questions": "For linear generation and the two registered ramp sensitivities, what DC converter power and stored energy support exact continuous delivery of each of four schedules? At a diagnostic 50 W limit per direction, what changes when surplus PV can be spilled?",
+  "registration": "The upstream lossless knot-only study and point forecasts are known. Freeze the continuous schedule, stock, efficiency, converter power and spill assumptions before computing dispatch results.",
+  "initial_and_terminal_conditions": "One freely chosen initial inventory fixed across all admissible generation paths of an individual run. Free terminal inventory. Each support gap resets the analysis.",
+  "limitation": "Per-module DC sensitivity from I-V sweep points and authored interpolation, ramp and converter assumptions. Instantaneous local mismatch and controllable surplus, no AC inverter, external source, stock carry, field measurement or operating recommendation."
+}

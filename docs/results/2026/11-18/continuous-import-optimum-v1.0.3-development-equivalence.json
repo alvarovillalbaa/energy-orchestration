@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "condition_function_AST_identical_except": "120 -> 240 seconds and corresponding TimeoutError text",
+  "full_audit_AST_identical_except": "Explicit verifier adapter name and additional reported wall allowance field",
+  "new_mathematical_predicates_or_payload_values": false,
+  "prior_first_failure": {
+    "phase": "audit",
+    "reason": "independent condition 120 s budget",
+    "type": "TimeoutError"
+  }
+}

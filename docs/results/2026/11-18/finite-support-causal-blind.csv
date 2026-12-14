@@ -1,0 +1,5 @@
+arm,grid_limit_kw,status,support_cases,individual_infeasible_cases,common_first_heat_commands,minimum_pairwise_heat_gap_kw_exact,minimum_pairwise_heat_gap_kw_decimal
+continuous_inventory,4.0,NO_COMMON_FIRST_GRAPH_HEAT_COMMAND,heating-mild;heating-cold;heating-warm,,0,14814472458455/140737488355328,0.10526315789473273
+continuous_inventory,2.0,SOURCE_SUPPORT_HAS_INFEASIBLE_CASE,heating-mild;heating-cold;heating-warm,heating-cold,0,14814472458455/140737488355328,0.10526315789473273
+quarter_kwh_lattice,4.0,NO_COMMON_FIRST_GRAPH_HEAT_COMMAND,heating-mild;heating-cold;heating-warm,,0,14814472458455/140737488355328,0.10526315789473273
+quarter_kwh_lattice,2.0,SOURCE_SUPPORT_HAS_INFEASIBLE_CASE,heating-mild;heating-cold;heating-warm,heating-mild;heating-cold,0,14814472458455/140737488355328,0.10526315789473273

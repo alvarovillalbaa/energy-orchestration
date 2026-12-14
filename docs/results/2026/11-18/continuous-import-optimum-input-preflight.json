@@ -1,0 +1,17 @@
+{
+  "global_optimization_executed": false,
+  "input_binding": {
+    "admission_id": "36080f8d387d116bcca7e50de7f94cc2b285aff13389ef36f651ffa53ff8c6e9",
+    "admission_sha256": "934e7d074f9fa29bf32d0ba1d9c728e27f7173fbbc0d9050e04d964f1fd71ec2",
+    "logical_time": "2026-01-01T00:00:00Z",
+    "seal_canonical_sha256": "3355880868f03baed70cca2d52287540080bd32f7e20eea4d783f3fc85b32898",
+    "site_inputs_sha256": "fee0399cc3f40c087185816d17de0d397c1445e69ca048df536dedd57f07568a"
+  },
+  "registered_counts": {
+    "conditions": 6,
+    "site_quarters": 1152,
+    "thermal_hours": 288,
+    "valid_edge_views": 10792
+  },
+  "status": "PASS"
+}

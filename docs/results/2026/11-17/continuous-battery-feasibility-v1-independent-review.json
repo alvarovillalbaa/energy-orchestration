@@ -1,0 +1,143 @@
+{
+  "analyzer_sha256": "2f6ec5d0206530d332e8d07a34bdb28570f0272ae9fcdc7c78d607859dacd837",
+  "archive_extractions": 0,
+  "checker_sha256": "8e1c5f0869f7269c260888675cb2897e45142521dbdf742c34ca4936a5f96a48",
+  "live_process_handles": 0,
+  "mathematical_review": [
+    "For b=discharge-charge, exact full-service bus constraints give max(-P,L-R-G)<=b<=min(P,L+G). UpperL+G follows renewable-only curtailment and prevents battery energy dumping.",
+    "DeltaE=-dt*b/eta for b>=0 and -dt*eta*b for b<0 is continuous monotone decreasing. Each quarter has one closed increment interval; clip battery capacity at every quarter.",
+    "Backward preimage [a-u,b-l] intersect[0,2], followed by union over thermal branches, is exact for this declared model. Merge only overlap/touch; gaps and singleton endpoints matter.",
+    "Union components can grow with path structure. Budget exhaustion is inconclusive, not infeasibility; no fixed63-state complexity claim is justified.",
+    "Witness successor lies in both immediate energy-increment range and suffix viable union.193energy states stay exact rational kWh, initial=terminal1, with no midnight reset.",
+    "Exact native binary64 eta=8106479329266893/9007199254740992 and rounded native base+thermal addition are explicit. This is a distinct mathematical extension, not native integerAction/Simulator execution or all native floating-operation order.",
+    "Positive or negative conclusions concern continuous battery inventory on the original finite thermal/time graph only. Continuous thermal/physical feasibility and energy optimality remain unresolved."
+  ],
+  "new_environments": 0,
+  "new_measurements": 0,
+  "oracle_checks": [
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 docs/results/2026/11-17/check_continuous_battery_reachability_v1.py --expected-source-sha256 2f6ec5d0206530d332e8d07a34bdb28570f0272ae9fcdc7c78d607859dacd837",
+      "exit_code": 0
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3.11 docs/results/2026/11-17/check_continuous_battery_reachability_v1.py --expected-source-sha256 2f6ec5d0206530d332e8d07a34bdb28570f0272ae9fcdc7c78d607859dacd837",
+      "exit_code": 0
+    }
+  ],
+  "oracle_result": {
+    "budget_is_error_not_infeasibility": true,
+    "complete_suffix_paths": 50,
+    "disconnected_singletons_and_gap_preserved": true,
+    "dynamic_three_hour_feasible_graph": true,
+    "eight_quarter_intermediate_capacity_refusal": true,
+    "exact_witness_quarters": 24,
+    "native_or_thermal_modules_imported": 0,
+    "native_simulator_execution": false,
+    "partial_witness_and_original_cause_retained": true,
+    "registered_48h_conditions_executed": 0,
+    "symbolic_forward_prefix_vs_direct_forward_membership_probes": 850,
+    "time_thermal_layers_compared": 84,
+    "wrong_quarter_count_refused": true
+  },
+  "owner_reported_checks": {
+    "focused_methods": 16,
+    "native_original_tests": 13,
+    "runtimes": [
+      "3.12",
+      "3.11"
+    ],
+    "scope": "Reported by root owner, not broadly repeated by reviewer after the oracle passes."
+  },
+  "parent_fixed_findings": [
+    "edge_suffixes now requires exactly4frames so malformed blocks cannot be free transitions.",
+    "evaluate replays thermal paths only for complete feasible witnesses, preserving original witness_error/partialactions; owner added meaningful public regression."
+  ],
+  "physical_validation": false,
+  "preserved_development_probe_failures": [
+    {
+      "cause": "Candidate interface added site schedule binding while the mock still targeted the preceding interface; no actual registered graph or48hsolve ran.",
+      "error": "FileNotFoundError: site-inputs.json",
+      "exit_code": 1,
+      "operation": "Representation-only mocked wrapper probe during active authoring",
+      "source_sha_at_probe": null
+    },
+    {
+      "cause": "Candidate added predecessor revalidation while the local stub lacked that method; no actual registered graph or48hsolve ran.",
+      "error": "AttributeError: SimpleNamespace has no attribute input_contract",
+      "exit_code": 1,
+      "operation": "Adapted representation-only mock during active authoring",
+      "source_sha_at_probe": null
+    },
+    {
+      "effect": "No receipt existed or was overwritten. Final receipt binds all present source/evidence and identifies pending log as registration bookkeeping.",
+      "error": "FileNotFoundError: successors/continuous-battery-feasibility-v1/development-checks.json",
+      "exit_code": 1,
+      "operation": "Final review receipt generation before owner stage development log existed"
+    }
+  ],
+  "proof_limits": [
+    "Forward complete-path/prefix oracle is independent of production backward preimages but covers only manufactured1..3hour fixtures, not full48hmain reachability or physical equipment.",
+    "The interval proof assumes fixed thermal graph, held quarter powers and exact algebra; extra physical dynamics/service/temperature choices are outside the model.",
+    "No empirical probability, continuous thermal optimum, energy superiority, source-export/fresh-install proof or operating authority follows."
+  ],
+  "public_wrapper_review": [
+    "Pinned predecessor, exact raw admission/prior-study/seal and1152frozen siteframes preserve the declared input/version boundary. No cross-runtime trig regeneration claim.",
+    "Original partialwitness failure cause is now retained: full rawthermal replay runs only for complete continuous_battery_feasible status. Four-quarter frame count is explicit.",
+    "All6conditions retain layers/status/witness/error. Firstwrites are exclusive; replay compares complete scientific bytes and artifact source/parents/units/domain. Planned source freeze binds8stage files and9external dependencies.",
+    "No remaining blocking mathematics, reconstruction, budget classification or inspected current public wrapper finding at recorded bytes."
+  ],
+  "recorded_local_date": "2026-11-17",
+  "registration_boundary": {
+    "current_study_sha256": "2665a90a99505325f3d4d53d7a98ac43b55deb6944d5d839e6c088db87768726",
+    "pending_source_inventory_entry": "development-checks.json was absent at review; owner must populate actual logs before freeze. This changes no numerical source.",
+    "registered_source_freeze_or_main_run_by_reviewer": false
+  },
+  "schema_version": "continuous-battery-prefreeze-independent-review/1.0.0",
+  "source_and_evidence_sha256": {
+    "docs/research/2026/2026-11-17/continuous-battery-domain-v1.md": {
+      "bytes": 4773,
+      "sha256": "0df4f8f8203fa876599ff0d1ec58b986d82aebf9652d93fc72f73fd02e58238a"
+    },
+    "docs/results/2026/11-17/check_continuous_battery_reachability_v1.py": {
+      "bytes": 13303,
+      "sha256": "8e1c5f0869f7269c260888675cb2897e45142521dbdf742c34ca4936a5f96a48"
+    },
+    "docs/results/2026/11-17/continuous-battery-initial-development-checks.json": {
+      "bytes": 6114,
+      "sha256": "2c3104fb073e09e4dc7dd5ca4a24450ba38d326bc314f89e5634224c99dcba8d"
+    },
+    "successors/continuous-battery-feasibility-v1/README.md": {
+      "bytes": 3593,
+      "sha256": "55b2129f782449dc011ddde04306124cfddcb6e0e302c4374a4f08970ff0a077"
+    },
+    "successors/continuous-battery-feasibility-v1/protocol.json": {
+      "bytes": 6394,
+      "sha256": "5b6fee848645aa46a7f64fc85978c4d997b840ef3452a209f4dac7e7c0efb847"
+    },
+    "successors/continuous-battery-feasibility-v1/reachability.py": {
+      "bytes": 14985,
+      "sha256": "2f6ec5d0206530d332e8d07a34bdb28570f0272ae9fcdc7c78d607859dacd837"
+    },
+    "successors/continuous-battery-feasibility-v1/site-inputs.json": {
+      "bytes": 119122,
+      "sha256": "fee0399cc3f40c087185816d17de0d397c1445e69ca048df536dedd57f07568a"
+    },
+    "successors/continuous-battery-feasibility-v1/study.py": {
+      "bytes": 6207,
+      "sha256": "2665a90a99505325f3d4d53d7a98ac43b55deb6944d5d839e6c088db87768726"
+    },
+    "successors/continuous-battery-feasibility-v1/tests/test_reachability.py": {
+      "bytes": 5345,
+      "sha256": "f3e4c7c87d619992b3f24715607bb4a1b6ef069b3fcc3dbd45f22b2e73526a6b"
+    },
+    "successors/continuous-battery-feasibility-v1/tests/test_study.py": {
+      "bytes": 4184,
+      "sha256": "d8e98fa63be4ec07322c2674a2f29e843c71180ba0cf6cbe9f76b28aef14f22d"
+    }
+  },
+  "source_copies": 0,
+  "source_or_frozen_file_edits_by_reviewer": 0,
+  "stage": "Independent mathematics and public-control-flow review before first full six-condition diagnostic",
+  "status": "PASS_AT_RECORDED_SOURCE_HASHES",
+  "whitespace_check": "git diff --check PASS"
+}

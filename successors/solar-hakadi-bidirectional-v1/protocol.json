@@ -1,0 +1,15 @@
+{
+  "study": "en03/solar-hakadi-bidirectional/1.0.0",
+  "charge_caps_ticks": [40227, 40650, 40704, 41000],
+  "frontier_receipt_sha256": "6494480496b0203702d019d0987a84b99eed32bdc75adfbe0d6dac38d4e34191",
+  "half_window_receipt_sha256": "71f2f51398837eb204a3d8949303d27440398a27bd0b63e2e6d013189ea23dd0",
+  "voltage_ceiling_receipt_sha256": "0b324d75c01f97818a564beecabdb47b83e65de32a9db9cde2cd6e94af2bec29",
+  "grid_receipt_sha256": "273317500314fcfbd84c88a56005be48c93f5a82d1db8f6a9c09f21e0eb56cae",
+  "threshold_receipt_sha256": "1a9efa359385e2d57a53c87801850e1c0f0467ab32d627ac570f9fbb8177645e",
+  "replacements_receipt_sha256": "c5d3ad5b8aa0d5c5664e08e7e1ebc76c101ef010a4cab3466efd94d829784ec7",
+  "continuous_receipt_sha256": "0f2eec55fc066f0ef62dce69b74234e66fdbe6d21cf03b41168f4eba1d5b6697",
+  "grid_join_receipt_sha256": "2ea5dba9a95c97da7a5fa0ecd697ee34da67cfe2e2ded6f67c572e217f78773c",
+  "charge_efficiency": "9/10",
+  "primary": "At each registered charge cap, discharge rate and cutoff setting, find the least count that meets the certified AC recharge rating, AC discharge rating and fixed witness stock. Report bounds when dispatch may use lower stock.",
+  "controls": "Check the adjacent smaller charge count and the continuous 1C power exclusion. Cross-check each fixed stock minimum by scanning counts in exact terminal coordinates, then verify every selected profile against its producer bounds."
+}

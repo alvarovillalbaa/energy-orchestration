@@ -1,0 +1,14 @@
+{
+  "study": "en03/pv-efficiency-standby/1.0.0",
+  "standby_capacity_receipt_sha256": "3f86feef6619663012d9e76f6440d5b4ef7564af5a312ddde408a6715bc8cbb1",
+  "dataset": "https://data.taltech.ee/records/6hayh-x0h25",
+  "conversion_efficiency_interval": ["0.70", "1"],
+  "standby_interval_W": ["0", "5"],
+  "deliverable_capacity_Wh": "346.5",
+  "efficiency_slices": ["0.81", "0.85", "0.90", "0.95", "1"],
+  "standby_slices_W": ["0", "1", "5"],
+  "primary": {"gate_W": "2100", "summary": "mean_and_extrema"},
+  "comparison": "All inherited gates and summary arms. Keep the original commitments and current-slot settlement. Report exact feasible polygons in each order case, required conversion efficiency at each registered standby and maximum standby at each registered efficiency. A null slice is unreachable in the rectangle.",
+  "method": "Clip the rectangle at the first failed vertex in polygon order. Use an attaining negative drawdown window from a chronological run or a day, a negative repeated day total, or an attaining suffix and prefix across an arbitrary midnight. Power failure has an independent certificate. Stop when all vertices pass or the region is empty. Boundary equality is eligible.",
+  "limits": "Pinned measured ten-second PV traces with retrospective block summaries, modeled AC deliverable stock, constant authored conversion and standby factors, supplied initial stock, no capacity adjustment, separate observed runs, and a second criterion covering arbitrary repetition only within the admitted profile catalogue."
+}

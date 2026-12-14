@@ -1,0 +1,74 @@
+{
+  "baseline_accepted": true,
+  "baseline_observation": {
+    "current": {
+      "buy": 0.2,
+      "grid": 4.0,
+      "load": 1.0,
+      "pv": 0.0,
+      "sell": 0.05,
+      "wind": 0.0
+    },
+    "forecast": [
+      {
+        "buy": 0.3,
+        "grid": 4.0,
+        "load": 9.0,
+        "pv": 0.0,
+        "sell": 0.05,
+        "wind": 0.0
+      }
+    ],
+    "index": 0,
+    "issued_at": "2025-12-31T23:00:00-02:00",
+    "observed_at": "2026-01-01T00:00:00Z",
+    "remaining": 2,
+    "scenario_id": "future-offset",
+    "state": 4
+  },
+  "future_issued_forecast_rows_exposed": 1,
+  "future_seconds": 3600.0,
+  "scenario": {
+    "actual": [
+      {
+        "buy": 0.2,
+        "grid": 4.0,
+        "load": 1.0,
+        "pv": 0.0,
+        "sell": 0.05,
+        "wind": 0.0
+      },
+      {
+        "buy": 0.2,
+        "grid": 4.0,
+        "load": 1.0,
+        "pv": 0.0,
+        "sell": 0.05,
+        "wind": 0.0
+      }
+    ],
+    "forecast": [
+      {
+        "buy": 0.2,
+        "grid": 4.0,
+        "load": 1.0,
+        "pv": 0.0,
+        "sell": 0.05,
+        "wind": 0.0
+      },
+      {
+        "buy": 0.3,
+        "grid": 4.0,
+        "load": 9.0,
+        "pv": 0.0,
+        "sell": 0.05,
+        "wind": 0.0
+      }
+    ],
+    "issued_at": "2025-12-31T23:00:00-02:00",
+    "regime": "test",
+    "scenario_id": "future-offset",
+    "start": "2026-01-01T00:00:00Z"
+  },
+  "successor_rejection": "forecast issued after scenario start"
+}

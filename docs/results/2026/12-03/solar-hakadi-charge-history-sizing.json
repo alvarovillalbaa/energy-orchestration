@@ -1,0 +1,233 @@
+{
+  "cells_per_series_string": 2,
+  "charge_AC_W": "809290368017/798000000",
+  "charge_efficiency": "9/10",
+  "charge_window_ms": 10000,
+  "current_bias_bound_A": "1/100000",
+  "pack_terminal_requirement_W": "2427871104051/2660000000",
+  "quarter_ms": 2500,
+  "reserve_target_pack_W": "2430531104051/2660000000",
+  "reserve_W": 1,
+  "tolerance_A": "1/10000",
+  "voltage_bias_bound_V": "1/20000",
+  "voltage_tick_V": "1/10000",
+  "radius_tick_ms": "1/10",
+  "kind": "history_conditioned_archive_charge_sizing",
+  "producer_study": "en02/hakadi-charge-history/1.0.1",
+  "dispatch_stock_discharge_label_C": 2,
+  "support": "fixed TalTech charge requirement, voltage cap, quarter-current tolerance and biased archive interpolation, with each cell restricted to its declared preceding discharge label",
+  "status": "PASS",
+  "rows": [
+    {
+      "count": 80,
+      "cap_ticks": 40760,
+      "preceding_discharge_labels_C": [
+        1,
+        1
+      ],
+      "status": "attained",
+      "method": "pooled_boundary_in_stratum",
+      "attained_radius_ms": "23",
+      "first_excluded_radius_ms": "231/10",
+      "power_only_pack_enclosure_W": [
+        "2857342/3125",
+        "11429479/12500"
+      ],
+      "power_only_minimum_count_lower_bound": 80
+    },
+    {
+      "count": 80,
+      "cap_ticks": 40760,
+      "preceding_discharge_labels_C": [
+        1,
+        2
+      ],
+      "status": "excluded",
+      "method": "power_only",
+      "attained_radius_ms": null,
+      "first_excluded_radius_ms": "0",
+      "power_only_pack_enclosure_W": [
+        "2852126/3125",
+        "11408563/12500"
+      ],
+      "power_only_minimum_count_lower_bound": 81
+    },
+    {
+      "count": 80,
+      "cap_ticks": 40760,
+      "preceding_discharge_labels_C": [
+        2,
+        1
+      ],
+      "status": "excluded",
+      "method": "quarter_power_at_zero",
+      "attained_radius_ms": null,
+      "first_excluded_radius_ms": "0",
+      "power_only_pack_enclosure_W": [
+        "2860832/3125",
+        "2860858/3125"
+      ],
+      "power_only_minimum_count_lower_bound": 80
+    },
+    {
+      "count": 80,
+      "cap_ticks": 40760,
+      "preceding_discharge_labels_C": [
+        2,
+        2
+      ],
+      "status": "excluded",
+      "method": "quarter_power_at_zero",
+      "attained_radius_ms": null,
+      "first_excluded_radius_ms": "0",
+      "power_only_pack_enclosure_W": [
+        "2855616/3125",
+        "2855629/3125"
+      ],
+      "power_only_minimum_count_lower_bound": 80
+    },
+    {
+      "count": 81,
+      "cap_ticks": 40400,
+      "preceding_discharge_labels_C": [
+        1,
+        1
+      ],
+      "status": "attained",
+      "method": "pooled_boundary_in_stratum",
+      "attained_radius_ms": "21/2",
+      "first_excluded_radius_ms": "53/5",
+      "power_only_pack_enclosure_W": [
+        "916530633/1000000",
+        "229135311/250000"
+      ],
+      "power_only_minimum_count_lower_bound": 81
+    },
+    {
+      "count": 81,
+      "cap_ticks": 40400,
+      "preceding_discharge_labels_C": [
+        1,
+        2
+      ],
+      "status": "excluded",
+      "method": "quarter_power_at_zero",
+      "attained_radius_ms": null,
+      "first_excluded_radius_ms": "0",
+      "power_only_pack_enclosure_W": [
+        "228710709/250000",
+        "914845347/1000000"
+      ],
+      "power_only_minimum_count_lower_bound": 81
+    },
+    {
+      "count": 81,
+      "cap_ticks": 40400,
+      "preceding_discharge_labels_C": [
+        2,
+        1
+      ],
+      "status": "excluded",
+      "method": "quarter_power_at_zero",
+      "attained_radius_ms": null,
+      "first_excluded_radius_ms": "0",
+      "power_only_pack_enclosure_W": [
+        "183551751/200000",
+        "18355491/20000"
+      ],
+      "power_only_minimum_count_lower_bound": 81
+    },
+    {
+      "count": 81,
+      "cap_ticks": 40400,
+      "preceding_discharge_labels_C": [
+        2,
+        2
+      ],
+      "status": "excluded",
+      "method": "quarter_power_at_zero",
+      "attained_radius_ms": null,
+      "first_excluded_radius_ms": "0",
+      "power_only_pack_enclosure_W": [
+        "458035479/500000",
+        "916078653/1000000"
+      ],
+      "power_only_minimum_count_lower_bound": 81
+    },
+    {
+      "count": 82,
+      "cap_ticks": 40400,
+      "preceding_discharge_labels_C": [
+        1,
+        1
+      ],
+      "status": "attained",
+      "method": "pooled_boundary_in_stratum",
+      "attained_radius_ms": "141/5",
+      "first_excluded_radius_ms": "283/10",
+      "power_only_pack_enclosure_W": [
+        "463922913/500000",
+        "115982071/125000"
+      ],
+      "power_only_minimum_count_lower_bound": 81
+    },
+    {
+      "count": 82,
+      "cap_ticks": 40400,
+      "preceding_discharge_labels_C": [
+        1,
+        2
+      ],
+      "status": "excluded",
+      "method": "quarter_power_at_zero",
+      "attained_radius_ms": null,
+      "first_excluded_radius_ms": "0",
+      "power_only_pack_enclosure_W": [
+        "115767149/125000",
+        "463069867/500000"
+      ],
+      "power_only_minimum_count_lower_bound": 81
+    },
+    {
+      "count": 82,
+      "cap_ticks": 40400,
+      "preceding_discharge_labels_C": [
+        2,
+        1
+      ],
+      "status": "attained",
+      "method": "restricted_radius_search",
+      "attained_radius_ms": "112/5",
+      "first_excluded_radius_ms": "45/2",
+      "power_only_pack_enclosure_W": [
+        "92908911/100000",
+        "9291051/10000"
+      ],
+      "power_only_minimum_count_lower_bound": 81
+    },
+    {
+      "count": 82,
+      "cap_ticks": 40400,
+      "preceding_discharge_labels_C": [
+        2,
+        2
+      ],
+      "status": "excluded",
+      "method": "quarter_power_at_zero",
+      "attained_radius_ms": null,
+      "first_excluded_radius_ms": "0",
+      "power_only_pack_enclosure_W": [
+        "231845119/250000",
+        "463694133/500000"
+      ],
+      "power_only_minimum_count_lower_bound": 81
+    }
+  ],
+  "source_sha256_from_workspace": {
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-start-jitter-sizing.json": "4689fdaf1aed4f365a3f99d7f97e8dec939848f6f7fbb30395685a88e83a3ba2",
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-bidirectional-verification.json": "047c1df71d570569391932317a48b0fd3b16f5bc20056fb71871c40f2a3cd710",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-history-verification.json": "b79a64a04ad662f54848c698d63ee791401dc73a94b32a9a843ddbabeb511e44",
+    "storage-density/successors/hakadi-charge-history-v1.0.1/freeze.json": "40a66bf588441873a1e6c30f0938ea670b312fa464d8413d7ed755684e913769",
+    "storage-density/successors/hakadi-charge-history-v1.0.1/results/study.json": "998b2411d438c9800431eb749a23ef1f7ae586787181e78de4ecd60df764bd91"
+  }
+}

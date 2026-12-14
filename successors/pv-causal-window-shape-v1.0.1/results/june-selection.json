@@ -1,0 +1,231 @@
+{
+  "freeze_sha256": "93facab89dcda83258dd1e39a66500a9dc5c9c2042e9a84fc0795a01ff048cc1",
+  "modes": {
+    "2100": {
+      "metrics": {
+        "flat": {
+          "battery_output_Wh": "4895038147/270000",
+          "conversion_loss_Wh": "772031351/180000",
+          "curtailed_Wh": "554629/600",
+          "direct_Wh": "100598128/225",
+          "request_Wh": "4234690/9",
+          "schedule_maximum_jump_W": "27923/10",
+          "schedule_total_variation_W": "14837179/30",
+          "served_Wh": "125612791747/270000"
+        },
+        "ramp_1": {
+          "battery_output_Wh": "279600751591/14681250",
+          "conversion_loss_Wh": "352151329291/78300000",
+          "curtailed_Wh": "3177824599/2349000",
+          "direct_Wh": "523330763317/1174500",
+          "request_Wh": "4234690/9",
+          "schedule_maximum_jump_W": "802364/225",
+          "schedule_total_variation_W": "231817057/225",
+          "served_Wh": "1515830065123/3262500"
+        },
+        "ramp_1_2": {
+          "battery_output_Wh": "3466606910009/187920000",
+          "conversion_loss_Wh": "4096970197391/939600000",
+          "curtailed_Wh": "1666689727/1566000",
+          "direct_Wh": "4196138622049/9396000",
+          "request_Wh": "4234690/9",
+          "schedule_maximum_jump_W": "639203/225",
+          "schedule_total_variation_W": "629287457/900",
+          "served_Wh": "87389379350989/187920000"
+        },
+        "ramp_1_4": {
+          "battery_output_Wh": "3814983947123/208800000",
+          "conversion_loss_Wh": "8119331538131/1879200000",
+          "curtailed_Wh": "9118349227/9396000",
+          "direct_Wh": "8397967604297/18792000",
+          "request_Wh": "4234690/9",
+          "schedule_maximum_jump_W": "1602793/600",
+          "schedule_total_variation_W": "1056337547/1800",
+          "served_Wh": "874131615953807/1879200000"
+        },
+        "replay_1": {
+          "battery_output_Wh": "344613001/18000",
+          "conversion_loss_Wh": "162686113/36000",
+          "curtailed_Wh": "151241/72",
+          "direct_Wh": "4447161/10",
+          "request_Wh": "4234690/9",
+          "schedule_maximum_jump_W": "2721",
+          "schedule_total_variation_W": "2434419",
+          "served_Wh": "8349502801/18000"
+        },
+        "replay_1_2": {
+          "battery_output_Wh": "40077319621/2160000",
+          "conversion_loss_Wh": "9474345193/2160000",
+          "curtailed_Wh": "8597723/7200",
+          "direct_Wh": "2410135691/5400",
+          "request_Wh": "4234690/9",
+          "schedule_maximum_jump_W": "10173/5",
+          "schedule_total_variation_W": "86792021/60",
+          "served_Wh": "334710532007/720000"
+        },
+        "replay_1_4": {
+          "battery_output_Wh": "6592382717/360000",
+          "conversion_loss_Wh": "1247259617/288000",
+          "curtailed_Wh": "1611793/1600",
+          "direct_Wh": "201060149/450",
+          "request_Wh": "4234690/9",
+          "schedule_maximum_jump_W": "93269/40",
+          "schedule_total_variation_W": "38718731/40",
+          "served_Wh": "18604500213/40000"
+        }
+      },
+      "selected": "flat"
+    },
+    "4620": {
+      "metrics": {
+        "flat": {
+          "battery_output_Wh": "2039599027/108000",
+          "conversion_loss_Wh": "200911301/45000",
+          "curtailed_Wh": "0",
+          "direct_Wh": "100598128/225",
+          "request_Wh": "4234690/9",
+          "schedule_maximum_jump_W": "27923/10",
+          "schedule_total_variation_W": "14837179/30",
+          "served_Wh": "50326700467/108000"
+        },
+        "ramp_1": {
+          "battery_output_Wh": "7874826209/391500",
+          "conversion_loss_Wh": "558416327627/117450000",
+          "curtailed_Wh": "0",
+          "direct_Wh": "523330763317/1174500",
+          "request_Wh": "4234690/9",
+          "schedule_maximum_jump_W": "802364/225",
+          "schedule_total_variation_W": "231817057/225",
+          "served_Wh": "136738810486/293625"
+        },
+        "ramp_1_2": {
+          "battery_output_Wh": "18133285428917/939600000",
+          "conversion_loss_Wh": "4286972826269/939600000",
+          "curtailed_Wh": "0",
+          "direct_Wh": "4196138622049/9396000",
+          "request_Wh": "4234690/9",
+          "schedule_maximum_jump_W": "639203/225",
+          "schedule_total_variation_W": "629287457/900",
+          "served_Wh": "5404285773257/11600000"
+        },
+        "ramp_1_4": {
+          "battery_output_Wh": "11936291915077/626400000",
+          "conversion_loss_Wh": "8465828808757/1879200000",
+          "curtailed_Wh": "0",
+          "direct_Wh": "8397967604297/18792000",
+          "request_Wh": "4234690/9",
+          "schedule_maximum_jump_W": "1602793/600",
+          "schedule_total_variation_W": "1056337547/1800",
+          "served_Wh": "875605636174931/1879200000"
+        },
+        "replay_1": {
+          "battery_output_Wh": "149749163/7200",
+          "conversion_loss_Wh": "22131751/4500",
+          "curtailed_Wh": "0",
+          "direct_Wh": "4447161/10",
+          "request_Wh": "4234690/9",
+          "schedule_maximum_jump_W": "2721",
+          "schedule_total_variation_W": "2434419",
+          "served_Wh": "3351705083/7200"
+        },
+        "replay_1_2": {
+          "battery_output_Wh": "3511461343/180000",
+          "conversion_loss_Wh": "2491103851/540000",
+          "curtailed_Wh": "0",
+          "direct_Wh": "2410135691/5400",
+          "request_Wh": "4234690/9",
+          "schedule_maximum_jump_W": "10173/5",
+          "schedule_total_variation_W": "86792021/60",
+          "served_Wh": "251547953129/540000"
+        },
+        "replay_1_4": {
+          "battery_output_Wh": "9180094469/480000",
+          "conversion_loss_Wh": "101748667/22500",
+          "curtailed_Wh": "0",
+          "direct_Wh": "201060149/450",
+          "request_Wh": "4234690/9",
+          "schedule_maximum_jump_W": "93269/40",
+          "schedule_total_variation_W": "38718731/40",
+          "served_Wh": "670932760207/1440000"
+        }
+      },
+      "selected": "flat"
+    },
+    "zero_stock": {
+      "metrics": {
+        "flat": {
+          "battery_output_Wh": "0",
+          "conversion_loss_Wh": "0",
+          "curtailed_Wh": "10574279/450",
+          "direct_Wh": "100598128/225",
+          "request_Wh": "4234690/9",
+          "schedule_maximum_jump_W": "27923/10",
+          "schedule_total_variation_W": "14837179/30",
+          "served_Wh": "100598128/225"
+        },
+        "ramp_1": {
+          "battery_output_Wh": "0",
+          "conversion_loss_Wh": "0",
+          "curtailed_Wh": "29390333033/1174500",
+          "direct_Wh": "523330763317/1174500",
+          "request_Wh": "4234690/9",
+          "schedule_maximum_jump_W": "802364/225",
+          "schedule_total_variation_W": "231817057/225",
+          "served_Wh": "523330763317/1174500"
+        },
+        "ramp_1_2": {
+          "battery_output_Wh": "0",
+          "conversion_loss_Wh": "0",
+          "curtailed_Wh": "225630148751/9396000",
+          "direct_Wh": "4196138622049/9396000",
+          "request_Wh": "4234690/9",
+          "schedule_maximum_jump_W": "639203/225",
+          "schedule_total_variation_W": "629287457/900",
+          "served_Wh": "4196138622049/9396000"
+        },
+        "ramp_1_4": {
+          "battery_output_Wh": "0",
+          "conversion_loss_Wh": "0",
+          "curtailed_Wh": "445569937303/18792000",
+          "direct_Wh": "8397967604297/18792000",
+          "request_Wh": "4234690/9",
+          "schedule_maximum_jump_W": "1602793/600",
+          "schedule_total_variation_W": "1056337547/1800",
+          "served_Wh": "8397967604297/18792000"
+        },
+        "replay_1": {
+          "battery_output_Wh": "0",
+          "conversion_loss_Wh": "0",
+          "curtailed_Wh": "1164829/45",
+          "direct_Wh": "4447161/10",
+          "request_Wh": "4234690/9",
+          "schedule_maximum_jump_W": "2721",
+          "schedule_total_variation_W": "2434419",
+          "served_Wh": "4447161/10"
+        },
+        "replay_1_2": {
+          "battery_output_Wh": "0",
+          "conversion_loss_Wh": "0",
+          "curtailed_Wh": "131110729/5400",
+          "direct_Wh": "2410135691/5400",
+          "request_Wh": "4234690/9",
+          "schedule_maximum_jump_W": "10173/5",
+          "schedule_total_variation_W": "86792021/60",
+          "served_Wh": "2410135691/5400"
+        },
+        "replay_1_4": {
+          "battery_output_Wh": "0",
+          "conversion_loss_Wh": "0",
+          "curtailed_Wh": "5355193/225",
+          "direct_Wh": "201060149/450",
+          "request_Wh": "4234690/9",
+          "schedule_maximum_jump_W": "93269/40",
+          "schedule_total_variation_W": "38718731/40",
+          "served_Wh": "201060149/450"
+        }
+      },
+      "selected": "flat"
+    }
+  },
+  "windows": 4318
+}
