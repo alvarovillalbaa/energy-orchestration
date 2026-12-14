@@ -1,0 +1,1459 @@
+[
+  {
+    "source": "docs/results/2026/11-25/alert-false-positive-development-retry.json",
+    "original_sha256": "ff4832644da3f1d51bb60d8d04e2d76a98657a9d1041b0b2dff7fe66b7f53b2f",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/alert-false-positive-v1/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 39.580s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/alert-false-positive-v1/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 25.726s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/alert-false-positive-development.json",
+    "original_sha256": "32e990c0f16e70888b637d325e0b5baa24ce37ca043a01973fe792dd3f30d811",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/alert-false-positive-v1/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 1,
+          "stderr": "..E.\n======================================================================\nERROR: test_reopen_both_certified_one_sided_domains (test_false_positive.FalsePositiveTests.test_reopen_both_certified_one_sided_domains)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"{workspace}/energy-orchestration/successors/alert-false-positive-v1/tests/test_false_positive.py\", line 42, in test_reopen_both_certified_one_sided_domains\n    report,curves,_ = accepted(settings)\n                      ^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/energy-orchestration/successors/alert-false-positive-v1/false_positive_source.py\", line 32, in accepted\n    need(receipt['scientific_sha256'][name]==pins[f'successors/alert-sensitivity-v1.0.2/results/{name}.json'],\n         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\nKeyError: 'lattice'\n\n----------------------------------------------------------------------\nRan 4 tests in 0.139s\n\nFAILED (errors=1)\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/alert-false-positive-v1/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 1,
+          "stderr": "..E.\n======================================================================\nERROR: test_reopen_both_certified_one_sided_domains (test_false_positive.FalsePositiveTests.test_reopen_both_certified_one_sided_domains)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"{workspace}/energy-orchestration/successors/alert-false-positive-v1/tests/test_false_positive.py\", line 42, in test_reopen_both_certified_one_sided_domains\n    report,curves,_ = accepted(settings)\n                      ^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/energy-orchestration/successors/alert-false-positive-v1/false_positive_source.py\", line 32, in accepted\n    need(receipt['scientific_sha256'][name]==pins[f'successors/alert-sensitivity-v1.0.2/results/{name}.json'],\n         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\nKeyError: 'lattice'\n\n----------------------------------------------------------------------\nRan 4 tests in 0.155s\n\nFAILED (errors=1)\n",
+          "stdout": ""
+        }
+      ],
+      "status": "FAIL"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/alert-false-positive-first.json",
+    "original_sha256": "b1730776be1623f4c49b05748d0271dfc6a986479ae1fd1c723856b2257cd98e",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/energy-orchestration/successors/alert-false-positive-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "106eeb1674bee58af35799f83cc688079647385ffd6d597e6a59dcde9b27c8ab"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"diagnostic_channels\": 150, \"interior_threshold_segments\": 24, \"posterior_segments\": 10601, \"prior_2kw_infeasible_roles\": 700, \"report_hours\": 25, \"warm_edge_segments\": 28}, \"scientific_sha256\": {\"audit\": \"ed4cc3192fcc77c76f761447ef33edbd76051e0e02ed208e939ef2080fe956ff\", \"study\": \"ed9368e860c898aa018d633615ddafcb61f079b071c2becddabc3bd2a63456bf\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/alert-false-positive-native.json",
+    "original_sha256": "aae27434d2ee752bbdad3cf2509bcfe64bcff1e1966bb53b45627ac2ce69be23",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": ".............\n----------------------------------------------------------------------\nRan 13 tests in 0.713s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": ".............\n----------------------------------------------------------------------\nRan 13 tests in 0.329s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{bin}/python3.14",
+            "-B",
+            "experiments/study.py",
+            "replay"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"decisions\": 25920, \"failed_runs\": 0, \"runs\": 270, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/alert-false-positive-python311.json",
+    "original_sha256": "9d947a44a34df67eb40bcabb6d5191fabb191eabc84e2e99b7dd1e1421d74b6c",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/energy-orchestration/successors/alert-false-positive-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "106eeb1674bee58af35799f83cc688079647385ffd6d597e6a59dcde9b27c8ab"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"diagnostic_channels\": 150, \"interior_threshold_segments\": 24, \"posterior_segments\": 10601, \"prior_2kw_infeasible_roles\": 700, \"report_hours\": 25, \"warm_edge_segments\": 28}, \"scientific_sha256\": {\"audit\": \"ed4cc3192fcc77c76f761447ef33edbd76051e0e02ed208e939ef2080fe956ff\", \"study\": \"ed9368e860c898aa018d633615ddafcb61f079b071c2becddabc3bd2a63456bf\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/alert-false-positive-python312.json",
+    "original_sha256": "01da2aba77af1bdad8da91ba81fb7b1fa878f0cc07ee3b97892b787a86ecfc9f",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/energy-orchestration/successors/alert-false-positive-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "106eeb1674bee58af35799f83cc688079647385ffd6d597e6a59dcde9b27c8ab"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"diagnostic_channels\": 150, \"interior_threshold_segments\": 24, \"posterior_segments\": 10601, \"prior_2kw_infeasible_roles\": 700, \"report_hours\": 25, \"warm_edge_segments\": 28}, \"scientific_sha256\": {\"audit\": \"ed4cc3192fcc77c76f761447ef33edbd76051e0e02ed208e939ef2080fe956ff\", \"study\": \"ed9368e860c898aa018d633615ddafcb61f079b071c2becddabc3bd2a63456bf\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/alert-sensitivity-development.json",
+    "original_sha256": "170d421fb554f29f592da2d408bf251610c14e38db53fb6a008026077bb63901",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/alert-sensitivity-v1/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/alert-sensitivity-v1/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/alert-sensitivity-first.json",
+    "original_sha256": "9430e1a58f01b36d010753148b4f4787de4846475c8adebbf707f44ca245ef9d",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/energy-orchestration/successors/alert-sensitivity-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "6d33e09c22ec861ee1a37aa4776ae288cb7ee7623196f31b64252f5999cd06df"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 1,
+          "stderr": "Traceback (most recent call last):\n  File \"{workspace}/energy-orchestration/successors/alert-sensitivity-v1/run.py\", line 90, in <module>\n    main()\n  File \"{workspace}/energy-orchestration/successors/alert-sensitivity-v1/run.py\", line 64, in main\n    common = delayed.lead_module().common\n             ^^^^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/energy-orchestration/successors/delayed-alert-v1/source.py\", line 44, in lead_module\n    spec.loader.exec_module(module)\n  File \"<frozen importlib._bootstrap_external>\", line 940, in exec_module\n  File \"<frozen importlib._bootstrap>\", line 241, in _call_with_frames_removed\n  File \"{workspace}/energy-orchestration/successors/lead-time-v1/record.py\", line 9, in <module>\n    import common\n  File \"{workspace}/energy-orchestration/successors/shared-prefix-dispatch-v1/common.py\", line 20, in <module>\n    inputs = bindings.module('inputs')\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/energy-orchestration/successors/continuous-import-optimum-v1.0.1/bindings.py\", line 28, in module\n    if Path(loaded.__file__).resolve() != PARENT / filename: raise ValueError('foreign module name collision')\n                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: foreign module name collision\n",
+          "stdout": ""
+        }
+      ],
+      "status": "FAIL"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/alert-sensitivity-native.json",
+    "original_sha256": "911d7943ba3b10205b95f09690e2adf5a3e0f07d4321dfff40566a529a0709bc",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": ".............\n----------------------------------------------------------------------\nRan 13 tests in 0.131s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": ".............\n----------------------------------------------------------------------\nRan 13 tests in 0.075s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{bin}/python3.14",
+            "-B",
+            "experiments/study.py",
+            "replay"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"decisions\": 25920, \"failed_runs\": 0, \"runs\": 270, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/alert-sensitivity-v1.0.1-development.json",
+    "original_sha256": "e1915d67c1379a86b438dcac6fca8c7ea3c0f0ffcc0df290dd77e850a05c901e",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/alert-sensitivity-v1.0.1/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.013s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/alert-sensitivity-v1.0.1/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.011s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/alert-sensitivity-v1.0.1-first.json",
+    "original_sha256": "4410c6cf9ef6cf5c3fc81f3f32591cf565e7f30ddab5349b86ba0cad800c5cd4",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/energy-orchestration/successors/alert-sensitivity-v1.0.1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "9c452fa2f2b7178348bac0ec7ce0d293121de03c4243095dd9a6976935d75eda"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 1,
+          "stderr": "Traceback (most recent call last):\n  File \"{workspace}/energy-orchestration/successors/alert-sensitivity-v1.0.1/run.py\", line 90, in <module>\n    main()\n  File \"{workspace}/energy-orchestration/successors/alert-sensitivity-v1.0.1/run.py\", line 77, in main\n    data = input_data(p)\n           ^^^^^^^^^^^^^\n  File \"{workspace}/energy-orchestration/successors/alert-sensitivity-v1.0.1/sensitivity_inputs.py\", line 28, in input_data\n    earlier = delayed.accepted(PARENT)\n              ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/energy-orchestration/successors/delayed-alert-v1/source.py\", line 52, in accepted\n    if study['status']!=audit['status'] or study['status']!='PASS' or audit['study_sha256']!=sha(path):\n                                                                      ~~~~~^^^^^^^^^^^^^^^^\nKeyError: 'study_sha256'\n",
+          "stdout": ""
+        }
+      ],
+      "status": "FAIL"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/alert-sensitivity-v1.0.2-development.json",
+    "original_sha256": "a3846fbaa76bd98e09022f5c4bd16f124a59e5caeee3d3e8c5de9148264725e2",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/alert-sensitivity-v1.0.2/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 20.476s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/alert-sensitivity-v1.0.2/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 17.646s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/alert-sensitivity-v1.0.2-first.json",
+    "original_sha256": "fed4d7997286b4943b034a37f22ec85f2c70aea6f6aec197587c09bfa562c5e0",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/energy-orchestration/successors/alert-sensitivity-v1.0.2/run.py",
+            "capture",
+            "--freeze-sha256",
+            "b243fd7c51ef86ea0defd6f8194f9640ae0ca4ad082beffd07d6e32f40999567"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"continuous_interval_dispositions\": {\"IMMEDIATE_CURVE_LOWER_BOUND\": 139, \"THREE_AFFINE_CONTACTS\": 30}, \"continuous_threshold_dispositions\": {\"EXACT\": 24, \"NO_GAIN\": 1}, \"hours\": 25, \"lattice_affine_intervals\": 169, \"new_continuous_probes\": 21, \"prior_2kw_infeasible_roles\": 700, \"sampled_source_values_reopened\": 700}, \"scientific_sha256\": {\"audit\": \"733c7c808f39aeafc40ff1a4af7b77becb086bbca4dd7155a91076ac6d0fd45c\", \"study\": \"0087bcfe9ce7e37f16921f3377503e3a7f3980af700e8474433ecbc49114e072\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/alert-sensitivity-v1.0.2-python311.json",
+    "original_sha256": "e9fa5f09a50d3cb5e4048aefd9204b0d7168df88e458ce8948715ece8a475d69",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/energy-orchestration/successors/alert-sensitivity-v1.0.2/run.py",
+            "replay",
+            "--freeze-sha256",
+            "b243fd7c51ef86ea0defd6f8194f9640ae0ca4ad082beffd07d6e32f40999567"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"continuous_interval_dispositions\": {\"IMMEDIATE_CURVE_LOWER_BOUND\": 139, \"THREE_AFFINE_CONTACTS\": 30}, \"continuous_threshold_dispositions\": {\"EXACT\": 24, \"NO_GAIN\": 1}, \"hours\": 25, \"lattice_affine_intervals\": 169, \"new_continuous_probes\": 21, \"prior_2kw_infeasible_roles\": 700, \"sampled_source_values_reopened\": 700}, \"scientific_sha256\": {\"audit\": \"733c7c808f39aeafc40ff1a4af7b77becb086bbca4dd7155a91076ac6d0fd45c\", \"study\": \"0087bcfe9ce7e37f16921f3377503e3a7f3980af700e8474433ecbc49114e072\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/alert-sensitivity-v1.0.2-python312.json",
+    "original_sha256": "191ab6e38cd41f82174dccd55e68870570dca6120da4cc9120fee92fe0a4d7a2",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/energy-orchestration/successors/alert-sensitivity-v1.0.2/run.py",
+            "replay",
+            "--freeze-sha256",
+            "b243fd7c51ef86ea0defd6f8194f9640ae0ca4ad082beffd07d6e32f40999567"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"continuous_interval_dispositions\": {\"IMMEDIATE_CURVE_LOWER_BOUND\": 139, \"THREE_AFFINE_CONTACTS\": 30}, \"continuous_threshold_dispositions\": {\"EXACT\": 24, \"NO_GAIN\": 1}, \"hours\": 25, \"lattice_affine_intervals\": 169, \"new_continuous_probes\": 21, \"prior_2kw_infeasible_roles\": 700, \"sampled_source_values_reopened\": 700}, \"scientific_sha256\": {\"audit\": \"733c7c808f39aeafc40ff1a4af7b77becb086bbca4dd7155a91076ac6d0fd45c\", \"study\": \"0087bcfe9ce7e37f16921f3377503e3a7f3980af700e8474433ecbc49114e072\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/continuous-alert-threshold-development-retry.json",
+    "original_sha256": "3bc719809e0d378bc4bb3e52f2faed440593e1bbf2f9eaa160c7810f1fa9b6f0",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/continuous-alert-threshold-v1.0.1/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.146s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/continuous-alert-threshold-v1.0.1/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.290s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/continuous-alert-threshold-development.json",
+    "original_sha256": "60f8bfe8b7e79347aa366df79abd3e76e3658f0f9eb81d623dc0c1519f3036b2",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/continuous-alert-threshold-v1/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.147s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/continuous-alert-threshold-v1/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.252s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/continuous-alert-threshold-first-retry.json",
+    "original_sha256": "fe5d545ddfaa952622e2abfc06846fe521614f863cb3aa8725228758da269868",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/energy-orchestration/successors/continuous-alert-threshold-v1.0.1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "29ba9d5254a7eac3866f8d45c2aea426bd017bd09e4e92f0413d0e7c5007d9b8"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"conditional_solves\": 2, \"exact_threshold_hours\": 24, \"hours_without_alert_value\": 1, \"positive_anchor_hours\": 24, \"report_hours\": 25}, \"scientific_sha256\": {\"audit\": \"c064ab052b3783180b809a1f77e95dd0461eb1a6e47efdabd8de2e2db7b40cc1\", \"study\": \"36653d6f153d42d58484e4f6539a50225c8c42237d2bc8a692252007f76a6f49\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/continuous-alert-threshold-first.json",
+    "original_sha256": "20f0593e2702bb973e96b23a37eeb927298e9b9330e7e18b42fe5d2437e601e4",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/energy-orchestration/successors/continuous-alert-threshold-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "950c3102a782e7442f26d253c25786bf6ab51137bee9fab1128234aa68ec6422"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 1,
+          "stderr": "Traceback (most recent call last):\n  File \"{workspace}/energy-orchestration/successors/continuous-alert-threshold-v1/run.py\", line 107, in <module>\n    main()\n  File \"{workspace}/energy-orchestration/successors/continuous-alert-threshold-v1/run.py\", line 92, in main\n    solved = solve(data,Q(p['anchor']['alpha']),Q(p['anchor']['beta']))\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/energy-orchestration/successors/continuous-alert-threshold-v1/conditional.py\", line 47, in solve\n    source = [terminal(data,p) for _,p in probs]\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/energy-orchestration/successors/continuous-alert-threshold-v1/conditional.py\", line 47, in <listcomp>\n    source = [terminal(data,p) for _,p in probs]\n              ^^^^^^^^^^^^^^^^\n  File \"{workspace}/energy-orchestration/successors/continuous-alert-threshold-v1/conditional.py\", line 36, in terminal\n    continuous = [value.envelope((max(x,y),min(X,Y),p*m+(1-p)*r,p*b+(1-p)*s)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/energy-orchestration/successors/continuous-alert-threshold-v1/conditional.py\", line 36, in <listcomp>\n    continuous = [value.envelope((max(x,y),min(X,Y),p*m+(1-p)*r,p*b+(1-p)*s)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/energy-orchestration/successors/continuous-import-optimum-v1/value.py\", line 24, in envelope\n    if len(candidates) > MAX_CANDIDATES:\n       ^^^^^^^^^^^^^^^\nTypeError: object of type 'generator' has no len()\n",
+          "stdout": ""
+        }
+      ],
+      "status": "FAIL"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/continuous-alert-threshold-native.json",
+    "original_sha256": "d6764163b6c5b373f3b26002a8d0031b9e6d49b334cfd486455b90c13ef15892",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": ".............\n----------------------------------------------------------------------\nRan 13 tests in 0.719s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": ".............\n----------------------------------------------------------------------\nRan 13 tests in 0.403s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{bin}/python3.14",
+            "-B",
+            "experiments/study.py",
+            "replay"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"decisions\": 25920, \"failed_runs\": 0, \"runs\": 270, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/continuous-alert-threshold-python311.json",
+    "original_sha256": "1795bb7559c21deeaf2203757b27940a73fc8b80eccf940dd0b50dc5bc655022",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/energy-orchestration/successors/continuous-alert-threshold-v1.0.1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "29ba9d5254a7eac3866f8d45c2aea426bd017bd09e4e92f0413d0e7c5007d9b8"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"conditional_solves\": 2, \"exact_threshold_hours\": 24, \"hours_without_alert_value\": 1, \"positive_anchor_hours\": 24, \"report_hours\": 25}, \"scientific_sha256\": {\"audit\": \"c064ab052b3783180b809a1f77e95dd0461eb1a6e47efdabd8de2e2db7b40cc1\", \"study\": \"36653d6f153d42d58484e4f6539a50225c8c42237d2bc8a692252007f76a6f49\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/continuous-alert-threshold-python312.json",
+    "original_sha256": "bc489a0939054591a550904016627f6b02990db45c60be33c2c80129e759f60e",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/energy-orchestration/successors/continuous-alert-threshold-v1.0.1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "29ba9d5254a7eac3866f8d45c2aea426bd017bd09e4e92f0413d0e7c5007d9b8"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"conditional_solves\": 2, \"exact_threshold_hours\": 24, \"hours_without_alert_value\": 1, \"positive_anchor_hours\": 24, \"report_hours\": 25}, \"scientific_sha256\": {\"audit\": \"c064ab052b3783180b809a1f77e95dd0461eb1a6e47efdabd8de2e2db7b40cc1\", \"study\": \"36653d6f153d42d58484e4f6539a50225c8c42237d2bc8a692252007f76a6f49\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-overnight-development-corrected.json",
+    "original_sha256": "56514534e74f7c98364737212d2941b7d1d9decb5e9f2f999714964960aeaa06",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/metered-overnight-v1/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.002s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/metered-overnight-v1/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/energy-orchestration/successors/metered-overnight-v1.0.1/run.py",
+            "preflight"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"first_day_import_ceiling_kW\": \"1\", \"authored_configuration_checked\": true}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/energy-orchestration/successors/metered-overnight-v1.0.1/run.py",
+            "preflight"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"first_day_import_ceiling_kW\": \"1\", \"authored_configuration_checked\": true}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-overnight-development.json",
+    "original_sha256": "00cec4345cbf6225436503aa0bc265dc516b9d6d3d33885f3e4da134cffb1253",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/metered-overnight-v1/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.002s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/metered-overnight-v1/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-overnight-first-corrected.json",
+    "original_sha256": "592e0394deb7fd8ae44f611c43602dd2387f7dd38b7993f494b33f0bfa06fa68",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/energy-orchestration/successors/metered-overnight-v1.0.1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "d5bde5c57be7d1bc86e57c75a9be521a5d2008d7b64a0162dd2c01ed0b093e11"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"site_days\": 1098, \"unavailable_days\": 471, \"complete_days\": 627, \"positive_peak_days\": 623, \"runs\": 27, \"longest_run_days\": 167}, \"scientific_sha256\": {\"study\": \"0099c6bd1476b2455cb34efa6c44e98bb3036cc8a1aab4566b015038e4f1aeff\", \"audit\": \"42ad0cd196c6a0481ea309b1c539916a8fcbbf335a5099d9832c41a051ae8573\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-overnight-first.json",
+    "original_sha256": "f90d218bb0059c6f896fd04d08b3cef1b3825fac21976db47c90bfb1cfb26df9",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/energy-orchestration/successors/metered-overnight-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "f2be159eba31492be3c7eea49589d18fd14052cf406c801e87beb07e95fe7afb"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 1,
+          "stderr": "Traceback (most recent call last):\n  File \"{workspace}/energy-orchestration/successors/metered-overnight-v1/run.py\", line 88, in <module>\n    main()\n  File \"{workspace}/energy-orchestration/successors/metered-overnight-v1/run.py\", line 80, in main\n    result = analyze(p, pin, spells, bundle[1])\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/energy-orchestration/successors/metered-overnight-v1/run.py\", line 14, in analyze\n    threshold = Q(p['first_day_import_ceiling_kW'])\n                  ~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nKeyError: 'first_day_import_ceiling_kW'\n",
+          "stdout": ""
+        }
+      ],
+      "status": "FAIL"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-overnight-native.json",
+    "original_sha256": "c47e1d1f6fcc874353c544091107b3347452cc550c803b1a97049a1f00444d21",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": ".............\n----------------------------------------------------------------------\nRan 13 tests in 0.111s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": ".............\n----------------------------------------------------------------------\nRan 13 tests in 0.075s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{bin}/python3.14",
+            "-B",
+            "experiments/study.py",
+            "replay"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"decisions\": 25920, \"failed_runs\": 0, \"runs\": 270, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-overnight-python311.json",
+    "original_sha256": "074f0ec06d641cab24afae2137cbbdd9625e3c4439882549a21dfe7bf280846c",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/energy-orchestration/successors/metered-overnight-v1.0.1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "d5bde5c57be7d1bc86e57c75a9be521a5d2008d7b64a0162dd2c01ed0b093e11"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"site_days\": 1098, \"unavailable_days\": 471, \"complete_days\": 627, \"positive_peak_days\": 623, \"runs\": 27, \"longest_run_days\": 167}, \"scientific_sha256\": {\"study\": \"0099c6bd1476b2455cb34efa6c44e98bb3036cc8a1aab4566b015038e4f1aeff\", \"audit\": \"42ad0cd196c6a0481ea309b1c539916a8fcbbf335a5099d9832c41a051ae8573\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-overnight-python312.json",
+    "original_sha256": "66a1e2f9c5d16e62bafe83f1fafda17f499beb83ce6c77f673d9917b90303219",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/energy-orchestration/successors/metered-overnight-v1.0.1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "d5bde5c57be7d1bc86e57c75a9be521a5d2008d7b64a0162dd2c01ed0b093e11"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"site_days\": 1098, \"unavailable_days\": 471, \"complete_days\": 627, \"positive_peak_days\": 623, \"runs\": 27, \"longest_run_days\": 167}, \"scientific_sha256\": {\"study\": \"0099c6bd1476b2455cb34efa6c44e98bb3036cc8a1aab4566b015038e4f1aeff\", \"audit\": \"42ad0cd196c6a0481ea309b1c539916a8fcbbf335a5099d9832c41a051ae8573\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-peak-floor-development.json",
+    "original_sha256": "020a2fc3cce4ffb5eb87dfb6999793e6375c6b97ff5a9ded0822d716ec802a12",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/metered-peak-floor-v1/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/metered-peak-floor-v1/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-peak-floor-first.json",
+    "original_sha256": "35c9bcc3fe0b5179a08be0f1e325f0c073a031d0dc1b7032efaf79e27932f05e",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/energy-orchestration/successors/metered-peak-floor-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "72b3f4f5a45f184415eb02937b81d091ae76118a533e15167429640a308911bb"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"complete_days\": 627, \"longest_run_days\": 167, \"positive_peak_days\": 623, \"runs\": 27, \"site_days\": 1098, \"unavailable_days\": 471, \"compared_hour_pairs\": 135432, \"dispatched_hours\": 270864}, \"scientific_sha256\": {\"study\": \"c0437e1cfc500a50773f1f3bea0aa464b0fb59c68acfb02d37b00758f7416029\", \"audit\": \"e8301872f425922477f278845cbfb66999a9105c13febd33bccab8ca2ba43ac9\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-peak-floor-native.json",
+    "original_sha256": "f6c1bb658e604edae7f48d09168ca743f5bb2b85958e72b870771c6880f96cbd",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": ".............\n----------------------------------------------------------------------\nRan 13 tests in 0.291s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": ".............\n----------------------------------------------------------------------\nRan 13 tests in 0.162s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{bin}/python3.14",
+            "-B",
+            "experiments/study.py",
+            "replay"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"decisions\": 25920, \"failed_runs\": 0, \"runs\": 270, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-peak-floor-python311.json",
+    "original_sha256": "50b5b67a6ca1c2889e32c21584b5984fa19f3e6debacc675cbd8e394a30c845d",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/energy-orchestration/successors/metered-peak-floor-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "72b3f4f5a45f184415eb02937b81d091ae76118a533e15167429640a308911bb"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"complete_days\": 627, \"longest_run_days\": 167, \"positive_peak_days\": 623, \"runs\": 27, \"site_days\": 1098, \"unavailable_days\": 471, \"compared_hour_pairs\": 135432, \"dispatched_hours\": 270864}, \"scientific_sha256\": {\"study\": \"c0437e1cfc500a50773f1f3bea0aa464b0fb59c68acfb02d37b00758f7416029\", \"audit\": \"e8301872f425922477f278845cbfb66999a9105c13febd33bccab8ca2ba43ac9\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-peak-floor-python312.json",
+    "original_sha256": "34214a3d7ae3d5ac98d13f035a9a3d5e2a03cce0937a29444b3d9938d9cc1bcb",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/energy-orchestration/successors/metered-peak-floor-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "72b3f4f5a45f184415eb02937b81d091ae76118a533e15167429640a308911bb"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"complete_days\": 627, \"longest_run_days\": 167, \"positive_peak_days\": 623, \"runs\": 27, \"site_days\": 1098, \"unavailable_days\": 471, \"compared_hour_pairs\": 135432, \"dispatched_hours\": 270864}, \"scientific_sha256\": {\"study\": \"c0437e1cfc500a50773f1f3bea0aa464b0fb59c68acfb02d37b00758f7416029\", \"audit\": \"e8301872f425922477f278845cbfb66999a9105c13febd33bccab8ca2ba43ac9\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-peak-shaving-development.json",
+    "original_sha256": "08c65a1ce7abedb4623877e1a963eb62f37d4c0432024e315b0a4661a5f30fcb",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/metered-peak-shaving-v1/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/metered-peak-shaving-v1/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-peak-shaving-first.json",
+    "original_sha256": "78fee9e64007cfc053b1af73448b429f82d006b0afaaeec35a5bc0310179a4cd",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/energy-orchestration/successors/metered-peak-shaving-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "206f685baafe01485f7689d09ff149d3a842cf69607b8e31d311d6a26607af69"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"source_rows\": 38454, \"day_roles\": 1098, \"selected_hour_roles\": 26352, \"complete_days\": 627, \"hour_dispositions\": {\"missing_counter\": 4616, \"usable\": 18850, \"flagged_interpolation\": 2886}, \"model_cases\": 2508, \"zero_baseline_days\": 4, \"complete_day_hours_with_both_directions\": 4912}, \"scientific_sha256\": {\"study\": \"9e0e038059104105ccdf388ac16ef81c78eda2451910e388ab411c1d2858d3c6\", \"audit\": \"d295c6052ebfde6de2947a14a3adcb0e8a0db14f46b6c44a5345f39a175c2b2f\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-peak-shaving-native.json",
+    "original_sha256": "243001b616a61a5da47f326123561ba297e54c962d831c2ef86ee4fe5365e3e2",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": ".............\n----------------------------------------------------------------------\nRan 13 tests in 0.112s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": ".............\n----------------------------------------------------------------------\nRan 13 tests in 0.076s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{bin}/python3.14",
+            "-B",
+            "experiments/study.py",
+            "replay"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"decisions\": 25920, \"failed_runs\": 0, \"runs\": 270, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-peak-shaving-python311.json",
+    "original_sha256": "1a520dc2034fcd14a3a34cfad23b76c08a7a26b25c2114327fc70b938c29dd9a",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/energy-orchestration/successors/metered-peak-shaving-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "206f685baafe01485f7689d09ff149d3a842cf69607b8e31d311d6a26607af69"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"source_rows\": 38454, \"day_roles\": 1098, \"selected_hour_roles\": 26352, \"complete_days\": 627, \"hour_dispositions\": {\"missing_counter\": 4616, \"usable\": 18850, \"flagged_interpolation\": 2886}, \"model_cases\": 2508, \"zero_baseline_days\": 4, \"complete_day_hours_with_both_directions\": 4912}, \"scientific_sha256\": {\"study\": \"9e0e038059104105ccdf388ac16ef81c78eda2451910e388ab411c1d2858d3c6\", \"audit\": \"d295c6052ebfde6de2947a14a3adcb0e8a0db14f46b6c44a5345f39a175c2b2f\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-peak-shaving-python312.json",
+    "original_sha256": "1486c0d19b0ef56fb0a5e14af5bf856b67d485177e10c248afa646d081a9b118",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/energy-orchestration/successors/metered-peak-shaving-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "206f685baafe01485f7689d09ff149d3a842cf69607b8e31d311d6a26607af69"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"source_rows\": 38454, \"day_roles\": 1098, \"selected_hour_roles\": 26352, \"complete_days\": 627, \"hour_dispositions\": {\"missing_counter\": 4616, \"usable\": 18850, \"flagged_interpolation\": 2886}, \"model_cases\": 2508, \"zero_baseline_days\": 4, \"complete_day_hours_with_both_directions\": 4912}, \"scientific_sha256\": {\"study\": \"9e0e038059104105ccdf388ac16ef81c78eda2451910e388ab411c1d2858d3c6\", \"audit\": \"d295c6052ebfde6de2947a14a3adcb0e8a0db14f46b6c44a5345f39a175c2b2f\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-peak-shaving-timing-check.json",
+    "original_sha256": "a7b10b8972d8e1f3a40b9bdc078d3199e8a7964c5ac6329908e74a104e872f6a",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/energy-orchestration/docs/results/2026/11-25/metered-peak-shaving-timing.py",
+            "--check"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"classification\": \"post_hoc_decomposition\", \"results\": {\"1kW_eta1\": {\"all_sites\": {\"enough_total_but_too_late\": 153, \"feasible\": 324, \"insufficient_even_if_reordered\": 146, \"zero_baseline\": 4}, \"by_site\": {\"DE_KN_residential3\": {\"enough_total_but_too_late\": 45, \"feasible\": 218, \"insufficient_even_if_reordered\": 31}, \"DE_KN_residential4\": {\"enough_total_but_too_late\": 43, \"feasible\": 38, \"insufficient_even_if_reordered\": 21}, \"DE_KN_residential6\": {\"enough_total_but_too_late\": 65, \"feasible\": 68, \"insufficient_even_if_reordered\": 94, \"zero_baseline\": 4}}}, \"1kW_eta9/10\": {\"all_sites\": {\"enough_total_but_too_late\": 148, \"feasible\": 321, \"insufficient_even_if_reordered\": 154, \"zero_baseline\": 4}, \"by_site\": {\"DE_KN_residential3\": {\"enough_total_but_too_late\": 44, \"feasible\": 216, \"insufficient_even_if_reordered\": 34}, \"DE_KN_residential4\": {\"enough_total_but_too_late\": 41, \"feasible\": 38, \"insufficient_even_if_reordered\": 23}, \"DE_KN_residential6\": {\"enough_total_but_too_late\": 63, \"feasible\": 67, \"insufficient_even_if_reordered\": 97, \"zero_baseline\": 4}}}, \"3kW_eta1\": {\"all_sites\": {\"enough_total_but_too_late\": 153, \"feasible\": 324, \"insufficient_even_if_reordered\": 146, \"zero_baseline\": 4}, \"by_site\": {\"DE_KN_residential3\": {\"enough_total_but_too_late\": 45, \"feasible\": 218, \"insufficient_even_if_reordered\": 31}, \"DE_KN_residential4\": {\"enough_total_but_too_late\": 43, \"feasible\": 38, \"insufficient_even_if_reordered\": 21}, \"DE_KN_residential6\": {\"enough_total_but_too_late\": 65, \"feasible\": 68, \"insufficient_even_if_reordered\": 94, \"zero_baseline\": 4}}}, \"3kW_eta9/10\": {\"all_sites\": {\"enough_total_but_too_late\": 148, \"feasible\": 321, \"insufficient_even_if_reordered\": 154, \"zero_baseline\": 4}, \"by_site\": {\"DE_KN_residential3\": {\"enough_total_but_too_late\": 44, \"feasible\": 216, \"insufficient_even_if_reordered\": 34}, \"DE_KN_residential4\": {\"enough_total_but_too_late\": 41, \"feasible\": 38, \"insufficient_even_if_reordered\": 23}, \"DE_KN_residential6\": {\"enough_total_but_too_late\": 63, \"feasible\": 67, \"insufficient_even_if_reordered\": 97, \"zero_baseline\": 4}}}}, \"status\": \"PASS\", \"study_sha256\": \"9e0e038059104105ccdf388ac16ef81c78eda2451910e388ab411c1d2858d3c6\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/energy-orchestration/docs/results/2026/11-25/metered-peak-shaving-timing.py",
+            "--check"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"classification\": \"post_hoc_decomposition\", \"results\": {\"1kW_eta1\": {\"all_sites\": {\"enough_total_but_too_late\": 153, \"feasible\": 324, \"insufficient_even_if_reordered\": 146, \"zero_baseline\": 4}, \"by_site\": {\"DE_KN_residential3\": {\"enough_total_but_too_late\": 45, \"feasible\": 218, \"insufficient_even_if_reordered\": 31}, \"DE_KN_residential4\": {\"enough_total_but_too_late\": 43, \"feasible\": 38, \"insufficient_even_if_reordered\": 21}, \"DE_KN_residential6\": {\"enough_total_but_too_late\": 65, \"feasible\": 68, \"insufficient_even_if_reordered\": 94, \"zero_baseline\": 4}}}, \"1kW_eta9/10\": {\"all_sites\": {\"enough_total_but_too_late\": 148, \"feasible\": 321, \"insufficient_even_if_reordered\": 154, \"zero_baseline\": 4}, \"by_site\": {\"DE_KN_residential3\": {\"enough_total_but_too_late\": 44, \"feasible\": 216, \"insufficient_even_if_reordered\": 34}, \"DE_KN_residential4\": {\"enough_total_but_too_late\": 41, \"feasible\": 38, \"insufficient_even_if_reordered\": 23}, \"DE_KN_residential6\": {\"enough_total_but_too_late\": 63, \"feasible\": 67, \"insufficient_even_if_reordered\": 97, \"zero_baseline\": 4}}}, \"3kW_eta1\": {\"all_sites\": {\"enough_total_but_too_late\": 153, \"feasible\": 324, \"insufficient_even_if_reordered\": 146, \"zero_baseline\": 4}, \"by_site\": {\"DE_KN_residential3\": {\"enough_total_but_too_late\": 45, \"feasible\": 218, \"insufficient_even_if_reordered\": 31}, \"DE_KN_residential4\": {\"enough_total_but_too_late\": 43, \"feasible\": 38, \"insufficient_even_if_reordered\": 21}, \"DE_KN_residential6\": {\"enough_total_but_too_late\": 65, \"feasible\": 68, \"insufficient_even_if_reordered\": 94, \"zero_baseline\": 4}}}, \"3kW_eta9/10\": {\"all_sites\": {\"enough_total_but_too_late\": 148, \"feasible\": 321, \"insufficient_even_if_reordered\": 154, \"zero_baseline\": 4}, \"by_site\": {\"DE_KN_residential3\": {\"enough_total_but_too_late\": 44, \"feasible\": 216, \"insufficient_even_if_reordered\": 34}, \"DE_KN_residential4\": {\"enough_total_but_too_late\": 41, \"feasible\": 38, \"insufficient_even_if_reordered\": 23}, \"DE_KN_residential6\": {\"enough_total_but_too_late\": 63, \"feasible\": 67, \"insufficient_even_if_reordered\": 97, \"zero_baseline\": 4}}}}, \"status\": \"PASS\", \"study_sha256\": \"9e0e038059104105ccdf388ac16ef81c78eda2451910e388ab411c1d2858d3c6\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-telemetry-delay-development.json",
+    "original_sha256": "5ea594dcfe4360a9de419e70b05ba767aeee93af03fb0062cff0b30e60296603",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/metered-telemetry-delay-v1/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.004s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/energy-orchestration/successors/metered-telemetry-delay-v1/tests"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.004s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-telemetry-delay-first.json",
+    "original_sha256": "4d8458b8cdcfff83e43de6d8dc0d2e533cce1b9b57eb8ecbc90d698b44f64aeb",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/energy-orchestration/successors/metered-telemetry-delay-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "8ecc9f4ed2f04e0586f0a11b466914203b0061431f359ea605c5b3b6fbe4858e"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"complete_days\": 627, \"longest_run_days\": 167, \"positive_peak_days\": 623, \"runs\": 27, \"site_days\": 1098, \"unavailable_days\": 471, \"policy_cases\": 7, \"dispatched_hours\": 105336}, \"scientific_sha256\": {\"study\": \"58c1c57e017a898db76e08193ae2b2d0de1fbf8244b968dbe4e68ec3230d12f7\", \"audit\": \"9687c4de0fb216dfd297fc7ea12e36a449e29c0947935669082e30ac8afe15bf\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-telemetry-delay-native.json",
+    "original_sha256": "6f856c6df077fef2415df88cf6fa8097d8ec4b4c9ce4ed168f7b04a976a1d6a2",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": ".............\n----------------------------------------------------------------------\nRan 13 tests in 0.943s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": ".............\n----------------------------------------------------------------------\nRan 13 tests in 0.454s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{bin}/python3.14",
+            "-B",
+            "experiments/study.py",
+            "replay"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"decisions\": 25920, \"failed_runs\": 0, \"runs\": 270, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-telemetry-delay-python311.json",
+    "original_sha256": "775889922ef880f852a565bb214b509b2ac67eaba6519d33c7b80e34cffdb476",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/energy-orchestration/successors/metered-telemetry-delay-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "8ecc9f4ed2f04e0586f0a11b466914203b0061431f359ea605c5b3b6fbe4858e"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"complete_days\": 627, \"longest_run_days\": 167, \"positive_peak_days\": 623, \"runs\": 27, \"site_days\": 1098, \"unavailable_days\": 471, \"policy_cases\": 7, \"dispatched_hours\": 105336}, \"scientific_sha256\": {\"study\": \"58c1c57e017a898db76e08193ae2b2d0de1fbf8244b968dbe4e68ec3230d12f7\", \"audit\": \"9687c4de0fb216dfd297fc7ea12e36a449e29c0947935669082e30ac8afe15bf\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-telemetry-delay-python312.json",
+    "original_sha256": "87cd597b746b0d3e1752dbf14d111a4da5025663f86d91514aeb83ae95e06c4a",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/energy-orchestration/successors/metered-telemetry-delay-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "8ecc9f4ed2f04e0586f0a11b466914203b0061431f359ea605c5b3b6fbe4858e"
+          ],
+          "cwd": "energy-orchestration",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"complete_days\": 627, \"longest_run_days\": 167, \"positive_peak_days\": 623, \"runs\": 27, \"site_days\": 1098, \"unavailable_days\": 471, \"policy_cases\": 7, \"dispatched_hours\": 105336}, \"scientific_sha256\": {\"study\": \"58c1c57e017a898db76e08193ae2b2d0de1fbf8244b968dbe4e68ec3230d12f7\", \"audit\": \"9687c4de0fb216dfd297fc7ea12e36a449e29c0947935669082e30ac8afe15bf\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  }
+]
