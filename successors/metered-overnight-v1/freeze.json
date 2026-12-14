@@ -1,0 +1,14 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "176b243703eaac3028832438d929ff5caa418c02832f2ad50e2557b2d156cde8",
+    "dispatch.py": "bc4fcdf4e74c034efbc2b68b1add6d22dfcf3892f3414e0646cfbbcce5da76e6",
+    "overnight_audit.py": "d830d13bcf145c3565d9b90884ef39c0d4c3c99de05f9e68fa7e50af295bf8cd",
+    "protocol.json": "fcc5882037ef2921239f0602f8d5a6b5b0dbf8752e735447ef98bd214f648ad0",
+    "run.py": "284ba2100e6cb4e73464c122c5858bd57c9a602e50400279e40046ea197efced",
+    "source.py": "024ba036a660a10d0cb37b46ac77b7c4b47c7f0bc717de4f3212ae9d71649185",
+    "tests/test_overnight.py": "a5bb38a01804802eb4ac316b1155a7e547dd1cc9ea0f1d99eee869192c46b67b"
+  },
+  "recorded_at": "2026-11-25T04:34:37.088193+00:00",
+  "version": "en03/metered-overnight/1.0.0"
+}

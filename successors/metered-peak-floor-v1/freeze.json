@@ -1,0 +1,13 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "2af4958f4180c661c67f7b29e83455c44446d2d79e8403480f023946d41b69b1",
+    "battery_audit.py": "138cb4234f5a708a696ad7a4b857601924f641e8f8102ff96377fc97ae9945b3",
+    "policy.py": "677113d59f0544da6a3b66aee7c75cce07db2d12e2d51b308fd792d2a5d72560",
+    "protocol.json": "17b7aecca002fc65394ce57f449440b3523b251055b9fb9a0a4e70c99ccff550",
+    "run.py": "9d208413cf4b3cfa324cc76acb8ced3348e45bcf0585315898d712c003901954",
+    "tests/test_policy.py": "16ecb35179ef908c394bbedfab082a9a737deb6fc35fa5e200feafc7cffb60aa"
+  },
+  "recorded_at": "2026-11-25T05:52:36.351779+00:00",
+  "version": "en03/metered-peak-floor/1.0.0"
+}

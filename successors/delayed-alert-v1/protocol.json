@@ -1,0 +1,36 @@
+{
+  "version": "en03/delayed-alert/1.0.0",
+  "question": "What is the exact causal import value of a one-sided cold alert at each hour before the two forcing branches separate?",
+  "registration": "Exploratory join of exposed source studies. Reuse all accepted silent posteriors between zero and one half as fixed probes.",
+  "prior_cold": "1/2",
+  "horizon_hours": 48,
+  "reveal_hour_max": 24,
+  "grids_kw": [
+    4,
+    2
+  ],
+  "battery_domains": [
+    "continuous_inventory",
+    "quarter_kwh_lattice"
+  ],
+  "expected_channels": 14,
+  "expected_frontier_rows": 1400,
+  "limits": "One-sided authored alert without false positives. Cold sensitivity varies across retained posterior tapes. Hard support, fixed finite thermal graph and source battery domains; new exact Bellman composition, no empirical or operating claim.",
+  "source_files_sha256": {
+    "successors/continuous-import-optimum-v1.0.1/certify.py": "e5a23940d951531b230d4adfecd2c1f621280185d64acddde14763d653d786b2",
+    "successors/continuous-import-optimum-v1.0.4/verification.py": "f493892fd3452618201b70a863b7159ab30ff4e816d3774107c62ef1483ebea7",
+    "successors/lead-time-v1/freeze.json": "54d9fd43a5ae3dc132a245bde07b02224c87ec7e2443224d356f2a9001482b0f",
+    "successors/lead-time-v1/protocol.json": "7584c8ff24bef00efcfea954d57e2cb4d2ddef5ef695267443f8f29860969976",
+    "successors/lead-time-v1/record.py": "6c6adb8def0fee92bb843eaf31efb24440c9911c32c13b8edc04e6e3e973d6fb",
+    "successors/lead-time-v1/results/audit.json": "dbadb925d2af92700e26c56e2d13587280688950a77277279aa4b494470aa295",
+    "successors/lead-time-v1/results/study.json": "ba03264e4961c9515aed0cc687d3ad99daae6037fd100c4fe3787c85384cbc4e",
+    "successors/lead-time-v1/source-binding.json": "2db4638dcc6fc5e0725eab7b0c18105d4ddd8e9343705b9ea135e23051f62ff5",
+    "successors/noisy-signal-v1/resource-v1.0.1/results/audit.json": "ff6fc0a3bfbf0614e58f2711b38f4f2dcf335f7a5f26b36e21ade0803ed80460",
+    "successors/noisy-signal-v1/resource-v1.0.1/results/study.json": "7810189777cd0687d344dd4f48f4a64ae29be5f4693faff2588a213a4adcb1a7",
+    "successors/posterior-closure-v1.0.1/results/audit.json": "7738a9436577520b760f8818ab8ec4695084539b3b92683d0125115d18258535",
+    "successors/posterior-closure-v1.0.1/results/study.json": "cc7dbb8ed6b414b2a72b3c24a895e14948341d14c7ac8cd1355644432ed52942",
+    "successors/shared-prefix-dispatch-v1/common.py": "cc9b804aa54963e0eb2e70cd43bdadc8027ee7923cf5875c2c8266b8b070b1c2",
+    "successors/shared-prefix-dispatch-v1/results/independent.json": "ca62ced7f6694c8fc4763a83adf4933eeee19fe18a1c20e632970d5533b297a4",
+    "successors/shared-prefix-dispatch-v1/results/study.json": "8e388e7ab1fbebe1c133f21bc483a2b2cef4d682bfac7f028793f3b923d39a46"
+  }
+}

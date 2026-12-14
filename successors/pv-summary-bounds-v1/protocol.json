@@ -1,0 +1,15 @@
+{
+  "version": "en03/pv-summary-bounds/1.0.0",
+  "question": "How much cyclic PV delivery can be guaranteed from a five-minute generation mean, and how much of that uncertainty is removed by recording the minimum and maximum ten-second means?",
+  "registration": "The parent coarse and measured outcomes are exposed. Freeze the input summaries, universal feasibility calculation, endpoint audit and comparisons before calculating the new bounds.",
+  "cyclic_receipt_sha256": "1d209d35a33174410b9ba4e5f118059c4e20fa9ec72d3355b24c49bae3563124",
+  "producer_version": "en01/pv-ten-second-ramps/1.0.0",
+  "dataset_doi": "10.48726/6hayh-x0h25",
+  "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+  "generation_ceiling_W": 4620,
+  "cohort_and_plant": "Use the exact parent 56 complete dates and all six exclusions. Retain its preceding-five-minute target, ten-second substeps, deliverable 346.5 Wh stock, 81 percent efficiency, curtailment, 2100 and 4620 W per-direction power gates and equal opening and closing stock. Compare on the same one-basis-point lattice for the daily service factor.",
+  "generation_sets": "Each five-minute sum is exact. Mean-only admits any thirty real ten-second mean powers between 0 and the fixed 4620 W scenario ceiling. Mean and extrema replaces those bounds by the observed minimum and maximum of that same completed block. Treat extrema as allowable limits, with no additional requirement to attain them. Check that the original trace belongs to both sets. Preserve no substep order information or ramp assumption.",
+  "endpoint_calculation": "The constant profile in each block attains the best attainable service fraction by concavity of the capped stock increment. For the universal guarantee, take the minimum available daily stock change, the maximum one-slot discharge, and the maximum circular deficit over all compatible traces. For each block, all three are optimized by assigning generation at the box endpoints plus at most one interior remainder, with the smallest values assigned within any selected interval. Sum full-block changes and only negative endpoint-block increments where the interval cuts a block. Include intervals that wrap through midnight and start and end in the same block. Feasible opening inventory can depend on the trace.",
+  "primary": "At both power gates, record the day-specific robust floor under each summary, the common attainable ceiling, the measured service fraction, and the mean gap closed by keeping extrema. Check the four-way ordering and reject the next basis point unless already at full service. Record the count of full guarantees and the gate limiting the next point.",
+  "limits": "Retrospective information bounds for exact block summaries. The retained extrema are known once the block closes. The lower endpoint permits a different feasible opening for each possible day and assumes instantaneous ideal tracking at each ten-second step. This is neither an advance commitment, a confidence bound, proof of arbitrary ramp feasibility, nor instrument or field validation."
+}

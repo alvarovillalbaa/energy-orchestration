@@ -1,0 +1,18 @@
+{
+  "version": "en03/pv-partial-restoration/1.0.0",
+  "question": "Can partial restoration of opening stock recover deliverable energy at the fixed closing reserve while retaining full-service days?",
+  "parent_receipt_sha256": "9528803b7821c2e162085a7c01c705bd7fdd54efa0bb53310d35afb05822624e",
+  "producer_version": "en01/pv-ten-second-ramps/1.0.0",
+  "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+  "reserve_fraction": "1/2",
+  "opening_excess_retained": ["0", "1/4", "1/2", "3/4", "1"],
+  "history_required_days": [13, 14],
+  "reference": {"retained": "1", "history_required": 13},
+  "primary_cap_W": 2100,
+  "cohort": "Reopen all 25 admitted June dates, 56 July-August dates and original excluded dates. The first 14 complete June days seed history. Replay the remaining eleven June days for policy selection. Begin June development and July evaluation empty; carry dispatch closing stock over adjacent dates within each partition and reset after archive gaps. July opens with all 25 complete June days in history, and every issue uses only the latest fourteen completed dates. Keep the original ten-second means, five-minute targets, one-percent commitment grid, 346.5 Wh of deliverable stock, 81 percent round-trip efficiency and both converter caps.",
+  "policy": "At issue, the historical closing requirement is reserve plus the declared retained fraction of any opening stock above reserve. Round up to the inherited exact integer stock unit. Choose the greatest commitment fraction feasible with the actual opening and that closing requirement on at least the specified 13 or 14 historical days. Preserve any zero-commitment fallback. At evaluation, full service and closing at or above the fixed reserve is the shared criterion for every arm.",
+  "selection": "At each power cap, consider the entire preregistered 5 by 2 policy grid on June development dates only. Restrict to candidates with at least as many full-service and reserve days as the reference. Maximize delivered energy. On ties prefer lower unmet energy, more historical support and higher retained fraction in that order. Save all development summaries and the chosen policy before any July or August replay. Run every fixed arm in the evaluation for descriptive comparison, preserving the selected policy and reference as the primary contrast.",
+  "primary": "At 2100 W require the June-selected policy to deliver strictly more total Wh than the reference and cover at least as many full-service-and-reserve days in each of July and August. Preserve both aggregate and monthly outcomes and all fixed-arm performance, including tradeoffs.",
+  "verification": "Reconcile both 13-day-support endpoint policy trajectories with the sealed reserve-only and restore-opening predecessor. Independently verify every selected and next commitment grid point using backward required stock, including all actual carry, gaps and dispatch energy. Reproduce the June-only selection and its monthly decision.",
+  "limits": "Retrospective at one site. The two previously published endpoint outcomes are known. The successor's partial-retention outcomes and selection precede its capture, with all role definitions frozen. Daily history dates and archive masks supply conditional evidence. Current-bin mean visibility and modeled inventory do not establish physical storage response, prospective reliability or service in other sites."
+}

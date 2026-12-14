@@ -1,0 +1,8 @@
+{
+  "study": "en03/solar-hakadi-jitter-allowance/1.0.0",
+  "storage_study": "en02/hakadi-charge-2c-jitter-allowance/1.0.0",
+  "storage_verification_sha256": "e92e7aca61b6d319df34e06090649dae54b014e4e9eedb177a4884e1a22b9b60",
+  "dispatch_sha256": "586ff209d000850f0d96832babb4a6aa3f6c021ca6aec502c6f3558f2eb8a78b",
+  "helper_sha256": "11535214b8e6f387bd3a523b91618c441d825b7dbdecaa78d1623223a0eeef0d",
+  "cap_and_radius_ticks": [[40600, 11], [40760, 0], [40760, 18], [40760, 50], [40760, 100], [40760, 157], [40760, 158], [40760, 258]]
+}

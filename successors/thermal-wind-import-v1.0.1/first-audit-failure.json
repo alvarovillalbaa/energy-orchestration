@@ -1,0 +1,12 @@
+{
+  "study": "en03/thermal-wind-import/1.0.0",
+  "freeze_sha256": "09a549d0f07ee8096a24b637ee7b91a31bb34d8998bde16809311f7aa402ef6b",
+  "study_sha256": "58ca249e3e52b95bc5a8743a8daf471e29916057e50067f9e04e351ac7d70b6f",
+  "stage": "Gitless source verification",
+  "replay": "PASS, including wrong freeze pin rejection",
+  "audit": "FAILED before independent computation",
+  "exception": "ImportError: cannot import name 'audit' from 'audit_import'",
+  "observed_module": "successors/thermal-pv-native-import-v1/audit_import.py",
+  "intended_module": "successors/thermal-wind-import-v1/audit_import.py",
+  "cause": "An ancestor prepended its source directory and the original audit CLI used an unqualified module name."
+}

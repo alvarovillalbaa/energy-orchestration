@@ -1,0 +1,14 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "e8c8a51af1a4b080c3a1f1a808ba9325be20318a79132c3dbd158a7fcc343a02",
+    "conditional.py": "56509518e1d1fb659b3be87b35c68aa37e2dc2cad7fc4a42862c240ebc8091eb",
+    "gain_bound.py": "8b720c32679f685c76ca37a2071bdb94837e1e36e2f5bdeacb2c3038a8d604a5",
+    "protocol.json": "069f4b06051f700c6452b0853d5795bc0d69645d95b6a744e159b27c0d83b1ba",
+    "run.py": "543e18b4a0c3931888e4321d76b618b4c50c72c17122c70f5793590331131136",
+    "tests/test_threshold.py": "4bc939dcdb6a92e457d528a410d77b404b2d597b433aa6eeebee5dce07fd2f34",
+    "threshold_source.py": "1a6f6ccf9bc17d6a3caffb084ef3f5e8199fe626e54ae95d797eb21ce08dc0d9"
+  },
+  "recorded_at": "2026-11-25T03:39:51.655306+00:00",
+  "version": "en03/continuous-alert-threshold/1.0.1"
+}

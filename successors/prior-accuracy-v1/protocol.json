@@ -1,0 +1,15 @@
+{
+  "version": "en03/prior-accuracy/1.0.0",
+  "question": "What is the sharp range of import savings at each prior and Bayes classification accuracy?",
+  "grid_limit_kw": 4,
+  "report_priors": ["0", "1/10", "1/4", "1/2", "3/4", "1"],
+  "battery_domains": ["continuous_inventory", "quarter_kwh_lattice"],
+  "scope": "Complete triangle 0 <= e <= min(p,1-p) for Bayes error e and cold prior p; all finite report alphabets.",
+  "limits": [
+    "Same synthetic two-future support, hour-24 report, service obligations and battery domains as the accepted parent.",
+    "Accuracy is the probability of a correct Bayes decision under the stated prior and equal error costs.",
+    "The 4 kW posterior proof and the 2 kW infeasibility roles are inherited. No new dispatch solves or measurements.",
+    "Physical service, empirical forecast calibration, consumer admission and operation require separate evidence."
+  ],
+  "units": {"expected_import": "kWh", "information_value": "kWh", "probability": "1", "grid_limit": "kW"}
+}

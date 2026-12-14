@@ -1,0 +1,14 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "b4c4a9fe60e06ca014b78acc96fc33a375adaee7db38db8c13e7cc4713999043",
+    "false_positive_audit.py": "b57fd5f527e2c615134dceced0c6fd9f7f0313d3cf58c017b45f919cc271c980",
+    "false_positive_source.py": "6044cb6a29a6f2506c062f54a2b00191fcefff2d7311189b6d0cccf31ffad069",
+    "posterior_lattice.py": "4e2a94708a622966f3558427897d34678a72eae861c2d8356eb6116b6eef3847",
+    "protocol.json": "9fee2ae98a9aab34989b17a3a314bea31caeb5ae835246fca82a2381c295a2fa",
+    "run.py": "e277dffec7b95fc555ea47effb7f287151b8af6efde20830746d922d8229b450",
+    "tests/test_false_positive.py": "5fc223831b3f986df2a010fd532e0caf6f8d7c4cced5e7fb52ff2dd6836646e4"
+  },
+  "recorded_at": "2026-11-25T03:27:17.032823+00:00",
+  "version": "en03/alert-false-positive/1.0.0"
+}

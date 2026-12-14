@@ -1,0 +1,10 @@
+{
+  "version": "en03/pv-compact-carryover/1.0.0",
+  "parent_receipt_sha256": "978dcf379ac5f4211e1ba114f54d9a06e33739af54c17bc12fcdd1f8576ad2f1",
+  "handoff_retention_percent": [0, 50, 75, 90, 100],
+  "question": "How much of the previous-quarter target can one commitment deliver across the full summer cohort, under each compact producer summary, when stored energy carries between service windows?",
+  "plant": "Preserve 346.5 Wh, 81 percent charge conversion, 2100 and 4620 W symmetric power caps, and the original target, native sample duration and all 83 admitted source dates. Apply the registered proportional retention once between service windows. No replenishment or additional demand in the gap.",
+  "chronology": "Use observed contiguous runs, with one limited full-capacity initial provision allowed at the beginning of each run and no terminal requirement. Break at all omitted dates. Separately allow any admitted day after any other, with indefinite repetitions and a single finite opening independent of the day sequence.",
+  "method": "Use all three nested source summary arms. Compute exact worst daily power, total gain, prefix and suffix deficit and drawdown over compatible ten-second samples. Find the greatest common target on the one-basis-point grid. Keep feasible minimum opening stocks, the next excluded gate and its independently checked witness. Preserve the inherited least daily cyclic floor as a comparison.",
+  "scope": "Retrospective compatibility under fixed invented plant assumptions. No forecast, timing-of-data guarantee, dispatch controller or calibrated between-window losses."
+}

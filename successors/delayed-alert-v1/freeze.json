@@ -1,0 +1,33 @@
+{
+  "before_first_complete_matrix": true,
+  "files_sha256": {
+    "README.md": "83db8c9d682e8a2d84eca0ccedddc18e7c01d4e01281676a36c3e0753e21b9ce",
+    "audit.py": "63e7d6b6c7ebebd0abdda856444702ed3efc1e8176149c860ef1599a35815343",
+    "propagate.py": "7b99d6378412040cb7cf70e2f4ce4afe0ced33ba0a3deff7f6322d8e430eff98",
+    "protocol.json": "c53cbca9cc9984155bfebf818409f7f30a52b5c89beaa7542411f0c6e433f240",
+    "reference.md": "555dbb86d8f355f936edf01c6c1ee3dd3773cb5ace91625b7625cdab3638e95b",
+    "run.py": "a832f012ece1f9d592e487b6cd510957584238cb3571bb597c29079fbca6d6e7",
+    "source.py": "1bb2c351280b358e64b078f4c005053253807a31d59ba39b7bca326278ebeee4",
+    "tests/test_delay.py": "3f45d998ffac3380818502cba2de4576d4ed6f5f31110264282d14e4a15676a9"
+  },
+  "recorded_at": "2026-11-24T22:44:47.978540+00:00",
+  "source_and_parent_exposed": true,
+  "source_files_sha256": {
+    "successors/continuous-import-optimum-v1.0.1/certify.py": "e5a23940d951531b230d4adfecd2c1f621280185d64acddde14763d653d786b2",
+    "successors/continuous-import-optimum-v1.0.4/verification.py": "f493892fd3452618201b70a863b7159ab30ff4e816d3774107c62ef1483ebea7",
+    "successors/lead-time-v1/freeze.json": "54d9fd43a5ae3dc132a245bde07b02224c87ec7e2443224d356f2a9001482b0f",
+    "successors/lead-time-v1/protocol.json": "7584c8ff24bef00efcfea954d57e2cb4d2ddef5ef695267443f8f29860969976",
+    "successors/lead-time-v1/record.py": "6c6adb8def0fee92bb843eaf31efb24440c9911c32c13b8edc04e6e3e973d6fb",
+    "successors/lead-time-v1/results/audit.json": "dbadb925d2af92700e26c56e2d13587280688950a77277279aa4b494470aa295",
+    "successors/lead-time-v1/results/study.json": "ba03264e4961c9515aed0cc687d3ad99daae6037fd100c4fe3787c85384cbc4e",
+    "successors/lead-time-v1/source-binding.json": "2db4638dcc6fc5e0725eab7b0c18105d4ddd8e9343705b9ea135e23051f62ff5",
+    "successors/noisy-signal-v1/resource-v1.0.1/results/audit.json": "ff6fc0a3bfbf0614e58f2711b38f4f2dcf335f7a5f26b36e21ade0803ed80460",
+    "successors/noisy-signal-v1/resource-v1.0.1/results/study.json": "7810189777cd0687d344dd4f48f4a64ae29be5f4693faff2588a213a4adcb1a7",
+    "successors/posterior-closure-v1.0.1/results/audit.json": "7738a9436577520b760f8818ab8ec4695084539b3b92683d0125115d18258535",
+    "successors/posterior-closure-v1.0.1/results/study.json": "cc7dbb8ed6b414b2a72b3c24a895e14948341d14c7ac8cd1355644432ed52942",
+    "successors/shared-prefix-dispatch-v1/common.py": "cc9b804aa54963e0eb2e70cd43bdadc8027ee7923cf5875c2c8266b8b070b1c2",
+    "successors/shared-prefix-dispatch-v1/results/independent.json": "ca62ced7f6694c8fc4763a83adf4933eeee19fe18a1c20e632970d5533b297a4",
+    "successors/shared-prefix-dispatch-v1/results/study.json": "8e388e7ab1fbebe1c133f21bc483a2b2cef4d682bfac7f028793f3b923d39a46"
+  },
+  "version": "en03/delayed-alert/1.0.0"
+}

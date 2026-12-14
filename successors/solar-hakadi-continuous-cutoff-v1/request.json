@@ -1,0 +1,51 @@
+{
+  "AC_discharge_W": "1015",
+  "cutoff_domain_V": [
+    "41/20",
+    "149/40"
+  ],
+  "discharge_efficiency": "9/10",
+  "queries": [
+    {
+      "rate": "1",
+      "required_AC_Wh": "450299911342271326589/8938080000000000000",
+      "search_derating": false,
+      "stock_role": "necessary",
+      "strings": 104
+    },
+    {
+      "rate": "1",
+      "required_AC_Wh": "821159999/15000000",
+      "search_derating": true,
+      "stock_role": "witnessed",
+      "strings": 105
+    },
+    {
+      "rate": "2",
+      "required_AC_Wh": "450299911342271326589/8938080000000000000",
+      "search_derating": false,
+      "stock_role": "necessary",
+      "strings": 54
+    },
+    {
+      "rate": "2",
+      "required_AC_Wh": "821159999/15000000",
+      "search_derating": true,
+      "stock_role": "witnessed",
+      "strings": 55
+    }
+  ],
+  "request": "en03/solar-hakadi-continuous-cutoff/1.0.0",
+  "source_sha256": {
+    "energy-orchestration/docs/results/2026/12-02/solar-hakadi-string-count-verification.json": "074c2eb17594064342eeb0cb7684c4eeec0235ecd7d7d315875fbd52230dbc22",
+    "energy-orchestration/successors/solar-hakadi-string-count-v1/results/study.json": "07c501de83422dd062f31c2343109a4cf7ddb92face7763f7aecaf5a3eccf88c",
+    "energy-orchestration/tools/verify_solar_hakadi_count_closure.py": "84919717ca3c503f2592c52c7a88fc964175b996cf16564e1bcff683012c2ad1",
+    "solar-capture/docs/results/2026/12-02/pv-slew-hakadi-threshold-verification.json": "e649af3040c4105976e5435fd9f004071f0a646185c91e0b463895a814d4449c",
+    "solar-capture/successors/pv-slew-hakadi-threshold-v1.1/results/study.json": "d79460aee81b936343369b62f8b4ad187914815aef2bcb7ae73170c16483564f"
+  },
+  "units": {
+    "power": "AC_W",
+    "voltage": "V",
+    "work": "AC_deliverable_Wh"
+  }
+}

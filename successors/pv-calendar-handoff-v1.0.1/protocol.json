@@ -1,0 +1,13 @@
+{
+  "study": "en03/pv-calendar-handoff/1.0.1",
+  "parent_receipt_sha256": "7577cfa9efc4ec354a38ab7d282c259c4296d857ef81dc9f62c2be9260fa3543",
+  "converter_W": "2100",
+  "summary": "mean_and_extrema",
+  "standby_W": "1",
+  "efficiencies": ["0.87", "0.88", "0.90", "0.95"],
+  "retention_bisections": 26,
+  "primary": "For every integer calendar-radius between zero and the largest distance between admitted dates, bound the minimum midnight retention for indefinite delivery. A graph vertex names an unchanged measured day profile. An edge admits reuse of a profile within the absolute date distance, in either direction. Self repeats are always admitted. Every starting vertex can receive full battery stock. Register intermediate efficiencies on either side of the earlier unrestricted feasibility boundary.",
+  "proof": "Keep the inherited per-day minimum opening, net gain and worst closing from a full opening. Apply the saturation and affine carry upper bounds to every admitted edge. At an upper endpoint retain a stock invariant. At a lower endpoint retain a direct handoff or same-day replenishment certificate, or a predecessor chain or discounted cycle contradicting a minimum opening. A negative net day excludes indefinite self repetition at unit retention.",
+  "controls": "Keep all 56 days, four observed runs, six excluded days, supply obligations and capacity. Independently check inherited chronological conclusions at the registered reference efficiencies and exact arbitrary-order parity at the largest radius. At radii at least one the graph admits each observed contiguous run. No chronology claim is made about the direction or frequency of the extra edges.",
+  "scope": "Author-defined calendar-distance support on a catalogue of measured TalTech PV profiles. The radius compares profile dates, not elapsed operating time. Each edge still carries one modeled midnight. No weather transition probabilities, actual retention, plant controls or service claims outside the benchmark."
+}

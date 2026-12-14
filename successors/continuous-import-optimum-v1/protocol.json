@@ -1,0 +1,21 @@
+{
+  "version": "en03/continuous-import-optimum/1.0.0",
+  "question": "What is the minimum imported electrical energy on the complete admitted thermal graph when battery inventory is continuous, compared with an exact-coefficient 0.25 kWh lattice control?",
+  "stage": "Exploratory optimization after prior finite and continuous-feasibility outcomes; reused invented worlds, zero independent physical confirmation",
+  "scenarios": ["heating-mild", "heating-cold", "heating-warm"],
+  "grid_limits_kw": [4, 2],
+  "scheduled_conditions": 6,
+  "arms": ["continuous_inventory", "quarter_kwh_lattice"],
+  "horizon": {"hours": 48, "quarters": 192, "thermal_states": 7, "initial_thermal": 0, "terminal_thermal": 0, "initial_battery_kwh": "1", "terminal_battery_kwh": "1", "battery_capacity_kwh": "2", "battery_power_kw": "3"},
+  "unchanged": "All admitted thermal edges, complete heat service, equipment/COP/storage/zone response, site load/PV/wind/grid frames, capacity, power, .9 binary64 charge/discharge efficiency and quarter-hour time; no midnight reset, forecast retuning or component resizing.",
+  "numbers": "Same real extension of frozen binary64 coefficients as continuous-battery-feasibility-v1. Total load is the native rounded base+thermal addition before exact Fraction conversion. Both new arms use identical exact coefficients. Old native floating-point objectives are retained separately and are not silently relabeled.",
+  "objective": "Exact sum of imported_kW/4; no export credit, tariff, peak, carbon or service-penalty term. Full service and all stocks are hard constraints.",
+  "algorithm": "Backward Bellman functions over continuous battery inventory, represented as lower envelopes of closed affine segments including isolated points and gaps. Minimize each battery increment cost exactly per segment, compose four quarters per thermal edge and take a minimum over all valid discrete thermal branches, never a convex hull. Retain complete hourly and per-edge quarter certificates. The matched lattice recurrence restricts inventories to 0,0.25,...,2.",
+  "independent_certificate": "Separate polygon-vertex projection of each affine future/cost piece; verify domain coverage, Bellman lower bounds against every candidate and attainability everywhere. No import of primary envelope/transform implementation. Independently check all witness battery/site balances, objective equality and carried thermal service. Finite recurrence checked independently on its complete state table.",
+  "witness": "Retain all 193 exact battery states, 192 bus actions and 48 original thermal edges per feasible arm. Deterministic objective ties; no native integer Simulator coercion of continuous actions.",
+  "comparison": "Exact continuous optimum <= matched exact-lattice optimum on every pairable condition. Report newly feasible/nonpairable conditions and all infeasibility/error outcomes. Old feasibility/cost outcomes remain immutable. Numerical descriptive differences to old native objectives use a fixed 1e-8 kWh guard only, never an optimization tolerance.",
+  "input_gate": "Unchanged predecessor admission validator and separately pinned seal; explicit logical research clock 2026-01-01T00:00:00Z. Perfect known invented forcing, not a current operating authorization or online forecasting claim.",
+  "resources": {"max_pieces_per_function": 512, "max_candidate_pieces_per_transform": 16384, "max_condition_wall_s": 120, "max_phase_wall_s": 900, "max_expanded_condition_bytes": 67108864, "max_compressed_scientific_bytes": 8388608, "dependencies": 0, "source_copies": 0},
+  "stopping": "Freeze source, protocol and tests before the full six-condition capture. Every condition and both arms remain scheduled. A resource, envelope, reconstruction or verifier failure is an error, not infeasibility. Preserve partial/first failure evidence; scientific changes require a successor version.",
+  "limits": "Global optimum only in the finite thermal graph and quarter-hour real-coefficient battery model with known forcing. No continuous thermal optimum, physically realistic battery, empirical service/efficiency, forecasting skill, production deployment or actuation. Source export and fresh installation remain storage-gated."
+}

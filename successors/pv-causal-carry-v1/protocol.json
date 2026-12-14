@@ -1,0 +1,13 @@
+{
+  "version": "en03/pv-causal-carry/1.0.0",
+  "dataset_doi": "10.48726/6hayh-x0h25",
+  "parent_receipt_sha256": "571b6a39de190c599c08ff266d54dcaebc367d1d58c637affeb4dd3c2a10c3fc",
+  "question": "How much of the inherited daily delivery targets is sustainable when battery stock carries across midnight?",
+  "cohort": "All 56 admitted parent dates, with the same ten-second grid, opening-day summaries, caps, efficiency and daily targets. Treat the four consecutive-date runs as separate initial-stock admissions and carry stock without reset at every observed midnight inside each run. Preserve all exclusions.",
+  "service": "Apply one common nonnegative integer basis-point reduction to the original per-date targets, floored at zero. Use the smallest reduction ensuring all compatible native profiles serve every step. Record full-target feasibility and exact failure at one basis point less whenever the optimum is positive.",
+  "chronological": "Use the four registered consecutive runs in observed order. Choose the least robust opening at each run start. Backward sizing uses knowledge of the registered chronology and day bounds, and the forward action uses only current PV and current stock. End-of-run stock may lie anywhere in capacity.",
+  "any_order": "Treat each date as a fixed day-profile contract with its inherited first-window request and exact summaries. Require a nonempty invariant stock interval across arbitrary repetition and order of these 56 contracts. Select its lowest opening and stress replay the complete roster in reverse order without reset.",
+  "witnesses": "For each optimal design, replay held-source PV, concentrated low-first blocks and concentrated high-first blocks, carrying the actual closing stock at every admitted seam. Also report source-schedule energy retained and the lower stock guarantee under arbitrary compatible within-day traces.",
+  "primary": "Report the chronological and any-order minimum uniform reductions in both summaries and gates. Retain any original-service failures and the precise binding handoff. Compare the matched model obligations rather than making a prediction of field outcomes.",
+  "limits": "No loss while crossing modeled midnight, no external charge across observed links and no connection to actuators. The roster and day summaries are retrospective. Unknown dates, forecast error, battery losses beyond the modeled charge conversion and field performance remain open."
+}

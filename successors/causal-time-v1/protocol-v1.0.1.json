@@ -1,0 +1,13 @@
+{
+  "protocol_id": "en03-causal-time-v1.0.1-offset-ranges",
+  "stage": "Exploratory correction after independent review of1.0.0; no new scientific performance hypothesis",
+  "predecessor": "en03-causal-time/1.0.0",
+  "predecessor_protocol": "protocol.json",
+  "predecessor_history": "history/1.0.0/manifest.json",
+  "correction": "Explicitly validate numeric offset hours00..23 and minutes00..59 before datetime.fromisoformat, which otherwise carries malformed minute60/99 into another hour.",
+  "primary_source": "https://www.rfc-editor.org/rfc/rfc3339.html#section-5.6",
+  "supported_equivalence": "Valid offset59,23:59,negative offsets and-00:00 retain their actual UTC instant; future issuance, fractional-second chronology, fixed900s rows and original finite-channel/physical gates remain unchanged.",
+  "verification": "11 focused tests; repeat18 synthetic dispatch equivalence cases/216 decisions; new8-decision demo and source-bound replay. No need to rerun the full original270-run study when original source/config bytes remain unchanged and the existing replay receipt is preserved.",
+  "preservation": "Keep ordinary1.0.0 result files and verification receipt unchanged. Retain a byte-verified bounded archive of first source/tests/protocol/results/docs/receipt. Write active results under results/v1.0.1 and a new verification receipt. Do not rewrite original repository freezes or outcomes.",
+  "limits": "Timestamp syntax correction only. No measured forecast vintage, physical validation, controller superiority or new independent sample."
+}

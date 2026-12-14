@@ -1,0 +1,18 @@
+{
+  "version": "en03/pv-efficiency-frontier/1.0.0",
+  "question": "Does the aggregate delivery ordering of the two equal-energy PV schedules change over a continuous range of modeled AC round-trip efficiencies?",
+  "parent_freeze_sha256": "62d3fdea47461f8e32e7b82fd646c444082957c28beb97d054947de20336b28d",
+  "parent_result_sha256": "be1b72acbc4b2b8feaa7299f65eb3ecdc7de6dc838a49e3919e2a96578b67fc1",
+  "cell_freeze_sha256": "1d4fae580a73677ee6de910e94484330997fd06f412f1b682b618930dad20f77",
+  "cell_result_sha256": "58d86091d3ada80f6a8fecfc592ffc034edaf125697e495ed9a1af2992117caf",
+  "power_limits_W": [2100, 4620],
+  "deliverable_capacity_Wh": "693/2",
+  "round_trip_anchors": ["81/100", "17/20", "9/10", "19/20", "24/25"],
+  "minimum_refinement_width": "1/10000",
+  "maximum_evaluated_points_per_power": 64,
+  "outward_ticks_per_Wh": 1000000000,
+  "cohort": "All 57 full parent days, the same 287 windows per day and unchanged ten-second generation. Compare its exact preceding-mean and retrospective equal-energy loss-balanced schedules. Keep the authored balance efficiencies used to form those schedules fixed.",
+  "primary": "For each power limit, bound matched-minus-mean AC energy delivery on the entire interval. Report all certified strict signs, ties and unresolved intervals and day counts at evaluated efficiencies.",
+  "verification": "Reproduce each parent's per-day schedule volume and 81-percent delivery result exactly. Check each evaluated point with a separately accumulated greedy stock witness. Prove a continuous sign using concavity, directed chord and tangent bounds and explicit endpoint/intersection witnesses. Preserve the full cover and stopping dispositions.",
+  "limits": "A sensitivity at fixed deliverable capacity, with equal service value and empty daily starts. The upper endpoint covers the numeric EN-02 cell-terminal measurements. No cell result is treated as a measured system efficiency or fitted AC coefficient."
+}

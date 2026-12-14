@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "362213c8d21d8c8028791dce51fac4a916115f15928a9402faa2cf4503eb0029",
+    "audit.py": "357901bb50559de70654c40016ba1aa4efc22abd61572c9573c1c7772f7595ae",
+    "planner.py": "f3710834a5743dc2f03085f005f8d5f51d9913f4de97bfd3b0cf00e86c346560",
+    "protocol.json": "7584c8ff24bef00efcfea954d57e2cb4d2ddef5ef695267443f8f29860969976",
+    "record.py": "6c6adb8def0fee92bb843eaf31efb24440c9911c32c13b8edc04e6e3e973d6fb",
+    "reference.md": "4779e53c59d37f113a31b1227883d0d0f90d8a5e5f1803e5f865671afe02fb84",
+    "source-binding.json": "2db4638dcc6fc5e0725eab7b0c18105d4ddd8e9343705b9ea135e23051f62ff5",
+    "study.py": "1464a3658d37097039f1db7e9b18514279ea4aeb599b15960cbebf784db6b654",
+    "tests/unit/test_information.py": "bb547f5ab220a5238140246c8189a7c258839c41fe25b9bd85cf6f1e18088531",
+    "verification.py": "5f2a87407134f1df7410cfacb9cfe394f49ab0f519f949bdc2f7ed3941228069"
+  },
+  "recorded_at": "2026-11-19T17:16:43.750706+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "en03/perfect-signal-lead-time/1.0.0"
+}

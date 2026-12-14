@@ -1,0 +1,7 @@
+{
+  "study": "en03/solar-hakadi-grid-stock/1.0.0",
+  "fixed_cutoff_receipt_sha256": "52edb6cfd2823a7ac77e1855a76d121b66b16ee80f11efe5ba6c35fc7bb18fa5",
+  "grid_stock_receipt_sha256": "273317500314fcfbd84c88a56005be48c93f5a82d1db8f6a9c09f21e0eb56cae",
+  "primary": "At each registered rate, grid and common cutoff tolerance, compare the maximum robust AC-deliverable work at each count against both sides of the verified TalTech dispatch capacity bracket. Report proven minimum counts, cases that remain undecided, and how much the current solar witness would need to improve.",
+  "boundary": "Use only verified EN-02 JSON producer artifacts and the pinned EN-01 dispatch bounds. All comparisons retain the original 1015 W AC rating, timer range, dispatch constraints and conversion factor. A result between the necessary and sufficient values neither admits nor excludes a better dispatch."
+}

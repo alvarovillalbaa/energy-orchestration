@@ -1,0 +1,28 @@
+{
+  "archive": "successors/causal-time-v1/history/1.0.0/source-evidence.tar.gz",
+  "archive_bytes": 19997,
+  "archive_sha256": "4305ec1930d8bcb3fb414aaf56ba072b629d12b14eb43b35e27557d8000be06e",
+  "archived_at_utc": "2026-11-16T19:26:47.688856+00:00",
+  "byte_comparison_to_active_files_before_correction": "PASS",
+  "malformed_offsets_accepted_by_initial_version": {
+    "2026-01-01T00:00:00+00:60": "2025-12-31T23:00:00+00:00",
+    "2026-01-01T00:00:00+01:99": "2025-12-31T21:21:00+00:00",
+    "2026-01-01T00:00:00-00:60": "2026-01-01T01:00:00+00:00"
+  },
+  "members_sha256": {
+    "README.md": "6f6b443810c3179219c87527b2ba92578f71904a7fb465f3e0650e5e89c83ad8",
+    "docs/references/causal-time-v1.md": "3656368bf57e78fccca9cff16cd198fbf0d4a9ca192afe1759caa15e06bb73e0",
+    "docs/results/2026/11-16/causal-time-v1-verification.json": "0592cb7f7e5894bff06864d74536989fc8f20cd4ccc33109c9d5548c0c29da46",
+    "successors/causal-time-v1/README.md": "42119a496a2ec8d12295eb0c62e5807f6e8a87126eecc974a389621a143aa5d9",
+    "successors/causal-time-v1/baseline-binding.json": "54925adab6d804eb10f63bc5e5b223da659b6ee3aa48e38901035e0ebc113212",
+    "successors/causal-time-v1/protocol.json": "ce2a86564036d79e178a62d0d427a57b701af54f7c16453179fddf2ba92372de",
+    "successors/causal-time-v1/results/counterexample.json": "41a3898bb894a6336b9b9f4c840495bc038a3f02e19782b1da72e183541de113",
+    "successors/causal-time-v1/results/demo.json": "c940653f21cfed56c4e7d70a231bb0795e50bcc3c4dffb1eb97f82c6c1eff909",
+    "successors/causal-time-v1/results/equivalence.json": "2f434ed3079d905a142fda4fa5f89f00753c1b28b51ac035d2fb63335a64ab70",
+    "successors/causal-time-v1/results/initial-binding-refusal.json": "d0854da2411aadf79b7fb3f7502a99f11fb200ff80283320906b7aa47490bacf",
+    "successors/causal-time-v1/src/causal_energy_v1.py": "edbdb05d874e8bd6f7584086d4c15165165dd195df7724a7b85f84c3b6436e3a",
+    "successors/causal-time-v1/tests/test_causal_time.py": "d19f425a971328621c5731821df4de144b8b5460aefba6b9f0b58c188da1457c"
+  },
+  "reason": "Independent review found malformed offset minute60/99 normalization by datetime.fromisoformat. Preserve first source/tests/protocol/results/docs/receipt before1.0.1 correction.",
+  "version": "en03-causal-time/1.0.0"
+}

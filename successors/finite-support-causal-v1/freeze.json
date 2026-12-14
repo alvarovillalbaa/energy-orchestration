@@ -1,0 +1,16 @@
+{
+  "files_sha256": {
+    "README.md": "880a0fd17b7c496a44b254fe533eeead3e4645c65939c7565ea178881518d681",
+    "audit.py": "e9be4bf6339a8565fa18c6d3435d06136cb25e4d63b9ba09d20fff9e40658d78",
+    "common.py": "a19cf4db983c62c02c9a20417ac486d04dbb4bde91d8743ff5817b22e9fe857f",
+    "controller.py": "3373080b78b57de5750344518e7a1c1e98a634915b5e6068b49cbc3564a119f4",
+    "experiment.py": "786a2cf212d211907bbe711e93ee6abe8e519f2d51a4cc90b13bc7b2ed9b0a61",
+    "protocol.json": "56c87d587ea3f80b238b5786e262a7dda6354252ee65018cc86d9cc6a73f6d4a",
+    "reference.md": "95810f07b4e038590ceff9f44cfb9979f6897fbca6e86f04f33f81ed97507925",
+    "source-binding.json": "98ad55849502fcfdc5f8519edb57be3885f8d3b3d49bd9d8110683eea795cc1e",
+    "study.py": "ed9627601e75a734106679039b436e840690f51c8d4b2bffc2445bd2d0e51709",
+    "tests/test_information.py": "38b31095eff384168d2b8cfab89e191783b4eda7d0a7c9d3368ba9bb0e5e59cd"
+  },
+  "recorded_at": "2026-11-18T22:33:36.575152+00:00",
+  "version": "en03/finite-support-causal/1.0.0"
+}

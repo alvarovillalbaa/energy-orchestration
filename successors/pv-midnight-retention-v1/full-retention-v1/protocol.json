@@ -1,0 +1,9 @@
+{
+  "study": "en03/pv-full-midnight-retention/1.0.0",
+  "parent_freeze_sha256": "3a1974e8b7383f4ca9b0fcce83624a107859c291441933036a74f9e90ef54663",
+  "parent_study_sha256": "d9a498683bee4d51b1624294c1d5df65cb11333777c04b3cadfbe884477c3fea",
+  "retention_interval": ["0", "1"],
+  "lower_half_observed_bisections": 32,
+  "primary": "Complete the inverse minimum retention across [0,1] at every registered efficiency, standby, converter and summary arm. Preserve all earlier brackets above one half and independently verify the special zero-retention domain. Retain exact arbitrary-order thresholds, enclosing observed boundaries and feasible opening stock on each run.",
+  "scope": "Post-outcome domain extension for the same model and original commitments. No additional measurements or new assumptions about between-slot loss."
+}

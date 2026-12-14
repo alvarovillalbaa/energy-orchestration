@@ -1,0 +1,12 @@
+{
+  "version": "en03/forecast-channel/1.0.0",
+  "question": "At each classification accuracy, what sharp import range is achieved by binary reports in the accepted two-future benchmark?",
+  "registration": "Local freeze before the complete likelihood scan. All parent posterior and symmetric-channel outcomes were already exposed.",
+  "primary_domain": {"grid_limit_kw": 4, "cold_prior": "1/2", "separation_range": ["0", "1"], "false_positive_range": "[0,1-d]", "battery_domains": ["continuous_inventory", "quarter_kwh_lattice"]},
+  "report_separations": ["0", "1/10", "1/5", "2/5", "3/5", "4/5", "1"],
+  "primary": "Reconstruct both accepted posterior curves. Use positive slope-drop hinges and finite affine path intersections to compute the closed minimum, symmetric and maximum gain curves. Retain one attaining binary channel for each extreme.",
+  "audit": "Verify the positive and negative report cost forms using joint masses and pairwise source cost-plane equalities. Check the extrema and symmetry on a complete closed event refinement, with no hinge import.",
+  "secondary": "Give sharp bounds at equal class weights for any finite report alphabet by sign grouping and branch-reveal erasure. Verify an affine difference between the battery value curves and preserve the original 2 kW diagnoses.",
+  "limits": ["Authored two-future support, one signal time, fixed service and inventory, declared two battery domains and exact rounded coefficients.", "Half-prior channel optimization. The affine battery difference extends to arbitrary priors under the same source support and endpoint optima.", "Source global dispatch proofs are accepted premises. No new dispatch solve or repeated thermal simulation.", "No empirical forecast calibration, physical validation, native or downstream admission, operating authority or insight into the missing laptop data."],
+  "units": {"expected_import": "kWh", "information_value": "kWh", "probability": "1", "grid_limit": "kW"}
+}

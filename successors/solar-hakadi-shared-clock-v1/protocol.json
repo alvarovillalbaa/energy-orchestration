@@ -1,0 +1,9 @@
+{
+  "study": "en03/solar-hakadi-shared-clock/1.0.0",
+  "storage_study": "en02/hakadi-charge-2c-shared-clock/1.0.1",
+  "storage_verification_sha256": "78184662279eccec0e64d4085d97458b18054da5f45aa8537505889e9e790aeb",
+  "prior_verification_sha256": "6140ac25d2890faa2eb6963cff7476fa83a9f92c475ea3367fa7dc319ca98693",
+  "dispatch_sha256": "586ff209d000850f0d96832babb4a6aa3f6c021ca6aec502c6f3558f2eb8a78b",
+  "helper_sha256": "11535214b8e6f387bd3a523b91618c441d825b7dbdecaa78d1623223a0eeef0d",
+  "shared_fractions": ["0", "1/4", "1/2", "3/4", "1"]
+}
