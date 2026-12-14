@@ -1,0 +1,78 @@
+{
+  "study": "en03/pv-causal-restoration/1.0.1",
+  "status": "PASS",
+  "source": {
+    "dataset_doi": "10.48726/6hayh-x0h25",
+    "producer": "en01/pv-ten-second-ramps/1.0.0",
+    "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "common_opening_receipt_sha256": "7cfc9a7f1d768896d5f5dba089b1b8b0bf6d442045347857b9f70029bfe11611",
+    "complete_days": 56,
+    "excluded_days": 6,
+    "deliverable_capacity_Wh": 346.5,
+    "round_trip_efficiency": "81/100"
+  },
+  "primary": {
+    "dates_retaining_parent_level": {
+      "2100": {"mean_only": 0, "mean_and_extrema": 53},
+      "4620": {"mean_only": 0, "mean_and_extrema": 40}
+    },
+    "passing_dates_with_a_tighter_lower_stock_edge_and_extrema": {"2100": 44, "4620": 21},
+    "extrema_passing_at_each_of_three_lower_positive_probes_per_gate": 56,
+    "mean_only_passing_at_each_of_four_positive_probes_per_gate": 0,
+    "zero_service_passing_per_summary_and_gate": 56,
+    "example": {
+      "date": "2023-08-02",
+      "power_gate_W": 2100,
+      "summary": "mean_and_extrema",
+      "parent_basis_points": 9730,
+      "zero_indexed_block": 240,
+      "remaining_ten_second_slots": 25,
+      "remaining_PV_Wh_rounded": 52.718,
+      "minimum_potential_increment_Wh_rounded": -59.594,
+      "minimum_mandatory_discharge_Wh_rounded": 59.016,
+      "incompatible_stock_gap_Wh_rounded": 0.578,
+      "compatible_history_and_both_explicit_continuations_verified": true
+    }
+  },
+  "initial_capture_and_correction": {
+    "first_study": "en03/pv-causal-restoration/1.0.0",
+    "initial_independent_check": "FAIL",
+    "failure_path": "docs/results/2026/11-26/pv-causal-restoration-initial-audit.json",
+    "regenerated_ascending_ledgers": 93,
+    "ascending_ledgers_with_changed_values": 89,
+    "original_certificates_and_classifications_exact_parity": true,
+    "initial_audit_failure_reproduced_on_python_3_11": true
+  },
+  "checks": {
+    "independent_level_trials": 1120,
+    "independent_critical_information_states": 9676800,
+    "independent_causal_witnesses": 279,
+    "original_causal_unit_tests": 3,
+    "correction_unit_tests_per_interpreter": 1,
+    "parent_common_opening_unit_tests": 3,
+    "native_owner_unit_tests": 13,
+    "git_diff_check": "PASS",
+    "gitless_cross_repository_replay": {
+      "python": "3.11.16",
+      "files": 54,
+      "bytes": 6239962,
+      "commands": 9,
+      "socket_and_dns_denial_probes_per_command": 2,
+      "exact_corrected_replay": true,
+      "independent_audit": true,
+      "expected_refusals": ["preserved first audit failure", "wrong pin", "changed method", "changed first result", "changed EN-01 projection", "changed attempt marker"],
+      "fresh_installation": false
+    }
+  },
+  "files_sha256": {
+    "successors/pv-causal-restoration-v1/freeze.json": "2ecd5a107dcd56e9f1355de951728b3ba10f69c518848a25af3d09c29de7a324",
+    "successors/pv-causal-restoration-v1/results/first-attempt.json": "f96e62b7d6ac0a3a0266abbaab716feb8f26d34db93cba4f13f794c66947edb3",
+    "successors/pv-causal-restoration-v1/results/study.json": "1d2c8c6d4cf90698c674e64527765f42367ff20b7ed82b6a18913f7d80278686",
+    "successors/pv-causal-restoration-v1.0.1/freeze.json": "f46837d5b662476a784ca4b8d0e66018c4ed571a02bee3166b7508339d188f8d",
+    "successors/pv-causal-restoration-v1.0.1/results/first-attempt.json": "64182a800c5168fce93670208094f5e0daeb1d87569fd87e2a44e6279cb4b7cd",
+    "successors/pv-causal-restoration-v1.0.1/results/study.json": "8b86b534e57a26493d1610fcc99472fd2a3d12b1418befd032bba5bc77bbf707",
+    "docs/results/2026/11-26/pv-causal-restoration-findings.md": "cce5f82aad0ce80837b89b41746b14945a13d525c8e97d8458789c2872e47472",
+    "docs/results/2026/11-26/pv-causal-restoration-initial-audit.json": "b37ef02e8d79d94d5d1af31dc1e4a373e388c40b0eb38bd6e87d2dcb43763691"
+  },
+  "scope": "Causal exact restoration conditional on exact day block summaries, observed current power and a modeled battery. The maximum causal service fraction, advance summary availability and field behavior remain open."
+}

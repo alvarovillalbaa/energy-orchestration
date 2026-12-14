@@ -1,0 +1,38 @@
+{
+  "artifact_id": "EN-03:posterior-closure:1.0.1:source-paths",
+  "artifact_type": "CompletePosteriorValueEvidence",
+  "evidence_class": "derived",
+  "limitations": [
+    "Conditional on the same exposed two-future synthetic support,authored probabilities,finite thermal graph and exact source battery coefficients.",
+    "Two new complete prefix proofs reuse13old global proofs and16old policy vectors in place;not independent empirical confirmation or new plant measurements.",
+    "All24signal summaries,24joint masses,8oracle marginals and2kWsupport negatives remain. Literal perfect support and full-support limits stay distinct.",
+    "Exact posterior/reliability values do not imply equality of feasible sets,complete optimal-policy enumeration,empirical forecast calibration or physical qualification.",
+    "Original truncated-pin admission refusal and development observation failure remain;the accepted source check is fully enforced.",
+    "No actuator,native/EN05adaptive whole-site admission,electrical operating authority,publication,fresh installation or recovered-laptop merge."
+  ],
+  "payload_path": "docs/results/2026/11-21/posterior-closure-source-paths.json",
+  "payload_schema": "en03/posterior-closure/source-paths/1.0.1",
+  "payload_sha256": "8f2213ac8a78d9610630cff4946706e77b02a1fdabb4285fbd281673ab45d7fc",
+  "producer_version": "sha256:b789c0f1c0902b6199e1536343164aa5a54edf54afddb7303a0898585201d6a2",
+  "project_id": "EN-03",
+  "provenance": {
+    "created_at": "2026-11-21T23:03:57.178187+00:00",
+    "parent_artifact_ids": [
+      "EN-03:noisy-signal:1.0.1:study"
+    ],
+    "producer_revision": "sha256:b789c0f1c0902b6199e1536343164aa5a54edf54afddb7303a0898585201d6a2",
+    "source_refs": [
+      "successors/posterior-closure-v1.0.1/reference.md",
+      "successors/posterior-closure-v1.0.1/deviation.md",
+      "successors/posterior-closure-v1.0.1/verification-note.md"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy": "kWh",
+    "power": "kW",
+    "probability": "1",
+    "temperature": "degC",
+    "time": "hour"
+  }
+}

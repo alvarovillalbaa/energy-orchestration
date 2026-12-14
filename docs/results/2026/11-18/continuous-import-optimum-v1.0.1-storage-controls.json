@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "file": "condition-0.json.gz",
+      "old_bytes": 2024348,
+      "pooled_bytes": 7527012,
+      "new_compressed_bytes": 1986013,
+      "canonical_sha256": "0f54ca7b716d17410a01eefe8da4b17b15899fe0b3b4ec969b02663ba78279a3",
+      "roundtrip": "EXACT",
+      "elapsed_s": 2.9042726659972686
+    },
+    {
+      "file": "condition-1.json.gz",
+      "old_bytes": 5612719,
+      "pooled_bytes": 19521796,
+      "new_compressed_bytes": 5211010,
+      "canonical_sha256": "2319c5f411254d234f2cfaa8c0b4681fd7e53286cfcc7f262ee2b45197b61c0c",
+      "roundtrip": "EXACT",
+      "elapsed_s": 5.383604499991634
+    }
+  ],
+  "scope": "Lossless representation checks on already exposed retained v1 condition payloads; no new optimizer run."
+}

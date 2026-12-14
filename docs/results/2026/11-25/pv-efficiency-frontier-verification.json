@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "version": "en03/pv-efficiency-frontier/1.0.0",
+  "inputs": {
+    "pv_dataset_doi": "10.48726/6hayh-x0h25",
+    "pv_projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "equal_energy_parent_freeze_sha256": "62d3fdea47461f8e32e7b82fd646c444082957c28beb97d054947de20336b28d",
+    "equal_energy_parent_result_sha256": "be1b72acbc4b2b8feaa7299f65eb3ecdc7de6dc838a49e3919e2a96578b67fc1",
+    "en02_cell_freeze_sha256": "1d4fae580a73677ee6de910e94484330997fd06f412f1b682b618930dad20f77",
+    "en02_cell_result_sha256": "58d86091d3ada80f6a8fecfc592ffc034edaf125697e495ed9a1af2992117caf"
+  },
+  "freeze": {
+    "path": "successors/pv-efficiency-frontier-v1/freeze.json",
+    "sha256": "e03edbab63c53e86b3d8256f3a8a19d2d887993030ea2645310ca7216e793156"
+  },
+  "first_attempt": {
+    "path": "successors/pv-efficiency-frontier-v1/results/first-attempt.json",
+    "sha256": "1fc17f94fd4538a98674fc96915b618c4332da85ea084363eb319fc77163b001"
+  },
+  "result": {
+    "path": "successors/pv-efficiency-frontier-v1/results/study.json",
+    "sha256": "9334647152b9e309f5796d1ed44191268ac72f7498a338f902a3a95cdd6a910d",
+    "complete_matched_days": 57,
+    "pointwise_stock_witnesses": 1140,
+    "exact_agreements_with_parent_at_81_percent": 228,
+    "certified_negative_segments": 8,
+    "unresolved_segments": 0
+  },
+  "checks": {
+    "focused_unit_tests_passed": 3,
+    "owner_unit_tests_passed": 13,
+    "workspace_unit_tests_passed": 18,
+    "owner_main_study_replayed": {"runs": 270, "decisions": 25920, "failed_runs": 0},
+    "spot_audit": {"mutual_tangent_enclosures": 100, "additional_midpoints_inside_certified_intervals": 8},
+    "owner_git_diff_check": "PASS",
+    "gitless_cross_repository_export": {
+      "capture_python": "3.12",
+      "replay_python": "3.11.16",
+      "files": 22,
+      "bytes": 4316732,
+      "socket_and_dns_probes_denied": 2,
+      "result_byte_identical": true,
+      "wrong_external_pin_and_changed_en02_result_rejected": true
+    }
+  },
+  "scope": "Continuous efficiency sensitivity for fixed previous-block schedules from one inverter, with 346.5 Wh of deliverable capacity, daily empty stock, and retrospective equal-energy matching. EN-02 cell-terminal results motivate bounds for a modeled AC factor. Pack and converter efficiency remains unmeasured."
+}

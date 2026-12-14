@@ -1,0 +1,62 @@
+{
+  "cells_per_series_string": 2,
+  "charge_AC_W": "809290368017/798000000",
+  "charge_efficiency": "9/10",
+  "charge_window_ms": 10000,
+  "current_bias_bound_A": "1/100000",
+  "pack_terminal_requirement_W": "2427871104051/2660000000",
+  "quarter_ms": 2500,
+  "reserve_target_pack_W": "2430531104051/2660000000",
+  "reserve_W": 1,
+  "tolerance_A": "1/10000",
+  "voltage_bias_bound_V": "1/20000",
+  "voltage_tick_V": "1/10000",
+  "kind": "post_2c_archive_charge_and_dispatch_count",
+  "producer_study": "en02/hakadi-charge-2c-count/1.0.0",
+  "preceding_discharge_label_C": 2,
+  "window_start_jitter_radius_ms": 0,
+  "minimum_parallel_strings": 83,
+  "closed_cell_cap_interval_V": [
+    "80731/20000",
+    "1019/250"
+  ],
+  "support": "fixed TalTech dispatch, fixed-start quarter-compatible archive recharge after 2C, static sensor biases, and even-sharing projection of existing 2C discharge profiles",
+  "status": "PASS",
+  "charge_rows": [
+    {
+      "cap_ticks": 40760,
+      "last_excluded_count": 82,
+      "minimum_count": 83,
+      "power_only_count_lower_bound": 80,
+      "charge_pack_power_lower_W": "2922314773163638460243803/3183936120000000000000",
+      "worst_quarter_gap_A": "43542337/1030200000000",
+      "witness_peak_voltage_V": "81219/20000"
+    },
+    {
+      "cap_ticks": 40400,
+      "last_excluded_count": 82,
+      "minimum_count": 83,
+      "power_only_count_lower_bound": 81,
+      "charge_pack_power_lower_W": "560304454700139854729/612060000000000000",
+      "worst_quarter_gap_A": "33691/1010000000",
+      "witness_peak_voltage_V": "80731/20000"
+    }
+  ],
+  "discharge": {
+    "discharge_AC_requirement_W": "1015",
+    "stock_AC_requirement_Wh": "814529999/15000000",
+    "minimum_discharge_AC_lower_W_over_15_settings": "47016972567/31250000",
+    "minimum_discharge_work_AC_lower_Wh_over_15_settings": "271181069649/2500000000",
+    "archived_profile_count": 56,
+    "discharge_settings": 15,
+    "reference_join_charge_cap_ticks_for_discharge_rows": 41000
+  },
+  "source_sha256_from_workspace": {
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-charge-history-sizing.json": "1517e87e40f34b4b0c6482eaf1f1ecff00e902522df538a3c4a9050035916263",
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-bidirectional-verification.json": "047c1df71d570569391932317a48b0fd3b16f5bc20056fb71871c40f2a3cd710",
+    "energy-orchestration/successors/solar-hakadi-bidirectional-v1/results/study.json": "a5c21f45f1bfb2d55c8390b3fd045b633bb790b22afa380c557e71a708d003a9",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-2c-count-verification.json": "63131002d97b8a1e065cb896ad6ba81a70db83011251ef58ad088697a9c23a54",
+    "storage-density/successors/hakadi-charge-2c-count-v1/freeze.json": "01dd1029b729d6dacbc2cf705d03e7294c864434b11fa2b5c660712de54bc556",
+    "storage-density/successors/hakadi-charge-2c-count-v1/results/study.json": "2a5ce352e43fda69569f8578de0b654b1fba699c6fe55ca0c1c6a0df48600c01"
+  }
+}

@@ -1,0 +1,682 @@
+{
+  "AC_discharge_W": "1015",
+  "files_sha256": {
+    "energy-orchestration/docs/results/2026/12-02/solar-hakadi-string-count-verification.json": "074c2eb17594064342eeb0cb7684c4eeec0235ecd7d7d315875fbd52230dbc22",
+    "energy-orchestration/successors/solar-hakadi-continuous-cutoff-v1/request.json": "7580939f1b805621778c32dc8e5fd973197816a2a5f0fb9a1e32bf580e8bf198",
+    "energy-orchestration/successors/solar-hakadi-persistence-v1/protocol.json": "225a0a1025a600891c26b247162650921c03974415205ad79c6f5a4cf4237534",
+    "energy-orchestration/successors/solar-hakadi-string-count-v1/results/study.json": "07c501de83422dd062f31c2343109a4cf7ddb92face7763f7aecaf5a3eccf88c",
+    "energy-orchestration/tools/solar_hakadi_continuous_request.py": "c01d80527cf2859a1f569fe69a116e0a96f7287fbbbbf4f5e3b89ae1915f19df",
+    "energy-orchestration/tools/verify_no_preview_export.py": "b835ab348b25aa747a692e31b6e464cdab1e7b32e76a0f473e09c4a617737d70",
+    "energy-orchestration/tools/verify_solar_hakadi_count_closure.py": "84919717ca3c503f2592c52c7a88fc964175b996cf16564e1bcff683012c2ad1",
+    "energy-orchestration/tools/verify_solar_hakadi_persistence.py": "72f29058b2469443d1fce51766fadadab08b4e6ff55d34bed96e72ce8cbc6a50",
+    "solar-capture/docs/results/2026/12-02/pv-slew-hakadi-threshold-verification.json": "e649af3040c4105976e5435fd9f004071f0a646185c91e0b463895a814d4449c",
+    "solar-capture/successors/pv-slew-hakadi-threshold-v1.1/results/study.json": "d79460aee81b936343369b62f8b4ad187914815aef2bcb7ae73170c16483564f",
+    "storage-density/docs/results/2026/12-02/hakadi-persistence-power-verification.json": "af9e178c0bce8c358614c4c43900b38927b3a126654f52e8234eac4590430e1f",
+    "storage-density/successors/hakadi-persistence-power-v1/results/study.json": "7bc051a0005eed05616f44c22f9ea3493b8a5fba14b0e6376f13de11dce29e29"
+  },
+  "rates": {
+    "1": {
+      "all_duration_count_witnesses": [
+        {
+          "AC_power_lower_W": "508301830197/500000000",
+          "AC_work_lower_Wh": "109919536461/2000000000",
+          "equivalent_ms": [
+            0,
+            1
+          ],
+          "nominal_cutoff_interval_V": [
+            "37943/10240",
+            "3984978029/1073741824"
+          ]
+        },
+        {
+          "AC_power_lower_W": "406615551993/400000000",
+          "AC_work_lower_Wh": "10991999403/200000000",
+          "equivalent_ms": [
+            1,
+            50
+          ],
+          "nominal_cutoff_interval_V": [
+            "37943/10240",
+            "19924897917/5368709120"
+          ]
+        },
+        {
+          "AC_power_lower_W": "20330602047/20000000",
+          "AC_work_lower_Wh": "109488524607/2000000000",
+          "equivalent_ms": [
+            50,
+            100
+          ],
+          "nominal_cutoff_interval_V": [
+            "37943/10240",
+            "608093/163840"
+          ]
+        },
+        {
+          "AC_power_lower_W": "20328392259/20000000",
+          "AC_work_lower_Wh": "109517620023/2000000000",
+          "equivalent_ms": [
+            100,
+            200
+          ],
+          "nominal_cutoff_interval_V": [
+            "37943/10240",
+            "608093/163840"
+          ]
+        },
+        {
+          "AC_power_lower_W": "20328392259/20000000",
+          "AC_work_lower_Wh": "54787906467/1000000000",
+          "equivalent_ms": [
+            200,
+            500
+          ],
+          "nominal_cutoff_interval_V": [
+            "37943/10240",
+            "608093/163840"
+          ]
+        },
+        {
+          "AC_power_lower_W": "10179940869/10000000",
+          "AC_work_lower_Wh": "54853267959/1000000000",
+          "equivalent_ms": [
+            500,
+            1000
+          ],
+          "nominal_cutoff_interval_V": [
+            "37113/10000",
+            "3801/1024"
+          ]
+        },
+        {
+          "AC_power_lower_W": "1017897177717/1000000000",
+          "AC_work_lower_Wh": "13706915229/250000000",
+          "equivalent_ms": [
+            1000,
+            2000
+          ],
+          "nominal_cutoff_interval_V": [
+            "37113/10000",
+            "608227/163840"
+          ]
+        }
+      ],
+      "best_tested_derating_supremum_fraction": [
+        "9264823/2909264823",
+        "92648311/29092648311"
+      ],
+      "best_tested_duration_candidates_ms": [
+        0,
+        1,
+        50,
+        100
+      ],
+      "continuous_derating_supremum_fraction": [
+        "9264823/2909264823",
+        "1528463263/329992462863"
+      ],
+      "continuous_upper_barriers": [
+        {
+          "equivalent_ms": [
+            0,
+            1
+          ],
+          "power_barrier_V": "608093/163840",
+          "retention_lower_bound": "290000000000/290942671149",
+          "work_barrier_V": "608093/163840"
+        },
+        {
+          "equivalent_ms": [
+            1,
+            50
+          ],
+          "power_barrier_V": "486461/131072",
+          "retention_lower_bound": "145000000000/145467149319",
+          "work_barrier_V": "486461/131072"
+        },
+        {
+          "equivalent_ms": [
+            50,
+            100
+          ],
+          "power_barrier_V": "608093/163840",
+          "retention_lower_bound": "5800000000/5818608567",
+          "work_barrier_V": "608093/163840"
+        },
+        {
+          "equivalent_ms": [
+            100,
+            200
+          ],
+          "power_barrier_V": "608093/163840",
+          "retention_lower_bound": "2900000000/2909264823",
+          "work_barrier_V": "608093/163840"
+        },
+        {
+          "equivalent_ms": [
+            200,
+            500
+          ],
+          "power_barrier_V": "9962981977/2684354560",
+          "retention_lower_bound": "290000000000/290915310321",
+          "work_barrier_V": "9962981977/2684354560"
+        },
+        {
+          "equivalent_ms": [
+            500,
+            1000
+          ],
+          "power_barrier_V": "3801/1024",
+          "retention_lower_bound": "328463999600/329992462863",
+          "work_barrier_V": "3801/1024"
+        },
+        {
+          "equivalent_ms": [
+            1000,
+            2000
+          ],
+          "power_barrier_V": "304147/81920",
+          "retention_lower_bound": "2900000000/2909580507",
+          "work_barrier_V": "304147/81920"
+        }
+      ],
+      "grid_results": [
+        {
+          "common_derating_supremum_fraction": [
+            "31947659/10031947659",
+            "92648311/29092648311"
+          ],
+          "equivalent_ms": 0,
+          "inherited_cutoff_comparison": {
+            "AC_power_W": [
+              "1015",
+              "1015"
+            ],
+            "AC_work_Wh": [
+              "117589674643/2155010980",
+              "58794837423/1077505490"
+            ],
+            "nominal_cutoff_V": "37113/10000"
+          },
+          "witness_nominal_V": "3984978029/1073741824"
+        },
+        {
+          "common_derating_supremum_fraction": [
+            "9264823/2909264823",
+            "9264823/2909264823"
+          ],
+          "equivalent_ms": 1,
+          "inherited_cutoff_comparison": {
+            "AC_power_W": [
+              "546833677068/538752745",
+              "437466941695/431002196"
+            ],
+            "AC_work_Wh": [
+              "118062349181/2155010980",
+              "29515587346/538752745"
+            ],
+            "nominal_cutoff_V": "37113/10000"
+          },
+          "witness_nominal_V": "124530599/33554432"
+        },
+        {
+          "common_derating_supremum_fraction": [
+            "9264823/2909264823",
+            "9264823/2909264823"
+          ],
+          "equivalent_ms": 50,
+          "inherited_cutoff_comparison": {
+            "AC_power_W": [
+              "2187264520819/2155010980",
+              "1093632260511/1077505490"
+            ],
+            "AC_work_Wh": [
+              "29523243491/538752745",
+              "118092974167/2155010980"
+            ],
+            "nominal_cutoff_V": "37113/10000"
+          },
+          "witness_nominal_V": "4864543/1310720"
+        },
+        {
+          "common_derating_supremum_fraction": [
+            "9264823/2909264823",
+            "9264823/2909264823"
+          ],
+          "equivalent_ms": 100,
+          "inherited_cutoff_comparison": {
+            "AC_power_W": [
+              "37413915/36863",
+              "37413915/36863"
+            ],
+            "AC_work_Wh": [
+              "118124222363/2155010980",
+              "59062111283/1077505490"
+            ],
+            "nominal_cutoff_V": "37113/10000"
+          },
+          "witness_nominal_V": "486461/131072"
+        },
+        {
+          "common_derating_supremum_fraction": [
+            "457654931/145457654931",
+            "915310321/290915310321"
+          ],
+          "equivalent_ms": 200,
+          "inherited_cutoff_comparison": {
+            "AC_power_W": [
+              "546758607262/538752745",
+              "2187034429251/2155010980"
+            ],
+            "AC_work_Wh": [
+              "59165302273/1077505490",
+              "118330604749/2155010980"
+            ],
+            "nominal_cutoff_V": "37113/10000"
+          },
+          "witness_nominal_V": "19925963887/5368709120"
+        },
+        {
+          "common_derating_supremum_fraction": [
+            "1089047/363589047",
+            "1089047/363589047"
+          ],
+          "equivalent_ms": 500,
+          "inherited_cutoff_comparison": {
+            "AC_power_W": [
+              "37406810/36863",
+              "37406810/36863"
+            ],
+            "AC_work_Wh": [
+              "118518080121/2155010980",
+              "29629520081/538752745"
+            ],
+            "nominal_cutoff_V": "37113/10000"
+          },
+          "witness_nominal_V": "486461/131072"
+        },
+        {
+          "common_derating_supremum_fraction": [
+            "925110187/290925110187",
+            "462555323/145462555323"
+          ],
+          "equivalent_ms": 1000,
+          "inherited_cutoff_comparison": {
+            "AC_power_W": [
+              "37406810/36863",
+              "37406810/36863"
+            ],
+            "AC_work_Wh": [
+              "59415259421/1077505490",
+              "23766103809/431002196"
+            ],
+            "nominal_cutoff_V": "37113/10000"
+          },
+          "witness_nominal_V": "19929185113/5368709120"
+        },
+        {
+          "common_derating_supremum_fraction": [
+            "455148791/145455148791",
+            "230534041/72730534041"
+          ],
+          "equivalent_ms": 2000,
+          "inherited_cutoff_comparison": {
+            "AC_power_W": [
+              "1093296968659/1077505490",
+              "2186593937521/2155010980"
+            ],
+            "AC_work_Wh": [
+              "59727662617/1077505490",
+              "119455325437/2155010980"
+            ],
+            "nominal_cutoff_V": "37113/10000"
+          },
+          "witness_nominal_V": "9965397863/2684354560"
+        }
+      ],
+      "minimum_strings": 105,
+      "positive_duration_inherited_power_fails_from_ms": 1,
+      "smaller_count_exclusion": {
+        "equivalent_ms": [
+          0,
+          2000
+        ],
+        "power_barrier_V": "76221/20480",
+        "retention_lower_bound": "317187500000/316061970471",
+        "work_barrier_V": "76221/20480"
+      }
+    },
+    "2": {
+      "all_duration_count_witnesses": [
+        {
+          "AC_power_lower_W": "1015904164077/1000000000",
+          "AC_work_lower_Wh": "21901659417/400000000",
+          "equivalent_ms": [
+            0,
+            1
+          ],
+          "nominal_cutoff_interval_V": [
+            "35933/10240",
+            "287531/81920"
+          ]
+        },
+        {
+          "AC_power_lower_W": "253966074219/250000000",
+          "AC_work_lower_Wh": "109508876829/2000000000",
+          "equivalent_ms": [
+            1,
+            50
+          ],
+          "nominal_cutoff_interval_V": [
+            "35933/10240",
+            "287531/81920"
+          ]
+        },
+        {
+          "AC_power_lower_W": "8126465589/8000000",
+          "AC_work_lower_Wh": "54768641301/1000000000",
+          "equivalent_ms": [
+            50,
+            100
+          ],
+          "nominal_cutoff_interval_V": [
+            "35933/10240",
+            "287531/81920"
+          ]
+        },
+        {
+          "AC_power_lower_W": "8126465589/8000000",
+          "AC_work_lower_Wh": "27381292983/500000000",
+          "equivalent_ms": [
+            100,
+            200
+          ],
+          "nominal_cutoff_interval_V": [
+            "35933/10240",
+            "1150191/327680"
+          ]
+        },
+        {
+          "AC_power_lower_W": "101567698551/100000000",
+          "AC_work_lower_Wh": "27380570481/500000000",
+          "equivalent_ms": [
+            200,
+            500
+          ],
+          "nominal_cutoff_interval_V": [
+            "35933/10240",
+            "575129/163840"
+          ]
+        },
+        {
+          "AC_power_lower_W": "10155895101/10000000",
+          "AC_work_lower_Wh": "13696875621/250000000",
+          "equivalent_ms": [
+            500,
+            1000
+          ],
+          "nominal_cutoff_interval_V": [
+            "35933/10240",
+            "230065/65536"
+          ]
+        },
+        {
+          "AC_power_lower_W": "50767812117/50000000",
+          "AC_work_lower_Wh": "109596596571/2000000000",
+          "equivalent_ms": [
+            1000,
+            2000
+          ],
+          "nominal_cutoff_interval_V": [
+            "35933/10240",
+            "575263/163840"
+          ]
+        }
+      ],
+      "best_tested_derating_supremum_fraction": [
+        "603578917/508103578917",
+        "83252459/70083252459"
+      ],
+      "best_tested_duration_candidates_ms": [
+        1000
+      ],
+      "continuous_derating_supremum_fraction": [
+        "603578917/508103578917",
+        "67318109/40667318109"
+      ],
+      "continuous_upper_barriers": [
+        {
+          "equivalent_ms": [
+            0,
+            1
+          ],
+          "power_barrier_V": "36802963/10485760",
+          "retention_lower_bound": "406000000000/406446218343",
+          "work_barrier_V": "36802963/10485760"
+        },
+        {
+          "equivalent_ms": [
+            1,
+            50
+          ],
+          "power_barrier_V": "287531/81920",
+          "retention_lower_bound": "1015000000000/1016142641811",
+          "work_barrier_V": "287531/81920"
+        },
+        {
+          "equivalent_ms": [
+            50,
+            100
+          ],
+          "power_barrier_V": "143799/40960",
+          "retention_lower_bound": "2030000000000/2032678946331",
+          "work_barrier_V": "143799/40960"
+        },
+        {
+          "equivalent_ms": [
+            100,
+            200
+          ],
+          "power_barrier_V": "575129/163840",
+          "retention_lower_bound": "29000000000/29033581203",
+          "work_barrier_V": "575129/163840"
+        },
+        {
+          "equivalent_ms": [
+            200,
+            500
+          ],
+          "power_barrier_V": "143799/40960",
+          "retention_lower_bound": "1015000000000/1016273715831",
+          "work_barrier_V": "143799/40960"
+        },
+        {
+          "equivalent_ms": [
+            500,
+            1000
+          ],
+          "power_barrier_V": "71933/20480",
+          "retention_lower_bound": "40600000000/40667318109",
+          "work_barrier_V": "71933/20480"
+        },
+        {
+          "equivalent_ms": [
+            1000,
+            2000
+          ],
+          "power_barrier_V": "71933/20480",
+          "retention_lower_bound": "72500000000/72610675731",
+          "work_barrier_V": "71933/20480"
+        }
+      ],
+      "grid_results": [
+        {
+          "common_derating_supremum_fraction": [
+            "2228719081/2032228719081",
+            "2228726407/2032228726407"
+          ],
+          "equivalent_ms": 0,
+          "inherited_cutoff_comparison": {
+            "AC_power_W": [
+              "1015",
+              "1015"
+            ],
+            "AC_work_Wh": [
+              "6238562505/114042016",
+              "224588250383/4105512576"
+            ],
+            "nominal_cutoff_V": "17549/5000"
+          },
+          "witness_nominal_V": "9421547607/2684354560"
+        },
+        {
+          "common_derating_supremum_fraction": [
+            "2228073997/2032228073997",
+            "159148673/145159148673"
+          ],
+          "equivalent_ms": 1,
+          "inherited_cutoff_comparison": {
+            "AC_power_W": [
+              "1389030592705/1368504192",
+              "2083545889159/2052756288"
+            ],
+            "AC_work_Wh": [
+              "224798783713/4105512576",
+              "18733231993/342126048"
+            ],
+            "nominal_cutoff_V": "17549/5000"
+          },
+          "witness_nominal_V": "18843104929/5368709120"
+        },
+        {
+          "common_derating_supremum_fraction": [
+            "2197634863/2032197634863",
+            "2511587/2322511587"
+          ],
+          "equivalent_ms": 50,
+          "inherited_cutoff_comparison": {
+            "AC_power_W": [
+              "4166977370563/4105512576",
+              "694496228461/684252096"
+            ],
+            "AC_work_Wh": [
+              "14053564343/256594536",
+              "224857029691/4105512576"
+            ],
+            "nominal_cutoff_V": "17549/5000"
+          },
+          "witness_nominal_V": "3768716367/1073741824"
+        },
+        {
+          "common_derating_supremum_fraction": [
+            "75716381/70075716381",
+            "2195778811/2032195778811"
+          ],
+          "equivalent_ms": 100,
+          "inherited_cutoff_comparison": {
+            "AC_power_W": [
+              "35369705/34848",
+              "35369705/34848"
+            ],
+            "AC_work_Wh": [
+              "112458230899/2052756288",
+              "20446951091/373228416"
+            ],
+            "nominal_cutoff_V": "17549/5000"
+          },
+          "witness_nominal_V": "4711017449/1342177280"
+        },
+        {
+          "common_derating_supremum_fraction": [
+            "2345359/2032345359",
+            "2345359/2032345359"
+          ],
+          "equivalent_ms": 200,
+          "inherited_cutoff_comparison": {
+            "AC_power_W": [
+              "1388946508075/1368504192",
+              "1041709881107/1026378144"
+            ],
+            "AC_work_Wh": [
+              "225489877319/4105512576",
+              "112744938761/2052756288"
+            ],
+            "nominal_cutoff_V": "17549/5000"
+          },
+          "witness_nominal_V": "1150191/327680"
+        },
+        {
+          "common_derating_supremum_fraction": [
+            "2324317243/2032324317243",
+            "464864201/406464864201"
+          ],
+          "equivalent_ms": 500,
+          "inherited_cutoff_comparison": {
+            "AC_power_W": [
+              "4166214902969/4105512576",
+              "1041553725793/1026378144"
+            ],
+            "AC_work_Wh": [
+              "37641071797/684252096",
+              "225846430985/4105512576"
+            ],
+            "nominal_cutoff_V": "17549/5000"
+          },
+          "witness_nominal_V": "18846853311/5368709120"
+        },
+        {
+          "common_derating_supremum_fraction": [
+            "603578917/508103578917",
+            "83252459/70083252459"
+          ],
+          "equivalent_ms": 1000,
+          "inherited_cutoff_comparison": {
+            "AC_power_W": [
+              "23573375/23232",
+              "23573375/23232"
+            ],
+            "AC_work_Wh": [
+              "226440590467/4105512576",
+              "12580032815/228084032"
+            ],
+            "nominal_cutoff_V": "17549/5000"
+          },
+          "witness_nominal_V": "18850074537/5368709120"
+        },
+        {
+          "common_derating_supremum_fraction": [
+            "7543183/7257543183",
+            "43991333/40643991333"
+          ],
+          "equivalent_ms": 2000,
+          "inherited_cutoff_comparison": {
+            "AC_power_W": [
+              "1041249457619/1026378144",
+              "4164997830679/4105512576"
+            ],
+            "AC_work_Wh": [
+              "28453588583/513189072",
+              "25292078763/456168064"
+            ],
+            "nominal_cutoff_V": "17549/5000"
+          },
+          "witness_nominal_V": "57533/16384"
+        }
+      ],
+      "minimum_strings": 55,
+      "positive_duration_inherited_power_fails_from_ms": 1,
+      "smaller_count_exclusion": {
+        "equivalent_ms": [
+          0,
+          2000
+        ],
+        "power_barrier_V": "72201/20480",
+        "retention_lower_bound": "5075000000000/5010584340249",
+        "work_barrier_V": "72201/20480"
+      }
+    }
+  },
+  "status": "PASS",
+  "study": "en03/solar-hakadi-persistence/1.0.0"
+}

@@ -1,0 +1,13 @@
+{
+  "stage": "Before freeze and full capture",
+  "failed_operations": [
+    "input preflight",
+    "freeze entry point"
+  ],
+  "error_type": "ModuleNotFoundError",
+  "message": "No module named 'energy_orchestration'",
+  "cause": "The new loader imported a pinned predecessor without adding the owning src directory.",
+  "correction": "Added only the owning source directory to this process import path, and two source-gate controls. No original source, equation, threshold, protocol or first scientific outcome changed.",
+  "freeze_created": false,
+  "global_optimization_executed": false
+}

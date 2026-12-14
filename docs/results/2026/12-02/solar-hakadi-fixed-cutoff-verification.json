@@ -1,0 +1,37 @@
+{
+  "certificate_sha256": "d632cd076b80e7521662ed305ca12548942b88aa0d559f875e5fa88596c8b628",
+  "denial_probes_per_process": 7,
+  "exact_replay": true,
+  "files_sha256": {
+    "energy-orchestration/docs/results/2026/12-02/solar-hakadi-persistence-verification.json": "747dacc9d335ad51d56d9f0af665d4051f64050c98c9ca2e9242e8b2e0a102c4",
+    "energy-orchestration/docs/results/2026/12-02/solar-hakadi-string-count-verification.json": "074c2eb17594064342eeb0cb7684c4eeec0235ecd7d7d315875fbd52230dbc22",
+    "energy-orchestration/successors/solar-hakadi-continuous-cutoff-v1/request.json": "7580939f1b805621778c32dc8e5fd973197816a2a5f0fb9a1e32bf580e8bf198",
+    "energy-orchestration/successors/solar-hakadi-fixed-cutoff-v1/request.json": "7e03cfb99e7d57433130d780a9564f2a250ae7ff8274a1f20bfead941afe1d53",
+    "energy-orchestration/successors/solar-hakadi-fixed-cutoff-v1/results/study.json": "d632cd076b80e7521662ed305ca12548942b88aa0d559f875e5fa88596c8b628",
+    "energy-orchestration/successors/solar-hakadi-persistence-v1/protocol.json": "225a0a1025a600891c26b247162650921c03974415205ad79c6f5a4cf4237534",
+    "energy-orchestration/successors/solar-hakadi-string-count-v1/results/study.json": "07c501de83422dd062f31c2343109a4cf7ddb92face7763f7aecaf5a3eccf88c",
+    "energy-orchestration/tools/solar_hakadi_continuous_request.py": "c01d80527cf2859a1f569fe69a116e0a96f7287fbbbbf4f5e3b89ae1915f19df",
+    "energy-orchestration/tools/verify_no_preview_export.py": "b835ab348b25aa747a692e31b6e464cdab1e7b32e76a0f473e09c4a617737d70",
+    "energy-orchestration/tools/verify_solar_hakadi_count_closure.py": "84919717ca3c503f2592c52c7a88fc964175b996cf16564e1bcff683012c2ad1",
+    "energy-orchestration/tools/verify_solar_hakadi_fixed_cutoff.py": "d4027ae9d6be2e0d05e3e22606f862dedb31d165608159727652f835a8f92ee3",
+    "energy-orchestration/tools/verify_solar_hakadi_persistence.py": "72f29058b2469443d1fce51766fadadab08b4e6ff55d34bed96e72ce8cbc6a50",
+    "solar-capture/docs/results/2026/12-02/pv-slew-hakadi-threshold-verification.json": "e649af3040c4105976e5435fd9f004071f0a646185c91e0b463895a814d4449c",
+    "solar-capture/successors/pv-slew-hakadi-threshold-v1.1/results/study.json": "d79460aee81b936343369b62f8b4ad187914815aef2bcb7ae73170c16483564f",
+    "storage-density/docs/results/2026/12-02/hakadi-fixed-cutoff-band-verification.json": "0b5d6d8e45f8906e5b51335dfe6a95a3311bbd670222d8d82053d63482ed66a4",
+    "storage-density/docs/results/2026/12-02/hakadi-persistence-power-verification.json": "af9e178c0bce8c358614c4c43900b38927b3a126654f52e8234eac4590430e1f",
+    "storage-density/successors/hakadi-fixed-cutoff-band-v1/results/study.json": "183b5fdf8f8f44d99601c789495f58185df836c286bd2519ef16cb1061760e30",
+    "storage-density/successors/hakadi-persistence-power-v1/results/study.json": "7bc051a0005eed05616f44c22f9ea3493b8a5fba14b0e6376f13de11dce29e29"
+  },
+  "gitless": true,
+  "payload_bytes_copied": 0,
+  "producer_json_only": true,
+  "producer_receipt_sha256": "0b5d6d8e45f8906e5b51335dfe6a95a3311bbd670222d8d82053d63482ed66a4",
+  "runtime": "Python 3.11.16",
+  "source_files": 18,
+  "status": "PASS",
+  "temporary_export_removed": true,
+  "wrong_pin_controls": [
+    "pinned producer verifier receipt",
+    "pinned joined certificate"
+  ]
+}

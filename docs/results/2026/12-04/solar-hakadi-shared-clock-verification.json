@@ -1,0 +1,44 @@
+{
+  "denial_probes_per_process": 8,
+  "exact_replay": true,
+  "files_sha256": {
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-charge-2c-origin-offset-sizing.json": "586ff209d000850f0d96832babb4a6aa3f6c021ca6aec502c6f3558f2eb8a78b",
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-jitter-transition-verification.json": "6140ac25d2890faa2eb6963cff7476fa83a9f92c475ea3367fa7dc319ca98693",
+    "energy-orchestration/successors/solar-hakadi-jitter-transition-v1/results/study.json": "0c6a450d14665613ca2cb1e44010aa37100eb316e38debe8f10017937cdd1263",
+    "energy-orchestration/successors/solar-hakadi-offset-voltage-v1/run_join.py": "11535214b8e6f387bd3a523b91618c441d825b7dbdecaa78d1623223a0eeef0d",
+    "energy-orchestration/successors/solar-hakadi-shared-clock-v1/README.md": "9400d305d612cfca3407162e20fb39f92c5d59cc0ccc48342e32acb7d46a8161",
+    "energy-orchestration/successors/solar-hakadi-shared-clock-v1/freeze.json": "3d7801c4fabffe30cf6058cc7eee30a61075c57a081dbe7821f5ae4894ca04c5",
+    "energy-orchestration/successors/solar-hakadi-shared-clock-v1/protocol.json": "4ea120a8e7c128777e21e3e5767678549c585db9534268a99c8908ea2a9b75ed",
+    "energy-orchestration/successors/solar-hakadi-shared-clock-v1/results/first-attempt.json": "ddc73f3478002ae9898434730b03f52ba0d3ac2db288b12c91ec40da643dfb25",
+    "energy-orchestration/successors/solar-hakadi-shared-clock-v1/results/study.json": "142d087c551443ff51cad5dabc14de8531920e577d8694192a80fb747ddef8c3",
+    "energy-orchestration/successors/solar-hakadi-shared-clock-v1/run_shared_clock_join.py": "57819f9fd5445828e6b49e20b0e8db4f971a678ba49d2b757f3848481190d890",
+    "storage-density/docs/results/2026/12-04/hakadi-charge-2c-shared-clock-verification.json": "78184662279eccec0e64d4085d97458b18054da5f45aa8537505889e9e790aeb",
+    "storage-density/successors/hakadi-charge-2c-shared-clock-v1.0.1/freeze.json": "7db9142a119f08dfbafd1c30aad7bf722e1201c9a3a0771d210b751826530d7b",
+    "storage-density/successors/hakadi-charge-2c-shared-clock-v1.0.1/results/study.json": "5c0cda7a721fb060ba5be263c5a9cf95e2671e0e73cc189ae67112dfc76f94b7"
+  },
+  "freeze_sha256": "3d7801c4fabffe30cf6058cc7eee30a61075c57a081dbe7821f5ae4894ca04c5",
+  "gitless": true,
+  "independent_audit": {
+    "cases": 10,
+    "fixed_pair_continuous_common_fraction_and_cap_transfer": true,
+    "independent_square_transfers": 8,
+    "producer_json_only": true,
+    "status": "PASS",
+    "study_sha256": "142d087c551443ff51cad5dabc14de8531920e577d8694192a80fb747ddef8c3"
+  },
+  "logical_bytes": 133523,
+  "payload_bytes_copied": 0,
+  "producer_json_only": true,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 13,
+  "status": "PASS",
+  "study_sha256": "142d087c551443ff51cad5dabc14de8531920e577d8694192a80fb747ddef8c3",
+  "temporary_export_removed": true,
+  "wrong_pin_controls": {
+    "audit": "study",
+    "replay": "freeze"
+  }
+}

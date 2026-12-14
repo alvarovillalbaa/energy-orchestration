@@ -1,0 +1,66 @@
+{
+  "artifact_path": "energy-orchestration/successors/continuous-battery-feasibility-v1/results/study.json.artifact.json",
+  "artifact_sha256": "def11a73d542e6abc79af093cd01b8cbfadc46774fb8b9e549823619cbcece1a",
+  "dependencies": {
+    "jsonschema": "4.24.0",
+    "referencing": "0.30.2"
+  },
+  "environment": "Existing compatible interpreter, read-only; no new environment, installation or dependency changes",
+  "parent_artifact_ids": [
+    "EN-05:36080f8d387d116bcca7e50de7f94cc2b285aff13389ef36f651ffa53ff8c6e9",
+    "EN-03:87f8083486aabb1496bb0130ff80761bc3211a3b412b35d7479f337f19404db4"
+  ],
+  "payload_sha256": "6e1334bf5024004815a627594fd276ab7049aae70be74454a0cf47ff23f965ee",
+  "recorded_at": "2026-11-17T00:35:12.963867+00:00",
+  "scope": "Declared FND format, semantics, raw payload integrity and exact registered parent identities; no authentication, physical validation or copied source export.",
+  "status": "PASS_FND01_STRUCTURE_SEMANTICS_ACTUAL_PAYLOAD_AND_BOTH_PARENTS",
+  "tamper_rejections": [
+    {
+      "errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "kind": "payload_sha",
+      "refused": true
+    },
+    {
+      "errors": [
+        {
+          "code": "schema.const",
+          "message": "'0.1.0' was expected",
+          "path": "/schema_version"
+        }
+      ],
+      "kind": "schema_version",
+      "refused": true
+    },
+    {
+      "errors": [
+        {
+          "code": "schema.enum",
+          "message": "'unsupported' is not one of ['synthetic_fixture', 'simulated', 'measured', 'derived', 'literature']",
+          "path": "/evidence_class"
+        }
+      ],
+      "kind": "evidence_class",
+      "refused": true
+    },
+    {
+      "errors": [
+        {
+          "code": "schema.required",
+          "message": "'artifact_id' is a required property",
+          "path": ""
+        }
+      ],
+      "kind": "missing_identity",
+      "refused": true
+    }
+  ],
+  "validation_errors": [],
+  "validator_path": "research-contracts/src/research_contracts/validator.py",
+  "validator_sha256": "d4ea2e97d3104d800ae55299f56425086a97dd0418731ed63eeb6645edb7c8be"
+}

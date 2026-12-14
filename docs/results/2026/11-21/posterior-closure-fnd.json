@@ -1,0 +1,364 @@
+{
+  "FND_source_changed": false,
+  "artifacts": [
+    {
+      "path": "posterior-closure-freeze.artifact.json",
+      "sha256": "7c4d11c5b5d19e16938467f8583d518ab8542aa38e29f3068c25bceed32ef224"
+    },
+    {
+      "path": "posterior-closure-source-binding.artifact.json",
+      "sha256": "a327eaf7a6a2f200d99e65ba08a37f0e5116cb0285455482f92b29e7862a1f86"
+    },
+    {
+      "path": "posterior-closure-study.artifact.json",
+      "sha256": "038801cd1556025fdd992cb14045f8e3b1ce49ee42230fcf7d483743f2890de2"
+    },
+    {
+      "path": "posterior-closure-audit.artifact.json",
+      "sha256": "cd405af2c8146eb6a5d041f1454dd140b5b10e11c94297af26b16b3df43fa0e7"
+    },
+    {
+      "path": "posterior-closure-analysis.artifact.json",
+      "sha256": "5d3f7ad09e226c7d105f6923b345cd3157ddc908700aee49aa12f8facaab153e"
+    },
+    {
+      "path": "posterior-closure-active-pieces.artifact.json",
+      "sha256": "490f39520a39acde50a92f0ad5fe80ee7f558d65a16dc6880acabe411f5d0b5d"
+    },
+    {
+      "path": "posterior-closure-reliability.artifact.json",
+      "sha256": "982ea4382718f21277b331ed0384bca6ded9d81b08eba322f3d8654c28a72824"
+    },
+    {
+      "path": "posterior-closure-source-paths.artifact.json",
+      "sha256": "d72785e24920d35085e0afa637af1e28792ea82a855f8f44e213344cb430aa3e"
+    }
+  ],
+  "checks": [
+    {
+      "artifact": "freeze",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "artifact": "freeze",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "producer"
+    },
+    {
+      "artifact": "freeze",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_units",
+          "path": "units"
+        }
+      ],
+      "tamper": "units"
+    },
+    {
+      "artifact": "source-binding",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "artifact": "source-binding",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "producer"
+    },
+    {
+      "artifact": "source-binding",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_units",
+          "path": "units"
+        }
+      ],
+      "tamper": "units"
+    },
+    {
+      "artifact": "study",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "artifact": "study",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "producer"
+    },
+    {
+      "artifact": "study",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_units",
+          "path": "units"
+        }
+      ],
+      "tamper": "units"
+    },
+    {
+      "artifact": "audit",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "artifact": "audit",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "producer"
+    },
+    {
+      "artifact": "audit",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_units",
+          "path": "units"
+        }
+      ],
+      "tamper": "units"
+    },
+    {
+      "artifact": "analysis",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "artifact": "analysis",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "producer"
+    },
+    {
+      "artifact": "analysis",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_units",
+          "path": "units"
+        }
+      ],
+      "tamper": "units"
+    },
+    {
+      "artifact": "active-pieces",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "artifact": "active-pieces",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "producer"
+    },
+    {
+      "artifact": "active-pieces",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_units",
+          "path": "units"
+        }
+      ],
+      "tamper": "units"
+    },
+    {
+      "artifact": "reliability",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "artifact": "reliability",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "producer"
+    },
+    {
+      "artifact": "reliability",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_units",
+          "path": "units"
+        }
+      ],
+      "tamper": "units"
+    },
+    {
+      "artifact": "source-paths",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "artifact": "source-paths",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "producer"
+    },
+    {
+      "artifact": "source-paths",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_units",
+          "path": "units"
+        }
+      ],
+      "tamper": "units"
+    }
+  ],
+  "created_at": "2026-11-21T23:03:57.178187+00:00",
+  "native_admission": false,
+  "new_physical_dataset_claimed": false,
+  "status": "PASS",
+  "structured_tamper_refusals": 24
+}

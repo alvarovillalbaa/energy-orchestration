@@ -1,0 +1,115 @@
+{
+  "checks": [
+    {
+      "artifact": "freeze",
+      "codes": [
+        "payload.digest"
+      ],
+      "field": "payload_sha256"
+    },
+    {
+      "artifact": "freeze",
+      "codes": [
+        "path.unauthorized"
+      ],
+      "field": "payload_path"
+    },
+    {
+      "artifact": "freeze",
+      "codes": [
+        "version.mutable"
+      ],
+      "field": "producer_version"
+    },
+    {
+      "artifact": "source-binding",
+      "codes": [
+        "payload.digest"
+      ],
+      "field": "payload_sha256"
+    },
+    {
+      "artifact": "source-binding",
+      "codes": [
+        "path.unauthorized"
+      ],
+      "field": "payload_path"
+    },
+    {
+      "artifact": "source-binding",
+      "codes": [
+        "version.mutable"
+      ],
+      "field": "producer_version"
+    },
+    {
+      "artifact": "study",
+      "codes": [
+        "payload.digest"
+      ],
+      "field": "payload_sha256"
+    },
+    {
+      "artifact": "study",
+      "codes": [
+        "path.unauthorized"
+      ],
+      "field": "payload_path"
+    },
+    {
+      "artifact": "study",
+      "codes": [
+        "version.mutable"
+      ],
+      "field": "producer_version"
+    },
+    {
+      "artifact": "audit",
+      "codes": [
+        "payload.digest"
+      ],
+      "field": "payload_sha256"
+    },
+    {
+      "artifact": "audit",
+      "codes": [
+        "path.unauthorized"
+      ],
+      "field": "payload_path"
+    },
+    {
+      "artifact": "audit",
+      "codes": [
+        "version.mutable"
+      ],
+      "field": "producer_version"
+    },
+    {
+      "artifact": "analysis",
+      "codes": [
+        "payload.digest"
+      ],
+      "field": "payload_sha256"
+    },
+    {
+      "artifact": "analysis",
+      "codes": [
+        "path.unauthorized"
+      ],
+      "field": "payload_path"
+    },
+    {
+      "artifact": "analysis",
+      "codes": [
+        "version.mutable"
+      ],
+      "field": "producer_version"
+    }
+  ],
+  "envelopes": 5,
+  "fresh_installation": false,
+  "physical_validation": false,
+  "scope": "FND-01 schema/semantics and raw integrity only",
+  "status": "PASS",
+  "tamper_rejections": 15
+}

@@ -1,0 +1,65 @@
+{
+  "study": "en03/pv-causal-carry/1.0.0",
+  "status": "PASS",
+  "source": {
+    "dataset_doi": "10.48726/6hayh-x0h25",
+    "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "tolerance_receipt_sha256": "571b6a39de190c599c08ff266d54dcaebc367d1d58c637affeb4dd3c2a10c3fc",
+    "admitted_dates": 56,
+    "excluded_dates": 6,
+    "consecutive_run_lengths_days": [1, 2, 10, 43],
+    "observed_midnight_links_per_gate_arm": 52,
+    "deliverable_capacity_Wh": 346.5,
+    "round_trip_efficiency": "81/100"
+  },
+  "primary": {
+    "minimum_uniform_reduction_basis_points": {
+      "2100": {"mean_only": {"chronological": 13, "any_order": 115},
+        "mean_and_extrema": {"chronological": 0, "any_order": 16}},
+      "4620": {"mean_only": {"chronological": 74, "any_order": 119},
+        "mean_and_extrema": {"chronological": 21, "any_order": 39}}
+    },
+    "scheduled_reduction_kWh_rounded": {
+      "2100": {"mean_only": {"chronological": 1.470, "any_order": 13.002},
+        "mean_and_extrema": {"chronological": 0, "any_order": 1.809}},
+      "4620": {"mean_only": {"chronological": 8.366, "any_order": 13.454},
+        "mean_and_extrema": {"chronological": 2.374, "any_order": 4.409}}
+    },
+    "full_targets_feasible": {"chronological_gate_summary_arms": 1, "any_order_gate_summary_arms": 0},
+    "2100_extrema_full_target_run_initial_stock_Wh_rounded": [0, 0, 3.922109, 0]
+  },
+  "checks": {
+    "first_capture_python": "3.12.14",
+    "parent_daily_stock_bound_parity": "PASS",
+    "owner_unit_tests": 13,
+    "focused_method_tests_per_interpreter": 4,
+    "git_diff_check": "PASS",
+    "independent_audit": {
+      "status": "PASS",
+      "minima": 8,
+      "less_reduction_predecessors_rejected": 7,
+      "day_ledgers": 1344,
+      "simulated_midnight_links": 1284
+    },
+    "separate_gitless_source_tree": {
+      "python": "3.11.16",
+      "read_only_hardlinked_source_files": 88,
+      "logical_source_bytes": 8217202,
+      "source_manifest_sha256": "09a85c91235d74d3f8328cda65d21abb038c3b1cfafb18f20272d66d274b185b",
+      "source_hash_readback": "PASS",
+      "exact_replay": "PASS",
+      "independent_audit": "PASS",
+      "runtime_guards": ["socket creation denied", "DNS lookup denied", "file writes denied", "original workspace path denied"],
+      "negative_cases_rejected": ["wrong pin", "changed carry method", "changed terminal-tolerance result",
+        "changed EN-01 projection", "changed first-attempt marker", "false stationary-stock guarantee"],
+      "fresh_installation": false
+    }
+  },
+  "files_sha256": {
+    "successors/pv-causal-carry-v1/freeze.json": "b45c2cf1b81e4887147bf42b537fafafa2954fcba1709197abc4e870b58e281b",
+    "successors/pv-causal-carry-v1/results/first-attempt.json": "582dd6156b358225387006f21ebc00a315102e0ceb251ec34d5df0b2c8e1ed09",
+    "successors/pv-causal-carry-v1/results/study.json": "77ebba86c8556b1b83289936c99d283abfe7eaffc861c653c7a92778a221525e",
+    "docs/results/2026/11-26/pv-causal-carry-findings.md": "45819ab6d887dd01a8e37bf00425a7dcde41dc5112985bab33c97ff72d4bc335"
+  },
+  "scope": "Robust midnight handoff within the registered chronology or any order of the closed fixed-profile roster. The choice of service levels uses retrospective exact summaries. Unknown days, forecast errors and field equipment remain unverified."
+}

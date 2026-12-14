@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "studies": ["en03/pv-midnight-retention/1.0.0", "en03/pv-full-midnight-retention/1.0.0"],
+  "source": {
+    "doi": "10.48726/6hayh-x0h25",
+    "dataset": "https://data.taltech.ee/records/6hayh-x0h25",
+    "producer": "solar-capture",
+    "producer_projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "parent_efficiency_receipt_sha256": "e8856a55a0d959faa930df6fc0455ab573650b6250500c011883be68b1aeb439",
+    "admitted_dates": 56,
+    "excluded_dates": 6,
+    "observed_run_lengths": [1, 2, 10, 43],
+    "settlement_seconds": 10
+  },
+  "primary": {
+    "converter_W": 2100,
+    "summary": "mean_and_extrema",
+    "capacity_Wh": "693/2",
+    "standby_W": 1,
+    "minimum_efficiency_at_90_percent_retention_rounded": {"chronological": 0.8660770607, "any_order": 0.8869142595},
+    "boundary_at_90_percent_conversion": {
+      "chronological_retention_bracket": ["2995656687/8589934592", "187228543/536870912"],
+      "exact_chronological_retention": "5001886125/14342723194",
+      "exact_arbitrary_retention": "4718355792/7171361597",
+      "exact_arbitrary_replenishment_retention": "3145570528/5659917847",
+      "limiting_suffix_date": "2023-07-12",
+      "chronological_prefix_date": "2023-07-13",
+      "arbitrary_prefix_date": "2023-08-28",
+      "worst_closing_Wh_from_full": "7171361597/540000000",
+      "chronological_prefix_reserve_Wh": "4446121/960000",
+      "arbitrary_prefix_reserve_Wh": "98299079/11250000",
+      "independent_full_chronology_feasible_at_exact_handoff_ratio": true
+    },
+    "refined_retention_thresholds_below_one_half": 56,
+    "registered_cases_infeasible_at_full_retention": 19,
+    "registered_cases_feasible_at_zero_retention": 0,
+    "arbitrary_cases_limited_by_capacity_handoff": 30
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime_per_version": 3,
+    "focused_test_runtimes": ["3.11.16", "3.12.14"],
+    "independent_efficiency_thresholds": 80,
+    "independent_original_retention_slices": 80,
+    "independent_full_domain_retention_slices": 80,
+    "parent_no_loss_efficiency_controls": 16,
+    "minimum_openings_checked_at_efficiency_boundaries": 200,
+    "minimum_openings_checked_at_full_retention_boundaries": 154,
+    "isolated_study_export": {
+      "files": 158,
+      "logical_bytes": 10623222,
+      "byte_identical_replays": 2,
+      "replay_runtime": "3.11.16",
+      "independent_audits": 2,
+      "audit_runtime": "3.12.14",
+      "denial_probes": 5,
+      "tamper_refusals": 4
+    },
+    "native_unit_tests": 13,
+    "native_test_and_replay_python": "3.12.14",
+    "native_replay": {"retained_runs": 270, "decisions": 25920, "failed_runs": 0},
+    "workspace_unit_tests": 18,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/pv-midnight-retention-v1/freeze.json": "3a1974e8b7383f4ca9b0fcce83624a107859c291441933036a74f9e90ef54663",
+    "successors/pv-midnight-retention-v1/results/first-attempt.json": "8b75879237c2038bbeec2245ecf0765ab9f866d52684893c89f9fb856e63d4da",
+    "successors/pv-midnight-retention-v1/results/study.json": "d9a498683bee4d51b1624294c1d5df65cb11333777c04b3cadfbe884477c3fea",
+    "successors/pv-midnight-retention-v1/results/audit.json": "dcdf75256c115f6f6d642bf1714678cc296094783b2dcb4160a41d1dacf99c0d",
+    "successors/pv-midnight-retention-v1/full-retention-v1/freeze.json": "b55f052fef614dd49e09d29470aad671b798df40c743fe3f37067a5f8d2506bf",
+    "successors/pv-midnight-retention-v1/full-retention-v1/results/first-attempt.json": "bf6d78302cf02eaa7868ba4ba7d39d329f3bc87e18b1987540b8754347cd905c",
+    "successors/pv-midnight-retention-v1/full-retention-v1/results/study.json": "85e2a3fa74ec8a2d9de787b306aa093d7793c5c973fc7a51d65074ffada6225c",
+    "successors/pv-midnight-retention-v1/full-retention-v1/results/audit.json": "d0ae88430ec71f2eee4d46dcad9ca969a7041c24b53832af5f446a99ee0c63ae",
+    "successors/pv-midnight-retention-v1/full-retention-v1/results/export-manifest.json": "55efcdc2bffb4f0d26d1e1739cb5ab6e36b6e240e0d6bf2b26360e0d5a538a65",
+    "docs/results/2026/11-27/pv-midnight-retention-findings.md": "e20025255cf38ce1d1a88b71401fac0f5ea9bf531e5296318ab21365b1f8170b"
+  },
+  "scope": "Retained-stock and charge-efficiency model on inherited PV summaries and delivery commitments. Actual midnight loss, battery behavior during the day, prospective summary availability, and transfer to new installations remain unresolved."
+}

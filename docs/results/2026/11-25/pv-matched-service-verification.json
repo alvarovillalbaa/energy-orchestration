@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "version": "en03/pv-matched-service/1.0.0",
+  "dataset_doi": "10.48726/6hayh-x0h25",
+  "inputs": {
+    "producer": {"version": "en01/pv-causal-bands/1.0.0", "result_sha256": "7432c706879510acbe63daf2ab058009f9890b9024bee782610e1b70cb204039"},
+    "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "reserve_result_sha256": "ec91a7c76efa0939d3f6eea9a27447c6bbba4c0dba8f2899d0817469ab1276a0",
+    "carry_parent_freeze_sha256": "b6d89bb6078911731545a7487eb9410f5100f9a8fd3f46061f002c2c4221dda7",
+    "carry_parent_result_sha256": "e9258ab700d82174275d561ac604ab32a3409c79ff01c2f5e29b77e0f7d87cfe"
+  },
+  "freeze": {
+    "path": "successors/pv-matched-service-v1/freeze.json",
+    "sha256": "62d3fdea47461f8e32e7b82fd646c444082957c28beb97d054947de20336b28d"
+  },
+  "first_attempt": {
+    "path": "successors/pv-matched-service-v1/results/first-attempt.json",
+    "sha256": "cdcfd6bf28b6ba721d7594e304da6b90f9a74e6331a5bcdcb42ed5744b98d88d"
+  },
+  "result": {
+    "path": "successors/pv-matched-service-v1/results/study.json",
+    "sha256": "be1b72acbc4b2b8feaa7299f65eb3ecdc7de6dc838a49e3919e2a96578b67fc1",
+    "calibration_days": 15,
+    "calibration_windows": 4303,
+    "heldout_calendar_days": 62,
+    "heldout_gap_free_scored_days": 57,
+    "heldout_chains": 67,
+    "heldout_windows": 17781,
+    "equal_request_checks_by_chain": 67,
+    "verified_dispatch_bins": 4267440,
+    "bin_certificate": "Local AC and stock feasibility and attainment of both cumulative-service upper bounds"
+  },
+  "checks": {
+    "focused_unit_tests_passed": 4,
+    "owner_unit_tests_passed": 13,
+    "workspace_unit_tests_passed": 18,
+    "owner_main_study_replayed": {"runs": 270, "decisions": 25920, "failed_runs": 0},
+    "owner_git_diff_check": "PASS",
+    "gitless_cross_repository_export": {
+      "status": "PASS",
+      "capture_python": "3.12",
+      "replay_python": "3.11.16",
+      "files": 16,
+      "bytes": 4271878,
+      "socket_and_dns_probes_denied": 2,
+      "result_byte_identical": true,
+      "wrong_external_pin_and_changed_projection_rejected": true
+    }
+  },
+  "scope": "Modeled dispatch from empty stock on one inverter archive, with observed AC means as constant ten-second inputs. Uniform value per Wh delivered, no terminal stock value, and no inventory through unobserved gaps. Exact equal-request chain scaling is retrospective."
+}

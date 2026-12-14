@@ -1,0 +1,161 @@
+{
+  "cells_per_series_string": 2,
+  "charge_AC_W": "809290368017/798000000",
+  "charge_efficiency": "9/10",
+  "charge_window_ms": 10000,
+  "current_bias_bound_A": "1/100000",
+  "pack_terminal_requirement_W": "2427871104051/2660000000",
+  "quarter_ms": 2500,
+  "reserve_target_pack_W": "2430531104051/2660000000",
+  "reserve_W": 1,
+  "tolerance_A": "1/10000",
+  "voltage_bias_bound_V": "1/20000",
+  "voltage_tick_V": "1/10000",
+  "preceding_discharge_label_C": 2,
+  "kind": "post_2c_archive_charge_coordinate_coverage",
+  "producer_study": "en02/hakadi-charge-2c-progress/1.0.0",
+  "support": "outer projection of the fixed TalTech power and quarter-current screen to separate recharge input coordinates, with the inherited ±25.8 ms start and ±20 ms channel-lag witness",
+  "status": "PASS",
+  "scope": {
+    "common_origin_hypothesis": "the same series current accumulates from the first observed recharge sample of each trace",
+    "charge_progress_coordinate": "cumulative terminal charge since the first observed sample of each post-2C recharge",
+    "work_progress_coordinate": "gross terminal input work since each first observed recharge sample with nominal channel alignment",
+    "dispatch_stock_coordinate": "AC-deliverable energy"
+  },
+  "dispatch_stock_AC_requirement_Wh": "814529999/15000000",
+  "count": 83,
+  "witness_pack_nominal_terminal_input_Wh": [
+    "122493717459898839320551250473/180503838720000000000000000",
+    "122496087288127278056858087897/180503838720000000000000000"
+  ],
+  "witness_cell_2_minus_cell_1_charge_Ah": [
+    "33198817510782427/248217600000000000",
+    "99654003487589957/744652800000000000"
+  ],
+  "rows": [
+    {
+      "cap_V": "101/25",
+      "surviving_pair_boxes": 109,
+      "minimum_mismatch_enclosure_Ah": [
+        "75474565747/568125000000",
+        "33198817510782427/248217600000000000"
+      ],
+      "common_archive_origin_status": "excluded",
+      "per_cell_outer_bounds": [
+        {
+          "bias_enclosed_charge_Ah": [
+            "72444780499/60000000000",
+            "5504138755997/4545000000000"
+          ],
+          "elapsed_ms": [
+            3156581,
+            3165856
+          ],
+          "nominal_charge_Ah": [
+            "17386873583/14400000000",
+            "1100819757413/909000000000"
+          ],
+          "nominal_terminal_input_Wh": [
+            "12228394279379/3200000000000",
+            "84506663823276466361/22034160000000000000"
+          ],
+          "nominal_charge_fraction_of_observed_phase": [
+            "17386873583/21697786388",
+            "2201639514826/2739345531485"
+          ]
+        },
+        {
+          "bias_enclosed_charge_Ah": [
+            "48767540719759/36360000000000",
+            "9779537367989/7272000000000"
+          ],
+          "elapsed_ms": [
+            3520551,
+            3529720
+          ],
+          "nominal_charge_Ah": [
+            "4876789629541/3636000000000",
+            "1955893213529/1454400000000"
+          ],
+          "nominal_terminal_input_Wh": [
+            "157600984733368009/36360000000000000",
+            "948734306549136797/218160000000000000"
+          ],
+          "nominal_charge_fraction_of_observed_phase": [
+            "4876789629541/5513529499586",
+            "9779466067645/11027058999172"
+          ]
+        }
+      ],
+      "pack_nominal_terminal_input_outer_Wh": [
+        "14915887788088780356637/22034160000000000000",
+        "2494536468308908300027/3672360000000000000"
+      ]
+    },
+    {
+      "cap_V": "1019/250",
+      "surviving_pair_boxes": 943,
+      "minimum_mismatch_enclosure_Ah": [
+        "4686116851207/36360000000000",
+        "33198817510782427/248217600000000000"
+      ],
+      "common_archive_origin_status": "excluded",
+      "per_cell_outer_bounds": [
+        {
+          "bias_enclosed_charge_Ah": [
+            "667632843509/568125000000",
+            "49798011357/40400000000"
+          ],
+          "elapsed_ms": [
+            3073494,
+            3221435
+          ],
+          "nominal_charge_Ah": [
+            "4272881240747/3636000000000",
+            "8963576971273/7272000000000"
+          ],
+          "nominal_terminal_input_Wh": [
+            "806698116599468233/218160000000000000",
+            "86349140601197683487/22034160000000000000"
+          ],
+          "nominal_charge_fraction_of_observed_phase": [
+            "4272881240747/5478691062970",
+            "8963576971273/10957382125940"
+          ]
+        },
+        {
+          "bias_enclosed_charge_Ah": [
+            "48767540719759/36360000000000",
+            "5548917701031/4040000000000"
+          ],
+          "elapsed_ms": [
+            3520551,
+            3603589
+          ],
+          "nominal_charge_Ah": [
+            "4876789629541/3636000000000",
+            "4993989534679/3636000000000"
+          ],
+          "nominal_terminal_input_Wh": [
+            "157600984733368009/36360000000000000",
+            "49190883033726200633/11017080000000000000"
+          ],
+          "nominal_charge_fraction_of_observed_phase": [
+            "4876789629541/5513529499586",
+            "4993989534679/5513529499586"
+          ]
+        }
+      ],
+      "pack_nominal_terminal_input_outer_Wh": [
+        "7438377973687674403403/11017080000000000000",
+        "18892488560627818709/27270000000000000"
+      ]
+    }
+  ],
+  "source_sha256_from_workspace": {
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-charge-2c-channel-lag-sizing.json": "2ea4b779eac59e149d9cec30e12105fd72f9e3771be1101d232565accc71edbd",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-2c-progress-verification.json": "57c7b30cff63c2f6d3ed4a29cdac60e1e182516a7a8b2a4e72cc71cccbb96a56",
+    "storage-density/successors/hakadi-charge-2c-progress-v1/freeze.json": "de658a586556ee91d995df385f8c888068d1431f88218cdb85e332b780c4cf6a",
+    "storage-density/successors/hakadi-charge-2c-progress-v1/results/study.json": "e7c99e9a3d744c71b62b9d335b9e809785f47b5a9899a4d84c61b63eae92328d"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "FAIL",
+  "checks": [
+    {
+      "condition": 0,
+      "status": "PASS",
+      "report": {
+        "verified_quarter_transforms": 7184,
+        "grouped_exact_applications": 365482,
+        "unique_polygon_queries": 7184,
+        "memoized_polygon_queries": 0
+      },
+      "error": null,
+      "elapsed_s": 24.581460083005368
+    },
+    {
+      "condition": 1,
+      "status": "FAIL",
+      "report": null,
+      "error": {
+        "type": "TimeoutError",
+        "reason": "independent condition 120 s budget"
+      },
+      "elapsed_s": 120.14174300000013
+    }
+  ],
+  "scope": "Pre-freeze independent checks of both already retained v1 conditions; not the complete six-condition study."
+}

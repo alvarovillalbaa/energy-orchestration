@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "version": "en03/pv-stock-carry/1.0.0",
+  "producer_result_sha256": "7432c706879510acbe63daf2ab058009f9890b9024bee782610e1b70cb204039",
+  "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+  "parent_result_sha256": "ec91a7c76efa0939d3f6eea9a27447c6bbba4c0dba8f2899d0817469ab1276a0",
+  "freeze_sha256": "b6d89bb6078911731545a7487eb9410f5100f9a8fd3f46061f002c2c4221dda7",
+  "first_attempt_sha256": "74c00efebd5bb5517233b9e1c3e4bb84ba023f04a831a2381e246d8951bd9a96",
+  "study_sha256": "e9258ab700d82174275d561ac604ab32a3409c79ff01c2f5e29b77e0f7d87cfe",
+  "scientific_checks": {
+    "heldout_calendar_days": 62,
+    "gap_free_scored_days": 57,
+    "admitted_chains": 67,
+    "reconciled_source_windows": 17781,
+    "historical_zero_drift_roots_checked": 17781,
+    "chain_arm_efficiency_inventory_certificates": 402,
+    "telescoping_mean_chain_identities": 67,
+    "primary_efficiency_balanced_meets_both_criteria": true,
+    "certificate": "Exact range and attaining opening stock checked by an independent backward feasible-interval pass. Reject one tick below each positive minimum.",
+    "focused_checks": ["historical balance root", "repeated drift and cancellation", "minimal inventory witness", "modified source bytes refused"]
+  },
+  "byte_identical_capture_and_replay": ["Python 3.12 local", "Python 3.11 socket-and-DNS-denied cross-repository export"],
+  "gitless_export": {"files": 10, "bytes": 3722842, "network_denial_checks": 2, "producer_code_required": false},
+  "native_checks": {
+    "unit_tests_passed": 13,
+    "main_study_replayed": {"runs": 270, "failed_runs": 0, "decisions": 25920},
+    "git_diff_check": "PASS"
+  },
+  "boundary": "Modeled no-spill storage on measured ten-second inverter means. Continuous inventory across supported windows, one hindsight opening per chain, no overnight or gap carry. Schedules deliver different AC energy totals."
+}

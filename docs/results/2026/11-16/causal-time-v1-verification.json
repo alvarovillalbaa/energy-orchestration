@@ -1,0 +1,102 @@
+{
+  "artifacts_sha256": {
+    "successors/causal-time-v1/README.md": "42119a496a2ec8d12295eb0c62e5807f6e8a87126eecc974a389621a143aa5d9",
+    "successors/causal-time-v1/baseline-binding.json": "54925adab6d804eb10f63bc5e5b223da659b6ee3aa48e38901035e0ebc113212",
+    "successors/causal-time-v1/protocol.json": "ce2a86564036d79e178a62d0d427a57b701af54f7c16453179fddf2ba92372de",
+    "successors/causal-time-v1/results/counterexample.json": "41a3898bb894a6336b9b9f4c840495bc038a3f02e19782b1da72e183541de113",
+    "successors/causal-time-v1/results/demo.json": "c940653f21cfed56c4e7d70a231bb0795e50bcc3c4dffb1eb97f82c6c1eff909",
+    "successors/causal-time-v1/results/equivalence.json": "2f434ed3079d905a142fda4fa5f89f00753c1b28b51ac035d2fb63335a64ab70",
+    "successors/causal-time-v1/results/initial-binding-refusal.json": "d0854da2411aadf79b7fb3f7502a99f11fb200ff80283320906b7aa47490bacf",
+    "successors/causal-time-v1/src/causal_energy_v1.py": "edbdb05d874e8bd6f7584086d4c15165165dd195df7724a7b85f84c3b6436e3a",
+    "successors/causal-time-v1/tests/test_causal_time.py": "d19f425a971328621c5731821df4de144b8b5460aefba6b9f0b58c188da1457c"
+  },
+  "baseline_commit": "da1ad4df12bcb0e9411cbfd34b3db4bdc881353e",
+  "checks": [
+    {
+      "check": "Focused successor regressions",
+      "result": "PASS",
+      "tests": 10
+    },
+    {
+      "check": "Original standard-library unit suite",
+      "result": "PASS",
+      "tests": 13
+    },
+    {
+      "check": "Original retained-study replay",
+      "command": "PYTHONPATH=src python3.12 experiments/study.py replay",
+      "decisions": 25920,
+      "exit_code": 0,
+      "failed_runs": 0,
+      "result": "PASS",
+      "runs": 270
+    },
+    {
+      "actions_and_score_vectors_equal": true,
+      "check": "New bounded equivalence matrix",
+      "comparisons": 18,
+      "decisions": 216,
+      "result": "PASS"
+    },
+    {
+      "check": "Successor retained demo source/normalization/action replay",
+      "decisions": 8,
+      "result": "PASS"
+    },
+    {
+      "check": "Original frozen archive",
+      "original_freeze_or_archive_rewritten": false,
+      "original_member_hashes_verified": 16,
+      "owner_terminal_newline_normalized_paths": 14,
+      "result": "PASS"
+    },
+    {
+      "check": "Exact current release source binding",
+      "current_files": 16,
+      "result": "PASS"
+    },
+    {
+      "check": "Authored-file whitespace and local links",
+      "files": 10,
+      "links": 10,
+      "result": "PASS"
+    }
+  ],
+  "limits": [
+    "Forecast issuance claims are structurally validated; independent proof of actual forecast vintage is not provided.",
+    "Existing synthetic data, lattice physics and controller/terminal conditions unchanged.",
+    "Bounded equivalence cases are not new independent observations or a timing/performance benchmark.",
+    "No provider, physical actuator, empirical calibration, deployment or economic improvement claim.",
+    "No dependencies installed, no commits/pushes/PRs, no source/config freezes regenerated."
+  ],
+  "recorded_at_utc": "2026-11-16T19:24:02.995895+00:00",
+  "retained_failures": [
+    "successors/causal-time-v1/results/counterexample.json",
+    "successors/causal-time-v1/results/initial-binding-refusal.json"
+  ],
+  "scope": "Versioned causal timestamp admission and source-bound run/replay; existing controller/physics unchanged",
+  "source_binding": {
+    "baseline_binding_sha256": "54925adab6d804eb10f63bc5e5b223da659b6ee3aa48e38901035e0ebc113212",
+    "files": {
+      "docs/system-boundary.md": "0c4aa44d3a21323d9dd7d7bbfad8655bffeeb8599077cf080cd1cf31ad116b2e",
+      "experiments/README.md": "5e701d72b1b1c2da165424ea4bf23548eddf09935874cb66f32a993c9d5763d6",
+      "experiments/export_contracts.py": "6f674432c23c014c1917145d901c8dc2c049e54824a7c40e44a38846ad191db0",
+      "experiments/protocol.json": "1aed4f06adc06122e31bafd081f98f088c4fb2b253fd09e0d3fdc08d3030b714",
+      "experiments/study.py": "bc8df30487719b3de447c2b8792d8cd9bbe07f541a4d831ad2b03308631eae61",
+      "experiments/verify.py": "21589039322ebf63469b71fd8c47725926953c529c2a276a898c66f847419781",
+      "pyproject.toml": "cb97b5f77b405afb401fca5ac968dc1fe9001f9f0f0f63500297b44eb839e126",
+      "src/energy_orchestration/__init__.py": "e87084260481543ebca7732b7dd73ff43a15138838677c6e843897aa6f025385",
+      "src/energy_orchestration/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "src/energy_orchestration/cli.py": "11c3a71d71dc00e21316d6a8f230c133a1d0b47ed8584301296e64451cbbae91",
+      "src/energy_orchestration/controllers.py": "5cadb9be855af832529cd00ff8e635c583a0ae5f3db5e63cc37db4553da67044",
+      "src/energy_orchestration/model.py": "4e7edadea0cbaefff18b01c7a97e8bce7cdba6ede8f45aaf620222ca2a060eac",
+      "src/energy_orchestration/physics.py": "749a7a87df9afcbb527e3acfe78c2004c0dd4169e60c91d609a9ac5bccd1b0be",
+      "src/energy_orchestration/runner.py": "9c94fb59d070447fceea340eeafcebc08a87b51efc9144211777ddb8dc200df5",
+      "src/energy_orchestration/simulator.py": "a95ecf229d65941da1baf3e1b03813367a809977a034f470f4dd04ae4151e0a0",
+      "tests/unit/test_dispatch.py": "402492940dc48fb8d5800737d9f6c1dd7c318e9ae6885fd2e3651f403b18adde"
+    },
+    "freeze_sha256": "e9b9f46b0600bbab5479dab17d6862a1e03378e24afe4c368e0160549731a772",
+    "original_archive_sha256": "1f9bbc9070b595ef17f320ad551771943349884139debfe89878334a77a506fc",
+    "successor_sha256": "edbdb05d874e8bd6f7584086d4c15165165dd195df7724a7b85f84c3b6436e3a"
+  }
+}

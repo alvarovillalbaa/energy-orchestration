@@ -1,0 +1,19 @@
+{
+  "codec": "Standard-library XZ/LZMA preset6, 8 MiB dictionary; denominator, rational, affine-piece, function and lattice-table pools.",
+  "parent_compressed_cap_bytes": 8388608,
+  "recorded_at": "2026-11-18T19:21:32.449567+00:00",
+  "schema_version": "continuous-import-optimum-storage-plan/1.0.1",
+  "scope": "Storage-only allocation and equivalent independent-check implementation, no new physical observations or numerical retuning. Original source/evidence is preserved. Total new retained science is bounded by the original artifacts plus 16 MiB successor output; logs/maps are bounded separately.",
+  "storage_guard": "Reserve remains failed; no source copy, install, environment, large build or physical operation.",
+  "successor_compressed_cap_bytes": 16777216,
+  "unchanged": [
+    "exact optimizer/value-function source hashes",
+    "all six conditions and both arms",
+    "full Bellman and witness verification obligations",
+    "physical coefficients, numerical gates and terminal stocks",
+    "512-piece and 120 s per-condition kernel budgets",
+    "64 MiB expanded artifact bound",
+    "all original v1 files and its resource refusal"
+  ],
+  "why": "The first two complete intermediate certificates already consume 7637067 gzip bytes. Lossless pooling and XZ were measured on those exposed payloads; full branch/quarter evidence is retained rather than omitted. The successor allocation is fixed before its six-condition capture."
+}

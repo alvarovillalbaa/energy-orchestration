@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "study": "en03/metered-export-bounds/1.0.0",
+  "scope": "Sharp nominal-hour bounds given separate published directional energy counters, authored rates and a declared direction convention. No observed subhour trajectory or curtailment result.",
+  "source": {
+    "release": "https://data.open-power-system-data.org/household_data/2020-04-15",
+    "meter_receipt_sha256": "e3a9e76b64ad6775f8cfc4a3b3a6fc3bedb376c3105d482f66a4ed8d451cf281",
+    "complete_household_days": 627,
+    "nominal_hours_on_complete_days": 15048,
+    "source_hours_with_both_directions_positive": 4912
+  },
+  "tallinn_follow_up_acquisition": {
+    "record": "https://data.taltech.ee/records/6hayh-x0h25",
+    "local_transport": "curl -LsS with bounded time and response size",
+    "curl_error_code": 6,
+    "outcome": "DNS resolution failed before retrieving the container listing. The study uses the retained CoSSMic counters."
+  },
+  "primary": {
+    "cap_kW": 2.1,
+    "export_rate_kW": 6,
+    "import_rate_kW": 12,
+    "direction_mode": "exclusive",
+    "compatible_hours": 14996,
+    "incompatible_hours": 52,
+    "mixed_direction_hours": 4911,
+    "net_first_below": 2992,
+    "net_first_above": 126,
+    "directional_first_above": 142,
+    "pooled_attainable_kWh_rounded": [1912.955, 4711.499],
+    "pooled_net_first_kWh_rounded": 4365.345,
+    "pooled_directional_first_kWh_rounded": 4712.868
+  },
+  "checks": {
+    "frozen_files": 6,
+    "capture_python": "3.12.14",
+    "independent_input_reconstruction": true,
+    "hour_grid_cases_checked": 270864,
+    "sharp_endpoint_witnesses": 537060,
+    "verified_summary_groups": 72,
+    "gitless_replay": {
+      "python": "3.11.16",
+      "files": 23,
+      "bytes": 16839852,
+      "socket_and_dns_probes_denied": 2,
+      "byte_identical": true,
+      "independent_audit_replayed": true
+    },
+    "wrong_pin_duplicate_freeze_duplicate_capture_and_changed_protocol_refused": true,
+    "successor_unit_tests_per_interpreter": 3,
+    "owner_unit_tests": 13,
+    "owner_git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/metered-export-bounds-v1/freeze.json": "48084f1d0772adcd49395a0c5a8be5c1f0acf96e5cc8f6ded48df3b41a124171",
+    "successors/metered-export-bounds-v1/results/first-attempt.json": "152335ccde6a37086f39901b3c79fd0adc0ec3f87d0825e6332e36d079484f7d",
+    "successors/metered-export-bounds-v1/results/study.json": "b284e0029a83e834b09efa9b32fd17cfc6c5ab02e60e5813074cad03cfc8b863",
+    "docs/results/2026/11-26/metered-export-bounds-findings.md": "87fb610c42c23db2bbe3a2d271cd9b2a7ff568c7cc87f5bbf4dc02c8931f166b"
+  }
+}

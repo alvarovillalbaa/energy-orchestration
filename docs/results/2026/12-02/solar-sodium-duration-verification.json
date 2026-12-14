@@ -1,0 +1,62 @@
+{
+  "controls": {
+    "solar-capture/successors/pv-slew-local-stock-v1/results/study.json": "altered bytes refused",
+    "storage-density/successors/hakadi-terminal-window-exchange-v1/results/terminal-windows.json": "altered bytes refused"
+  },
+  "denial_probes": [
+    "socket creation",
+    "original workspace read"
+  ],
+  "files_sha256": {
+    "energy-orchestration/successors/solar-sodium-duration-v1/README.md": "5e55288ec6248cb1ece0ebc4db09cd890771347fc2efe3ccb706504fdff73bbc",
+    "energy-orchestration/successors/solar-sodium-duration-v1/freeze.json": "42ebc0891b8bf2b5da224301f102e366c33b2fbdd1f931a5902ab1851fd122c8",
+    "energy-orchestration/successors/solar-sodium-duration-v1/protocol.json": "3781b519e608f68ec025981c4c4612e96ebf563317f88b634069265e0b65b749",
+    "energy-orchestration/successors/solar-sodium-duration-v1/results/first-attempt.json": "70c3d3119cc164b36d6ecf7c25908750a15c5d85ec0a1ac0e4c779385de54838",
+    "energy-orchestration/successors/solar-sodium-duration-v1/results/study.json": "a4b0b2e47dc10de0410a701d220ab273726bcfc5967c3a5c88fcc90d939d0043",
+    "energy-orchestration/successors/solar-sodium-duration-v1/run_duration.py": "92fc87c81eebe8fdddcea320aa66148ffa4a29698064c9ad5e8ea645c1db0b2a",
+    "energy-orchestration/successors/solar-sodium-duration-v1/tests/test_duration.py": "9bd64303296afe0677992ce8d896a6235251e9bc1d40c363f44f3e7a67140529",
+    "solar-capture/docs/results/2026/11-28/pv-slew-converter-verification.json": "943ca41a896f68e7fedc528f8a77e94a57c1f4e1df56fc89b9468d49f0382cee",
+    "solar-capture/successors/pv-slew-local-stock-v1/results/study.json": "91b354ecf135de381cec2accde5a33dcc0cc3fde1776b5ce2a560f2c79a2f465",
+    "storage-density/docs/results/2026/12-02/hakadi-terminal-window-exchange-verification.json": "d15e1ca582250fd2dc18b053c891d9a2cfbb6b426a24c3e622eb743b83aff4c4",
+    "storage-density/successors/hakadi-terminal-window-exchange-v1/artifact-manifest.json": "8f43d02f6ee8afde40b55a62b645ff7292826ad056ee9c29da3f2ec9779d0153",
+    "storage-density/successors/hakadi-terminal-window-exchange-v1/results/terminal-windows.json": "59a8d07863a07af7f6854b1cf95db097a262355f18f9c1d1917f08402018aa28"
+  },
+  "freeze_sha256": "42ebc0891b8bf2b5da224301f102e366c33b2fbdd1f931a5902ab1851fd122c8",
+  "gitless": true,
+  "independent_audit": {
+    "action": "audit",
+    "grid_rows_checked": 1404,
+    "runtime": "Python 3.12.14",
+    "status": "PASS",
+    "study_sha256": "a4b0b2e47dc10de0410a701d220ab273726bcfc5967c3a5c88fcc90d939d0043",
+    "traces": 4
+  },
+  "replay": {
+    "action": "replay",
+    "grid_rows_checked": 1404,
+    "runtime": "Python 3.11.16",
+    "status": "PASS",
+    "study_sha256": "a4b0b2e47dc10de0410a701d220ab273726bcfc5967c3a5c88fcc90d939d0043",
+    "traces": 4
+  },
+  "stage_removed": true,
+  "staged_bytes": 301828,
+  "status": "PASS",
+  "study_sha256": "a4b0b2e47dc10de0410a701d220ab273726bcfc5967c3a5c88fcc90d939d0043",
+  "scope": "The screening consumer replayed from the exact declared producer files alone. Producer readback and consumer arithmetic are different checks.",
+  "units": {
+    "input_cutoff": "mV",
+    "work": "Wh",
+    "converter": "W",
+    "reported_duration": "min"
+  },
+  "tests": {
+    "energy_orchestration_unit_tests": 13,
+    "storage_density_unit_tests": 25,
+    "consumer_focused": {
+      "Python 3.11": 2,
+      "Python 3.12": 2
+    }
+  },
+  "producer_fnd01_manifest": "PASS"
+}

@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "study": "en03/pv-common-opening/1.0.0",
+  "scope": "Exact scenario-independent opening-stock bands and integer service-factor optima with trace-dependent dispatch. The intersection across dates is retrospective.",
+  "source": {
+    "producer_version": "en01/pv-ten-second-ramps/1.0.0",
+    "dataset_doi": "10.48726/6hayh-x0h25",
+    "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "parent_receipt_path": "docs/results/2026/11-26/pv-summary-bounds-verification.json",
+    "parent_receipt_sha256": "40f3ffa4449b5fded183b9572a0ab296a54b1b8775acb684d87a38a6564f5da0",
+    "complete_days": 56,
+    "excluded_days": 6,
+    "deliverable_capacity_Wh": 346.5,
+    "round_trip_efficiency": "81/100"
+  },
+  "primary": {
+    "gate_W": 2100,
+    "summary": "mean_and_extrema",
+    "common_per_day_guarantee_matches_parent_dates": 56,
+    "common_per_day_mean_guarantee_pct_rounded": 80.90,
+    "half_stock_mean_guarantee_pct_rounded": 80.46,
+    "half_stock_dates_below_parent": 12,
+    "half_stock_maximum_loss_basis_points": 365,
+    "minimum_single_opening_worst_loss_basis_points": 16,
+    "example_single_opening_Wh": 7.5,
+    "optimal_opening_band_Wh_exact": ["19773645091/2700000000", "3370394329/432000000"],
+    "one_basis_point_less_loss_infeasible": true
+  },
+  "worst_loss_basis_points_by_gate_W": {
+    "2100": {"mean_only": 115, "mean_and_extrema": 16},
+    "4620": {"mean_only": 119, "mean_and_extrema": 39}
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "frozen_files": 6,
+    "independent_endpoints": 2688,
+    "explicit_exact_inventory_closures": 2688,
+    "independent_cohort_intersections": 8,
+    "daily_common_guarantees_unchanged": 224,
+    "gitless_replay": {
+      "python": "3.11.16",
+      "files": 35,
+      "bytes": 4271419,
+      "socket_and_dns_probes_denied": 2,
+      "byte_identical": true,
+      "independent_audit_replayed": true,
+      "negative_checks": 5
+    },
+    "successor_unit_tests_per_interpreter": 3,
+    "consumer_unit_tests": 13,
+    "producer_unit_tests": 20,
+    "consumer_native_runs_replayed": 270,
+    "consumer_native_decisions_replayed": 25920,
+    "consumer_native_failed_runs": 0,
+    "consumer_git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/pv-common-opening-v1/freeze.json": "9804322c7e08c131424c6d02eb95c53d8b2a8b79b7f5c37ae1b84f90eadf3fd5",
+    "successors/pv-common-opening-v1/results/first-attempt.json": "a335674564833289100141ea36d5d4e0c340329a6a0ccd8398eaf3ff8fa2af79",
+    "successors/pv-common-opening-v1/results/study.json": "d49edcf3beeb67923bed8ad3f574b7d1b3d4b97fde881842ce1b65af4ae16f70",
+    "docs/results/2026/11-26/pv-common-opening-findings.md": "6321dd511eb50a919b07bc903ac9c4a14882541af1115a53c0c3ced846c041d7"
+  }
+}

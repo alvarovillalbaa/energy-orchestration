@@ -1,0 +1,44 @@
+{
+  "assumed_ideal_current_hour_meter": true,
+  "counts": {
+    "compared_hour_pairs": 135432,
+    "complete_days": 627,
+    "dispatched_hours": 270864,
+    "longest_run_days": 167,
+    "positive_peak_days": 623,
+    "runs": 27,
+    "site_days": 1098,
+    "unavailable_days": 471
+  },
+  "files_sha256": {
+    "energy-orchestration/docs/results/2026/11-25/metered-peak-floor-development.json": "020a2fc3cce4ffb5eb87dfb6999793e6375c6b97ff5a9ded0822d716ec802a12",
+    "energy-orchestration/docs/results/2026/11-25/metered-peak-floor-findings.md": "d323d00ed6c13ea64d57b98df47d9675fcb67e1256643f3476c53a3b2a298850",
+    "energy-orchestration/docs/results/2026/11-25/metered-peak-floor-first.json": "35c9bcc3fe0b5179a08be0f1e325f0c073a031d0dc1b7032efaf79e27932f05e",
+    "energy-orchestration/docs/results/2026/11-25/metered-peak-floor-native.json": "f6c1bb658e604edae7f48d09168ca743f5bb2b85958e72b870771c6880f96cbd",
+    "energy-orchestration/docs/results/2026/11-25/metered-peak-floor-python311.json": "50b5b67a6ca1c2889e32c21584b5984fa19f3e6debacc675cbd8e394a30c845d",
+    "energy-orchestration/docs/results/2026/11-25/metered-peak-floor-python312.json": "34214a3d7ae3d5ac98d13f035a9a3d5e2a03cce0937a29444b3d9938d9cc1bcb",
+    "energy-orchestration/docs/results/2026/11-25/metered-peak-floor-workspace.json": "733e6f74eb9c29980cc6fb2d50a3298e44e335b86da9b67523ca23d8b2457f45",
+    "energy-orchestration/successors/metered-peak-floor-v1/README.md": "2af4958f4180c661c67f7b29e83455c44446d2d79e8403480f023946d41b69b1",
+    "energy-orchestration/successors/metered-peak-floor-v1/battery_audit.py": "138cb4234f5a708a696ad7a4b857601924f641e8f8102ff96377fc97ae9945b3",
+    "energy-orchestration/successors/metered-peak-floor-v1/freeze.json": "72b3f4f5a45f184415eb02937b81d091ae76118a533e15167429640a308911bb",
+    "energy-orchestration/successors/metered-peak-floor-v1/policy.py": "677113d59f0544da6a3b66aee7c75cce07db2d12e2d51b308fd792d2a5d72560",
+    "energy-orchestration/successors/metered-peak-floor-v1/protocol.json": "17b7aecca002fc65394ce57f449440b3523b251055b9fb9a0a4e70c99ccff550",
+    "energy-orchestration/successors/metered-peak-floor-v1/results/audit.json": "e8301872f425922477f278845cbfb66999a9105c13febd33bccab8ca2ba43ac9",
+    "energy-orchestration/successors/metered-peak-floor-v1/results/first-attempt.json": "03166cacaf0f50dbf76871ec3de4b53778fb20d97b5e6924040374c6628b1c57",
+    "energy-orchestration/successors/metered-peak-floor-v1/results/study.json": "c0437e1cfc500a50773f1f3bea0aa464b0fb59c68acfb02d37b00758f7416029",
+    "energy-orchestration/successors/metered-peak-floor-v1/run.py": "9d208413cf4b3cfa324cc76acb8ced3348e45bcf0585315898d712c003901954",
+    "energy-orchestration/successors/metered-peak-floor-v1/tests/test_policy.py": "16ecb35179ef908c394bbedfab082a9a737deb6fc35fa5e200feafc7cffb60aa"
+  },
+  "freeze_sha256": "72b3f4f5a45f184415eb02937b81d091ae76118a533e15167429640a308911bb",
+  "fresh_installation": false,
+  "metered_net_profiles": true,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 1671,
+  "scientific_sha256": {
+    "audit": "e8301872f425922477f278845cbfb66999a9105c13febd33bccab8ca2ba43ac9",
+    "study": "c0437e1cfc500a50773f1f3bea0aa464b0fb59c68acfb02d37b00758f7416029"
+  },
+  "status": "PASS"
+}

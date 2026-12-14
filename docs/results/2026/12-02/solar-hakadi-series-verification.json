@@ -1,0 +1,42 @@
+{
+  "byte_identical_replay": true,
+  "denial_probes_per_process": 8,
+  "files_sha256": {
+    "energy-orchestration/docs/results/2026/12-02/solar-sodium-lossy-stock-verification.json": "339ff3b171262ecb37087245b7506a70d30cbee42e3e9eaaf7b0dbb36cfec1d1",
+    "energy-orchestration/successors/solar-hakadi-series-v1/README.md": "9001389d8d15cc5ca187374fe3ff08ef7d98a11ba0b11fd37b7868b25cb5264e",
+    "energy-orchestration/successors/solar-hakadi-series-v1/freeze.json": "82e27104ee2d6175e486331ea259c23d2dd908ca31d0762ecd83fd9686bde968",
+    "energy-orchestration/successors/solar-hakadi-series-v1/protocol.json": "2a3d478f22a6c3c9658c3aa862900d6d75abac116a62d70420e33254d7dd8f9c",
+    "energy-orchestration/successors/solar-hakadi-series-v1/results/first-attempt.json": "87319681f2e81f7e8c79fa3144bc1652e2287186c8737cb16cdb356b867f184b",
+    "energy-orchestration/successors/solar-hakadi-series-v1/results/study.json": "dd195bec2a6dd787fbf00acb6329a2743cbd5179a12aa89cb2fe19cf626a8fa6",
+    "energy-orchestration/successors/solar-hakadi-series-v1/run_series_screen.py": "fe14feffa46b76e81dc07f08cafdbbda65ac37fe6644299831ccba1ffbf909da",
+    "energy-orchestration/successors/solar-sodium-lossy-stock-v1/results/study.json": "7bfe06ebf301e8be8d1636f4485201b836ec3bae38ca5769d643b0610bbde2da",
+    "energy-orchestration/tools/verify_solar_hakadi_series_export.py": "e29261e6cb053edacd5ae2e97f109189b610cfe56e0c90061ef8a703fd6d12fd",
+    "storage-density/docs/results/2026/12-02/hakadi-series-window-verification.json": "f8a0de184a69d36c52081c26a45aac993dfb1035d02a236beb1bdb432c29230d",
+    "storage-density/successors/hakadi-series-window-v1/results/study.json": "055ca5af9758bf87689c323f25b1b3d07cdfcf2d143eb99db372395844f5b2fb"
+  },
+  "freeze_sha256": "82e27104ee2d6175e486331ea259c23d2dd908ca31d0762ecd83fd9686bde968",
+  "gitless": true,
+  "independent_audit": {
+    "status": "PASS",
+    "study_sha256": "dd195bec2a6dd787fbf00acb6329a2743cbd5179a12aa89cb2fe19cf626a8fa6",
+    "windows_audited": 2016
+  },
+  "logical_source_bytes": 341793,
+  "payload_bytes_copied": 0,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 11,
+  "staged_owners": [
+    "energy-orchestration",
+    "storage-density"
+  ],
+  "status": "PASS",
+  "study_sha256": "dd195bec2a6dd787fbf00acb6329a2743cbd5179a12aa89cb2fe19cf626a8fa6",
+  "temporary_export_removed": true,
+  "wrong_study_pin_rejected_by": [
+    "replay",
+    "audit"
+  ]
+}

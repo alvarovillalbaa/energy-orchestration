@@ -1,0 +1,100 @@
+{
+  "cells_per_series_string": 2,
+  "charge_AC_W": "809290368017/798000000",
+  "charge_efficiency": "9/10",
+  "charge_window_ms": 10000,
+  "current_bias_bound_A": "1/100000",
+  "pack_terminal_requirement_W": "2427871104051/2660000000",
+  "quarter_ms": 2500,
+  "reserve_target_pack_W": "2430531104051/2660000000",
+  "reserve_W": 1,
+  "tolerance_A": "1/10000",
+  "voltage_bias_bound_V": "1/20000",
+  "voltage_tick_V": "1/10000",
+  "preceding_discharge_label_C": 2,
+  "dispatch_stock_AC_requirement_Wh": "814529999/15000000",
+  "kind": "post_2c_archive_earlier_cycle_origin_exclusions",
+  "producer_study": "en02/hakadi-charge-2c-cycle-origin/1.0.0",
+  "support": "translate the nominal-recharge outer cover to the first recorded samples of the preceding 2C discharge and its preceding charge through the two signed current histories",
+  "status": "PASS",
+  "count": 83,
+  "transition_current_sensitivity_bound_A": "4",
+  "scope": {
+    "common_origin_hypothesis": "the same unbranched series current accumulates from the first observed sample of the specified phase of each trace",
+    "within_stage_current": "linear interpolation and the inherited static bias sensitivity",
+    "transition_current": "independently signed and bounded during observed step or mode crossing intervals",
+    "dispatch_stock_coordinate": "AC-deliverable energy"
+  },
+  "observed_discharge": [
+    {
+      "cell": 1,
+      "source_name": "static_test_2c-1-1.csv",
+      "observed_discharge_signed_Ah": "-26585415841/18000000000",
+      "max_observed_gap_ms": 102
+    },
+    {
+      "cell": 2,
+      "source_name": "static_test_2c-2-1.csv",
+      "observed_discharge_signed_Ah": "-17493207157/12000000000",
+      "max_observed_gap_ms": 102
+    }
+  ],
+  "origins": [
+    {
+      "origin": "discharge",
+      "combined_transition_ms": 404,
+      "nominal_prefix_charge_difference_Ah": "691204151/36000000000",
+      "cases": [
+        {
+          "cap_ticks": "40400",
+          "transition_sensitivity_outer_Ah": [
+            "918636205139/6060000000000",
+            "29112694031/189375000000"
+          ],
+          "common_origin_excluded_under_transition_sensitivity": true,
+          "additional_transition_duration_at_bound_ms": "2755908615417/20200000"
+        },
+        {
+          "cap_ticks": "40760",
+          "transition_sensitivity_outer_Ah": [
+            "1789187291411/12120000000000",
+            "7880257849949/36360000000000"
+          ],
+          "common_origin_excluded_under_transition_sensitivity": true,
+          "additional_transition_duration_at_bound_ms": "5367561874233/40400000"
+        }
+      ]
+    },
+    {
+      "origin": "preceding_charge",
+      "combined_transition_ms": 808,
+      "nominal_prefix_charge_difference_Ah": "849152317/72000000000",
+      "cases": [
+        {
+          "cap_ticks": "40400",
+          "transition_sensitivity_outer_Ah": [
+            "20414746331/142031250000",
+            "59296829417/404000000000"
+          ],
+          "common_origin_excluded_under_transition_sensitivity": true,
+          "additional_transition_duration_at_bound_ms": "40829492662/315625"
+        },
+        {
+          "cap_ticks": "40760",
+          "transition_sensitivity_outer_Ah": [
+            "1016383940827/7272000000000",
+            "7627335243527/36360000000000"
+          ],
+          "common_origin_excluded_under_transition_sensitivity": true,
+          "additional_transition_duration_at_bound_ms": "1016383940827/8080000"
+        }
+      ]
+    }
+  ],
+  "source_sha256_from_workspace": {
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-charge-2c-progress-sizing.json": "344ac40a27bc372db79fbe905caa88b30a4a143b9e5030a24e99ee03ff9e968f",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-2c-cycle-origin-verification.json": "38d4bc450ebe574b5fed4e79dafd85c98bd84d8bef48d10c2ca94b944b8154d3",
+    "storage-density/successors/hakadi-charge-2c-cycle-origin-v1/freeze.json": "c881798d7ec4c1cae7052d8c5e224e96a1ce1f5245fd27dea0f7ef5a74fe4bd7",
+    "storage-density/successors/hakadi-charge-2c-cycle-origin-v1/results/study.json": "f5d95cc187619ecfddc649df3d1ff068e42e58d4c1e777f1ad0d608cd83467c5"
+  }
+}

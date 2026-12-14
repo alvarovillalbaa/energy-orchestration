@@ -1,0 +1,156 @@
+{
+  "archive_extractions": 0,
+  "checks": [
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 docs/results/2026/11-17/check_joint_thermal_dispatch_v1.py --expected-optimizer-sha256 567a325d9f558781795fa1d33488adad2b4d5d7f6d2702e8a63b65aca7923e7a",
+      "exit_code": 0,
+      "independent_graph_checks": {
+        "interior_bound_violation_kwh_e": 0.35,
+        "kernel_complete_routes": 6189,
+        "kernel_start_end_pairs": 81,
+        "midnight_horizon_hours": 25,
+        "midnight_quarter_intervals": 100,
+        "passing_bound_lattice_infeasible_and_continuous_witness": true,
+        "required_battery_index_at24h": 8,
+        "tariff_invariant": true,
+        "terminal_battery_index": 4,
+        "two_hour_complete_feasible_battery_paths": 35,
+        "whole_bound_violation_kwh_e": 5.0
+      }
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:successors/joint-thermal-dispatch-v1:successors/joint-thermal-dispatch-v1/tests python3.12 -m unittest test_optimizer.JointTests.test_post_execution_scoring_failure_retains_all_executed_actions test_optimizer.JointTests.test_unexpected_native_fallback_retains_the_actual_execution test_study.StudyTests.test_replay_checks_domain_and_evidence_identity_not_only_payload_hash",
+      "exit_code": 0,
+      "sidecar_identity_mutations": 5,
+      "targeted_fix_regressions": 3
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3.11 docs/results/2026/11-17/check_joint_thermal_dispatch_v1.py --expected-optimizer-sha256 567a325d9f558781795fa1d33488adad2b4d5d7f6d2702e8a63b65aca7923e7a",
+      "exit_code": 0,
+      "independent_graph_checks": {
+        "interior_bound_violation_kwh_e": 0.35,
+        "kernel_complete_routes": 6189,
+        "kernel_start_end_pairs": 81,
+        "midnight_horizon_hours": 25,
+        "midnight_quarter_intervals": 100,
+        "passing_bound_lattice_infeasible_and_continuous_witness": true,
+        "required_battery_index_at24h": 8,
+        "tariff_invariant": true,
+        "terminal_battery_index": 4,
+        "two_hour_complete_feasible_battery_paths": 35,
+        "whole_bound_violation_kwh_e": 5.0
+      }
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:successors/joint-thermal-dispatch-v1:successors/joint-thermal-dispatch-v1/tests python3.11 -m unittest test_optimizer.JointTests.test_post_execution_scoring_failure_retains_all_executed_actions test_optimizer.JointTests.test_unexpected_native_fallback_retains_the_actual_execution test_study.StudyTests.test_replay_checks_domain_and_evidence_identity_not_only_payload_hash",
+      "exit_code": 0,
+      "sidecar_identity_mutations": 5,
+      "targeted_fix_regressions": 3
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0
+    }
+  ],
+  "initial_review_retained": {
+    "modified": false,
+    "original_optimizer_sha256": "f6fe48f04a675b3dae7f0dbb0bfc1264979a35502f4a09b317fc71762d9d1c94",
+    "path": "docs/results/2026/11-17/joint-thermal-dispatch-v1-independent-review.json",
+    "sha256": "cb21ea9f21c7af87d479a69fe6593647fcc1497dcdab280486c04e1d8ed6aa13"
+  },
+  "live_process_handles": 0,
+  "native_or_optimizer_source_edits_by_reviewer": 0,
+  "new_environments_or_dependencies": 0,
+  "new_measurements": 0,
+  "physical_validation": false,
+  "pre_freeze_findings_and_resolutions": [
+    {
+      "finding": "Simulator.score and fsum aggregation outside execute_path post-execution try lost a completed native ledger if scoring raised.",
+      "pre_fix_probe_exit_code": 0,
+      "probe_observed_defect": true,
+      "reproduction": "Existing manufactured2h fixture, patch only Simulator.score to raise RuntimeError(authored post-execution score failure);8native steps completed but execute_path raised instead of returning the ledger.",
+      "resolution": "Owner moved scoring/fsum inside the try; final targeted test preserves8entries/executed_slots8, failure detail, integrated_service_validfalse and no score on both interpreters.",
+      "source_sha256_before_fix": "6e0da6463bea3bc5e185e7798ce5cb07c58549dcdfab5607c9bbb119c88ad4ce"
+    },
+    {
+      "finding": "Unexpected fallback was checked before appending the actual execution.",
+      "resolution": "Owner appends executed proposal/fallback/rejections before failure and retains native failure ledger if encoding fails; targeted fallback test retains1executed entry with actual fields."
+    },
+    {
+      "finding": "Study replay checked payload/source/parent hashes but omitted artifact_id/project/path/schema/evidence identity; source freeze inventory omitted test_study.py.",
+      "resolution": "Owner added validate_envelope identity checks and5mutation regressions; included test_study.py in inventory. Tests pass on both interpreters."
+    }
+  ],
+  "proof_limits": [
+    "The independent exhaustive checker covers short manufactured optimization graphs and bounds, not the actual upstream7056edge main capture or real equipment.",
+    "Exactness is on stored binary64 import weights and the declared finite state/action graph. Necessary energy bounds remain conditional on fixed20C service; a passing bound and a failed lattice have distinct meanings.",
+    "Both arms share attainability by construction and weak joint dominance is theoretical. Strict main gaps, if any, remain exploratory reused-model outcomes.",
+    "This receipt grants no physical qualification, uncertain-weather prediction, continuous optimum, empirical uncertainty, fresh installation, copied-source export or operating authority."
+  ],
+  "recorded_local_date": "2026-11-17",
+  "registration_boundary": {
+    "full_registered_main_executed_by_reviewer": false,
+    "input_seal_or_first_result_created_by_reviewer": false,
+    "inventory_note": "At review, development-checks.json is named by the exclusive freeze inventory but not yet present. Owner must persist the actual development/failure log before calling freeze; no numerical source change is needed.",
+    "registered_source_freeze_performed_by_reviewer": false,
+    "upstream_registered_matrix_executed_by_reviewer": false
+  },
+  "review_conclusions": [
+    "Public admission checks exact trusted raw/canonical input-seal hashes, source/contract versions, fixed plant/forcing identities, units, all3case/144hour/7056edge dispositions and canonical logical selection time. The seal is explicitly not authorship authentication; full local graph physics remains EN05 responsibility.",
+    "Fixed63-state joint optimization composes all4quarter battery actions and shares an energy-unranked feasible seed with one exactly specified coordinate sweep. All193battery states remain fixed in its thermal update; no objective/tariff proxy confound was found.",
+    "Selected-path replay carries raw thermal-store and zone values continuously; source integer targets do not reset raw state. It checks heat/store/RC/flow/electrical identities and strict terminal obligations.",
+    "Native independent quarter actions enforce complete bus service before integrated thermal-service success. Battery states cross midnight without reset; exact import fractions match selected cost.",
+    "Coordinate-minus-joint grid-import difference equals thermal-electricity difference plus battery-conversion-loss, plain-export and curtailment differences under common base/renewables/terminal stocks. Separate secondary cost, event and post-event metrics do not enter the primary objective.",
+    "All6conditions/12rows are retained. Complete graph infeasibility produces no fabricated dispatch/score; algorithm/execution errors retain available ledgers and deny paired estimates. Progress reporting exceptions are inert.",
+    "Replay checks exact first report bytes plus artifact domain/source/parent/payload identity. Freeze inventory now includes all3newtest modules. Sidecar units/format conformance and actual upstream artifacts still require the planned postcapture FND checks.",
+    "No remaining blocking mathematical, selected-physics, denominator or error-retention defect found at the recorded source hashes."
+  ],
+  "reviewed_optimizer_sha256": "567a325d9f558781795fa1d33488adad2b4d5d7f6d2702e8a63b65aca7923e7a",
+  "reviewed_study_sha256": "87159aa0b0aeab782e458b72c58a61aac94e11619183297b1a9d51c636bba060",
+  "schema_version": "joint-thermal-dispatch-final-independent-review/1.0.0",
+  "source_and_evidence_sha256": {
+    "docs/results/2026/11-17/check_joint_thermal_dispatch_v1.py": {
+      "bytes": 16230,
+      "sha256": "dc3a5f3ccac5a97d45dc293131bb17592ae6b565d9bbf8f5f675025292fb9416"
+    },
+    "docs/results/2026/11-17/joint-thermal-dispatch-v1-independent-review.json": {
+      "bytes": 6005,
+      "sha256": "cb21ea9f21c7af87d479a69fe6593647fcc1497dcdab280486c04e1d8ed6aa13"
+    },
+    "successors/joint-thermal-dispatch-v1/README.md": {
+      "bytes": 5398,
+      "sha256": "49104402f750f04926ab1c15efed33cc2d7b15fb56960c4dc7c914d8e1892107"
+    },
+    "successors/joint-thermal-dispatch-v1/input-contract.json": {
+      "bytes": 4123,
+      "sha256": "2d83744cb548557defbb26908a1e5d3f126db6e99364c088f4364a42fd16466e"
+    },
+    "successors/joint-thermal-dispatch-v1/optimizer.py": {
+      "bytes": 46617,
+      "sha256": "567a325d9f558781795fa1d33488adad2b4d5d7f6d2702e8a63b65aca7923e7a"
+    },
+    "successors/joint-thermal-dispatch-v1/protocol.json": {
+      "bytes": 7228,
+      "sha256": "fdca0c8d758a03232a447f77bc41e2b52b31064454b36c100a40ed39c79a208c"
+    },
+    "successors/joint-thermal-dispatch-v1/study.py": {
+      "bytes": 6670,
+      "sha256": "87159aa0b0aeab782e458b72c58a61aac94e11619183297b1a9d51c636bba060"
+    },
+    "successors/joint-thermal-dispatch-v1/tests/test_admission_gate.py": {
+      "bytes": 6321,
+      "sha256": "4f5def71632224d7515ed9fbcb74bb16e20e2fbf14c4cca992049d39023ae171"
+    },
+    "successors/joint-thermal-dispatch-v1/tests/test_optimizer.py": {
+      "bytes": 13126,
+      "sha256": "580fdb086487564402d7b69db758723af75755f76aeeae038399f7a217a7aa86"
+    },
+    "successors/joint-thermal-dispatch-v1/tests/test_study.py": {
+      "bytes": 4423,
+      "sha256": "78759bceaee4a94113c5a4512937f7f2898a68adda48f633b1913b13df50013f"
+    }
+  },
+  "source_copies": 0,
+  "stage": "final pre-freeze code/contract review and short authored checks; no main experiment",
+  "status": "PASS_AT_RECORDED_SOURCE_HASHES"
+}

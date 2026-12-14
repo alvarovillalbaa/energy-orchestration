@@ -1,0 +1,55 @@
+{
+  "counts": {
+    "complete_day_hours_with_both_directions": 4912,
+    "complete_days": 627,
+    "day_roles": 1098,
+    "hour_dispositions": {
+      "flagged_interpolation": 2886,
+      "missing_counter": 4616,
+      "usable": 18850
+    },
+    "model_cases": 2508,
+    "selected_hour_roles": 26352,
+    "source_rows": 38454,
+    "zero_baseline_days": 4
+  },
+  "files_sha256": {
+    "energy-orchestration/docs/results/2026/11-25/metered-peak-shaving-development.json": "08c65a1ce7abedb4623877e1a963eb62f37d4c0432024e315b0a4661a5f30fcb",
+    "energy-orchestration/docs/results/2026/11-25/metered-peak-shaving-findings.md": "4728a7da8489bb5b4823060e9e4cdd114ab63f32c22a4c9494148915e284fd8b",
+    "energy-orchestration/docs/results/2026/11-25/metered-peak-shaving-first.json": "78fee9e64007cfc053b1af73448b429f82d006b0afaaeec35a5bc0310179a4cd",
+    "energy-orchestration/docs/results/2026/11-25/metered-peak-shaving-native.json": "243001b616a61a5da47f326123561ba297e54c962d831c2ef86ee4fe5365e3e2",
+    "energy-orchestration/docs/results/2026/11-25/metered-peak-shaving-python311.json": "1a520dc2034fcd14a3a34cfad23b76c08a7a26b25c2114327fc70b938c29dd9a",
+    "energy-orchestration/docs/results/2026/11-25/metered-peak-shaving-python312.json": "1486c0d19b0ef56fb0a5e14af5bf856b67d485177e10c248afa646d081a9b118",
+    "energy-orchestration/docs/results/2026/11-25/metered-peak-shaving-timing-check.json": "a7b10b8972d8e1f3a40b9bdc078d3199e8a7964c5ac6329908e74a104e872f6a",
+    "energy-orchestration/docs/results/2026/11-25/metered-peak-shaving-timing.json": "072ab0a6a3629c910fa1b691a6ff1c46c581304dee44e80c056f5670fddf739a",
+    "energy-orchestration/docs/results/2026/11-25/metered-peak-shaving-timing.py": "6bb0b5c33c3e96bfff5e15249a52b628b97068e36fcc400a06a1296b7bbbdbf8",
+    "energy-orchestration/docs/results/2026/11-25/metered-peak-shaving-workspace.json": "35553ccd0bea4d5b20751823cd0e44e359e00b0a4405f0668feada14c7305696",
+    "energy-orchestration/successors/metered-peak-shaving-v1/README.md": "47b60108e65776270ec9504688e6f23f5ab853c56d47e4c87cf647c32a81f628",
+    "energy-orchestration/successors/metered-peak-shaving-v1/acquisition.json": "c813ca5e77b749b62c9eeb28fc9f863a2d0067763b2612b7182f8366480d6bef",
+    "energy-orchestration/successors/metered-peak-shaving-v1/freeze.json": "206f685baafe01485f7689d09ff149d3a842cf69607b8e31d311d6a26607af69",
+    "energy-orchestration/successors/metered-peak-shaving-v1/independent.py": "fd82dffeea86274a1bc59dd6ae769e65aa250d4c386019228574c56d39753bf3",
+    "energy-orchestration/successors/metered-peak-shaving-v1/meters.py": "be38f7a1227b6f8cbfcb86c0d056f30c03676cf64b3c3cd110c7f3c21d980dfd",
+    "energy-orchestration/successors/metered-peak-shaving-v1/protocol.json": "0a1250ff6a211ddfbb9de40065e40c4415210b970973f2ef39110c6c541f2f4b",
+    "energy-orchestration/successors/metered-peak-shaving-v1/raw/datapackage.json": "93500241f4bb19f84f2668b100f53ec531e0c7dcbfa5d8759425c1375d588670",
+    "energy-orchestration/successors/metered-peak-shaving-v1/raw/household-hourly.csv": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+    "energy-orchestration/successors/metered-peak-shaving-v1/raw/processing.ipynb": "355932c852148b845dca679acdf855d3f2d01128dc5a38e1df794163d63a3116",
+    "energy-orchestration/successors/metered-peak-shaving-v1/results/audit.json": "d295c6052ebfde6de2947a14a3adcb0e8a0db14f46b6c44a5345f39a175c2b2f",
+    "energy-orchestration/successors/metered-peak-shaving-v1/results/first-attempt.json": "ba323b978a119d0b43dbd4fd9b6bfbb0185750c9457d8c6eb41c6ad92712c6db",
+    "energy-orchestration/successors/metered-peak-shaving-v1/results/study.json": "9e0e038059104105ccdf388ac16ef81c78eda2451910e388ab411c1d2858d3c6",
+    "energy-orchestration/successors/metered-peak-shaving-v1/run.py": "71a8b13046312cdaa124bad891dfbd670ec2d26ab65e8ee472847ba5b7e834e9",
+    "energy-orchestration/successors/metered-peak-shaving-v1/tests/test_shaving.py": "93c0d62ee1a8fcd73731f0ff96d880598a55b3fd6f896afcfda765303eeeaaea"
+  },
+  "freeze_sha256": "206f685baafe01485f7689d09ff149d3a842cf69607b8e31d311d6a26607af69",
+  "fresh_installation": false,
+  "metered_profiles": true,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "operating_dispatch_qualified": false,
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 1619,
+  "scientific_sha256": {
+    "audit": "d295c6052ebfde6de2947a14a3adcb0e8a0db14f46b6c44a5345f39a175c2b2f",
+    "study": "9e0e038059104105ccdf388ac16ef81c78eda2451910e388ab411c1d2858d3c6"
+  },
+  "status": "PASS"
+}

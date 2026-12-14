@@ -1,0 +1,11 @@
+{
+  "correction": "Use existing rational-aware common.write; it encodes fully before opening the exclusive output. Preserve partial receipt and first-attempt workspace checks.",
+  "error": "TypeError: Object of type Fraction is not JSON serializable",
+  "partial_bytes": 163794,
+  "partial_file": "energy-orchestration/docs/results/2026/11-18/shared-prefix-verification-first-failure.json.partial",
+  "partial_sha256": "0861d2fbe5c7020e1ecce4629df099079cde60e5b83af5c15198d88614d8cf52",
+  "phase": "owner receipt serialization after scientific and portfolio checks passed",
+  "scientific_files_or_first_outcomes_overwritten": false,
+  "scientific_freeze_sha256": "f877a03be4481791cacfc44f086ba2250178e646e25c6a077b066ae7255134b8",
+  "status": "FAIL"
+}

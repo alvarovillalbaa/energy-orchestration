@@ -1,0 +1,38 @@
+{
+  "computation_scope": "The first two condition files contain computed Bellman tables and witnesses, not yet independently accepted optima. Third-condition computation reached hour zero in retained stdout but its payload was not stored; three subsequent conditions were not attempted. No complete manifest or audit was created.",
+  "error": "compressed scientific artifact budget exceeded",
+  "first_files": {
+    "successors/continuous-import-optimum-v1/results/capture-first-failure.json": {
+      "bytes": 100,
+      "sha256": "5cced54c3c2c465115025130abd0de98f3feef58b9044c092d42cf342140200a"
+    },
+    "successors/continuous-import-optimum-v1/results/condition-0.json.gz": {
+      "bytes": 2024348,
+      "sha256": "6f7920b76e04a9aaf854e216e25d74a95e82747278511dc7e97573baaa1acf60"
+    },
+    "successors/continuous-import-optimum-v1/results/condition-1.json.gz": {
+      "bytes": 5612719,
+      "sha256": "3bcf373ef2f1392261b595e3d1d0949df23aca465726f1bf1df127d3d032b9c9"
+    }
+  },
+  "goal_status": "active",
+  "next_version": "en03/continuous-import-optimum/1.0.1",
+  "physical_validation": false,
+  "planned_correction": "Intern repeated rational coefficients, affine pieces, value functions and lattice tables. Preserve decoded scientific values and the original optimization kernel. Reuse the polygon certificate argument with cached repeated checks and an equivalent clipped-polygon construction; retain every branch and numerical gate.",
+  "recorded_at": "2026-11-18T19:11:50.833196+00:00",
+  "resource_cap_bytes": 8388608,
+  "retained_compressed_condition_bytes": 7637067,
+  "retained_condition_artifacts": 2,
+  "schema_version": "continuous-import-optimum-storage-deviation/1.0.0",
+  "status": "FIRST_CAPTURE_INCOMPLETE_RESOURCE_LIMIT",
+  "task_storage_estimate_deviation": "Retain the first 7.3 MiB of condition evidence and budget up to a further 8 MiB for the successor, plus bounded logs/maps. This adjusts the original local estimate, not the user Storage Guard reserve; no large build, source copy or installation occurs.",
+  "unchanged": [
+    "all six conditions and both arms",
+    "physical coefficients, service and terminal stocks",
+    "exact objective and optimization kernel",
+    "piece and per-condition CPU limits",
+    "8 MiB compressed science-output cap per version",
+    "all first v1 sources and outcomes"
+  ],
+  "version": "en03/continuous-import-optimum/1.0.0"
+}
