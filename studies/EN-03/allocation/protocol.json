@@ -1,0 +1,32 @@
+{
+  "study": "en03/capacity-allocation/1.0.0",
+  "files": [
+    "../protocol.json",
+    "../offers.json",
+    "../result.json",
+    "../run.py"
+  ],
+  "parent_result_sha256": "f8d65cbebac4756661c86f15c5164604eaf26cd14c2600b1f68930e1c8393be4",
+  "question": "After seeing incomplete 10-family windows, can source sizing and sharing flexible output restore 10-family service with all 14 technologies at the same nameplate?",
+  "variable_weight": 1,
+  "steady_weights": [
+    0.5,
+    1,
+    1.5,
+    2
+  ],
+  "flexible_weights": [
+    0.5,
+    1,
+    1.5,
+    2,
+    3
+  ],
+  "sharing": [
+    "priority",
+    "proportional"
+  ],
+  "basis": "Reallocate the original 5.2 kW across variable, steady (geothermal and nuclear), and flexible technologies, normalizing all weights. Preserve original lithium-ion card, assumptions and 18 exposed windows. Priority uses original order. Proportional shares residual demand among eligible flexible resources by available power.",
+  "criterion": "Require full service before counting windows above 1% delivered share for every family. Rank by number of complete all-family windows, then all-technology windows, then service count, then least total unmet and spill. Retain every outcome. No hidden tuning or new data. Validate equal priority allocation against all original broad lithium-flex windows.",
+  "limits": "Descriptive grid search conditioned on parent findings, no held-out or physical confirmation. A complete window here means delivery of every electricity request only."
+}
