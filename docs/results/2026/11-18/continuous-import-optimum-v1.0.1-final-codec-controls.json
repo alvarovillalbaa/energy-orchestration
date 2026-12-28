@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "condition": 0,
+      "old_gzip_bytes": 2024348,
+      "xz_bytes": 1534772,
+      "pooled_bytes": 4760342,
+      "canonical_bytes": 10427627,
+      "canonical_sha256": "0f54ca7b716d17410a01eefe8da4b17b15899fe0b3b4ec969b02663ba78279a3",
+      "elapsed_s": 4.056038583003101
+    },
+    {
+      "condition": 1,
+      "old_gzip_bytes": 5612719,
+      "xz_bytes": 3991964,
+      "pooled_bytes": 12124898,
+      "canonical_bytes": 35421767,
+      "canonical_sha256": "2319c5f411254d234f2cfaa8c0b4681fd7e53286cfcc7f262ee2b45197b61c0c",
+      "elapsed_s": 13.821016208006768
+    }
+  ],
+  "format": "en03/interned-bellman-certificate/1.0.1",
+  "successor_compressed_cap": 16777216,
+  "scope": "Lossless pre-freeze representation controls on retained v1 first outcomes; no new full study."
+}

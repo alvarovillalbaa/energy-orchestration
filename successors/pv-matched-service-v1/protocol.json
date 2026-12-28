@@ -1,0 +1,24 @@
+{
+  "version": "en03/pv-matched-service/1.0.0",
+  "question": "Does a target based on the loss-balanced previous block still improve modeled PV service from empty inventory when the compared targets schedule the same AC energy?",
+  "carry_parent_freeze_sha256": "b6d89bb6078911731545a7487eb9410f5100f9a8fd3f46061f002c2c4221dda7",
+  "carry_parent_result_sha256": "e9258ab700d82174275d561ac604ab32a3409c79ff01c2f5e29b77e0f7d87cfe",
+  "dataset_doi": "10.48726/6hayh-x0h25",
+  "calibration_dates": ["2023-06-16", "2023-06-30"],
+  "expected_calibration_windows": 4303,
+  "capacity_Wh": 385,
+  "directional_power_W": [2100, 4620],
+  "one_way_efficiency": "9/10",
+  "aggregate_ticks_per_Wh": 1000000000,
+  "opening_stock": "Empty on first supported bin of each chain. No within-chain resets, reserve requirement, grid energy, or terminal stock value.",
+  "schedules": [
+    "preceding_mean",
+    "loss_balanced",
+    "loss_balanced_june_scaled",
+    "loss_balanced_chain_matched"
+  ],
+  "primary": "On the 57 complete scored days at 4620 W directional power, compare exact equal-request delivery between the preceding mean and loss balanced with the retrospective per-chain scale. Record cumulative unmet-energy difference and paired day counts. Test whether the loss-balanced shape with matched demand delivers strictly more energy.",
+  "secondary": "Score unscaled and June-matched causal schedules, 2100 W directional power, all supported chains, full-service day counts, median unmet energy, direct delivery, curtailment, conversion loss, and terminal inventory. Report held-out requested energy differences.",
+  "verification": "Reconcile all schedules and held-out window identities with the parent and EN-01 producer. Check direct physical ledger conservation and independent upper recurrences for cumulative delivery and cumulative delivery plus deliverable stock on every bin. Keep exact per-chain scores and outward-rounded aggregate energy intervals.",
+  "limits": "Reused archival AC measurements on a single inverter with explicitly modeled storage and ideal local knowledge of current bin generation. Chain-matched schedule is retrospective. Causal schedules use completed historical samples and, where indicated, the frozen June scale. Results do not establish field performance."
+}

@@ -1,0 +1,10 @@
+{
+  "study": "en03/thermal-pv-wind-floor/1.0.0",
+  "no_preview_receipt_sha256": "895996b16a68c58cd260df6613f7feb5952465a6f8beaa1febf8c7e88a5e240f",
+  "site_paths": 675,
+  "quarters_per_path": 192,
+  "wind_fraction_checkpoints": ["0", "1/2", "1"],
+  "primary": "At each of the three inherited path-specific import caps, compute the smallest pointwise retained fraction of the authored wind series that guarantees the inherited service and terminal stock for zero solar. Retain all 675 paths. Report impossible guarantees where even the full nominal wind floor is insufficient.",
+  "secondary": "For no wind, half wind and nominal wind, certify the exact required import cap. Compare its difference to each inherited cap and report how many paths retain service. The signed difference measures equivalent uniform load headroom when nonnegative.",
+  "scope": "A bounded weather stress on the authored 48-hour site and thermal paths. Wind availability must meet its retained fraction at every slot. Solar is nonnegative. Site demand, battery state and converter limits are held to their inherited specifications. No meteorological probability, new telemetry or physical equipment validation."
+}

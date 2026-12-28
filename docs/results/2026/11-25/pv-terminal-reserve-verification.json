@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "version": "en03/pv-terminal-reserve/1.0.0",
+  "source": {
+    "producer": "solar-capture",
+    "producer_version": "en01/pv-ten-second-ramps/1.0.0",
+    "producer_receipt_sha256": "da1e2e10c971ec4420f467e78cf49dcbf5683f54554b174af3a9bc279bdce296",
+    "dataset_doi": "10.48726/6hayh-x0h25",
+    "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "native_ac_mean_units": "mW",
+    "native_seconds": 10,
+    "target_seconds": 300,
+    "parent_receipt_sha256": "e44b4ad2420287f2dbc45d3450ccaa993d7fcf4af8f840b9694a8b8610eebf0a"
+  },
+  "files_sha256": {
+    "successors/pv-terminal-reserve-v1/freeze.json": "51aaddf8367e3421a94a3cb2f08489e79e9138f99545b33de6669e60d2abaebc",
+    "successors/pv-terminal-reserve-v1/results/first-attempt.json": "8fc945c660b39cecfea053927f53d26293049ad1e7d650dad4080cea761d5451",
+    "successors/pv-terminal-reserve-v1/results/study.json": "17b7dba491d7e5aa574af30313cf73c410123587acdada2c5d569437af1fe6c7",
+    "docs/results/2026/11-25/pv-terminal-reserve-findings.md": "163726dbe356fe25c0404222dca58c3b271dae92ace1cc18ea58e4125d657d2f"
+  },
+  "primary": {
+    "criterion_met": false,
+    "directional_cap_W": 2100,
+    "closing_reserve_Wh": "693/4",
+    "evaluation_days": 56,
+    "restore_opening_full_service_and_reserve": 55,
+    "reserve_only_full_service_and_reserve": 47,
+    "reserve_violations_in_either_arm": 0,
+    "reserve_only_minus_restore_opening_delivered_kWh_rounded": 159.597,
+    "same_opening_hindsight_gain_days": 50,
+    "same_opening_hindsight_mean_gain_percentage_points_rounded": 23.821
+  },
+  "checks": {
+    "matched_june_days": 25,
+    "retained_missing_day_dispositions": 10,
+    "exact_parent_policy_day_records_at_zero_reserve": 112,
+    "independently_verified_policy_day_brackets": 672,
+    "independently_verified_dispatch_bins": 5806080,
+    "distinct_backward_stock_requirements": 5111,
+    "capture_python": "3.12.14",
+    "replay_python": "3.11.16",
+    "same_checkout_byte_identical_replay": true,
+    "socket_creation_and_dns_probes_denied": 2,
+    "wrong_pin_and_duplicate_capture_refused": true,
+    "successor_unit_tests_per_python": 4,
+    "owner_unit_tests": 13,
+    "owner_native_runs_replayed": 270,
+    "owner_native_decisions_replayed": 25920,
+    "owner_native_failed_runs": 0,
+    "workspace_unit_tests": 18,
+    "owner_git_diff_check": "PASS"
+  },
+  "scope": "Retrospective before-day commitments with a fixed modeled closing reserve. Recorded interval-average AC generation supplies a matched plant replay. Current-bin telemetry availability, converter and battery dynamics, and transfer across installations remain unverified."
+}

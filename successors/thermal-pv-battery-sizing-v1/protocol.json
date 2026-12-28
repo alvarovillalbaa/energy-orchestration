@@ -1,0 +1,8 @@
+{
+  "study": "en03/thermal-pv-battery-sizing/1.0.0",
+  "parent_receipt_sha256": "53d3ecf044eb87bf48ecbabe0d10fbd84ad0955785fc3c761aa04746e49bee88",
+  "grid_limits": "For each of the same 225 matched treatments, test its baseline's exact two-kWh grid cap and the largest such baseline cap among the 75 windows for the same heating scenario. Both targets use baseline information only and keep the prior converter power and efficiency.",
+  "primary": "Over each treatment window find the entire feasible opening-stock and nameplate region at the specified cap. Opening stock is at least the inherited 1 kWh. Closing stock must be at least opening stock. Report the smallest opening and nameplate, failure by discharge power or negative total stock increment, and which changes suffice with respect to the original 1 kWh opening and 2 kWh battery.",
+  "shared_design": "For each heating scenario under its fixed cap choose one opening stock and nameplate sufficient for every eligible date pair. Derive the common bound from the intersection of the exact per-window feasible regions.",
+  "evidence": "Cross-source retrospective stress test. TalTech PV quarter means from EN-01 and authored EN-05 thermal offers and wind remain unmodified. Initial preparation outside the modeled horizon, building and battery performance, true site co-location, field reliability and sub-quarter power are unverified. Solar days overlap, and solar and heat clocks are separate sources."
+}

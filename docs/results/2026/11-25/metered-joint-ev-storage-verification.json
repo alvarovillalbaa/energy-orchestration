@@ -1,0 +1,72 @@
+{
+  "schema_version": "en03/metered-joint-ev-storage-verification/v1",
+  "study": "en03/metered-joint-ev-storage/1.0.0",
+  "status": "PASS",
+  "source": {
+    "release": "Open Power System Data Household Data 2020-04-15, CC BY 4.0",
+    "fixed_comparison_receipt_sha256": "48ae1fd9482cb75daa57326e841f31e8fe0e0193bfdec73a918bfcec94f6b571",
+    "en05_schedule_version": "en05/causal-ev-shift/1.0.0",
+    "en05_result_sha256": "e2cba03ec9b81da2b469ad66505b61427d925d826592f8330040de874b19bbcc",
+    "reconstructed_hour_tape_sha256": "5a1e8748e611d575acdf3b9ddd988804ae953eed0b0274fb040a7ece2fc0062e"
+  },
+  "calendar": {
+    "analyzed": 73,
+    "unavailable": 271,
+    "no_charge": 14,
+    "boundary_censored": 8,
+    "sessions": 103
+  },
+  "algorithm": {
+    "forward_upper_and_predecessor_audited_in_reverse": 87,
+    "exact_20_percent_target_checks_in_both_directions": 87,
+    "exact_optima": 85,
+    "nonzero_width_brackets_W": [
+      "9/100",
+      "1"
+    ]
+  },
+  "post_capture_witness_audit": {
+    "hours": 2088,
+    "witnesses": 87,
+    "analytic_conditional_optima_rechecked": 87,
+    "tightened_bounds": 2,
+    "daywise_gain_signs_resolved": 73,
+    "first_capture_preserved": true
+  },
+  "replay": {
+    "capture_python": "3.12.14",
+    "replay_python": "3.11.16",
+    "gitless_export_files": 34,
+    "gitless_export_bytes": 16395523,
+    "two_denied_network_probes": true,
+    "first_attempt_study_and_audit_byte_identical": true,
+    "focused_tests_per_python": 4
+  },
+  "native": {
+    "unit_tests": 13,
+    "full_verifier": {
+      "decision_exchanges": 25920,
+      "fallbacks": 193,
+      "registered_fault_fallbacks": 180,
+      "replayed_decisions": 25920,
+      "replayed_runs": 270,
+      "result_envelopes": 9,
+      "status": "PASS",
+      "trace_events": 77953
+    }
+  },
+  "integrity": {
+    "bound_frozen_files": 6,
+    "negative_controls": 3,
+    "git_diff_check": "PASS"
+  },
+  "scope": "Conditional hourly peak optimum across a previously used single-house meter record and inferred EV windows. Equipment validation, field response, actual connection times, prior dispatch information and wider applicability remain open.",
+  "sha256": {
+    "successors/metered-joint-ev-storage-v1/freeze.json": "cb742494008e0d758951128dffbad175101557eafb6308667cac921a94abb702",
+    "successors/metered-joint-ev-storage-v1/results/study.json": "c244e3b23d1582120801aa434da2a367e7bf1b61f1b9089836bad0faf97f7080",
+    "successors/metered-joint-ev-storage-v1/results/witness-audit.json": "6d5eda30ea9e74f640bf49dbbcee1788eac0586fa61d598e74cd7f5b9941bdf9",
+    "successors/metered-joint-ev-storage-v1/results/first-attempt.json": "da934a9f115d4757b60504e04d815f51e22f06837c486338ca91001d525e6216",
+    "successors/metered-joint-ev-storage-v1/witness_audit.py": "4502aea9d9c814197f3711d202cc16fec4ba3a4d7aadd2be797c5c06b6118a03",
+    "docs/results/2026/11-25/metered-joint-ev-storage-findings.md": "b172422a827e675bb456f0422cfa16397114c26b6ac1312595dcd5029f607689"
+  }
+}

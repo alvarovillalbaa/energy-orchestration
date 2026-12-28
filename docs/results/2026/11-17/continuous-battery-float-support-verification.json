@@ -1,0 +1,15 @@
+{
+  "checker_sha256": "93989faaf4040b165a6c7b9ac5ec00555244be215e6c3c724d6f92a831beecf5",
+  "lattice_rounding": false,
+  "maximum_residuals": {
+    "battery_balance_kwh": 1.249000902703301e-16,
+    "full_delivery_kw": 0.0,
+    "site_balance_kw": 4.440892098500626e-16
+  },
+  "native_integer_validator_called": false,
+  "quarters": 960,
+  "result_sha256": "6e1334bf5024004815a627594fd276ab7049aae70be74454a0cf47ff23f965ee",
+  "scope": "Floating evaluation of retained rational continuous witnesses only; no native Simulator execution, new trajectory or physical validation.",
+  "status": "PASS_BINARY64_CONTINUOUS_EQUATION_SUPPORT",
+  "support_tolerance": 1e-09
+}

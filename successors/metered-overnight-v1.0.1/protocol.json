@@ -1,0 +1,28 @@
+{
+  "version": "en03/metered-overnight/1.0.1",
+  "question": "How many more recorded daily peak targets become attainable with overnight inventory, and how much of that opportunity do simple causal rules recover?",
+  "registration": "Use the previously exposed meter profiles, eligibility rules and daily results. Freeze this successor before any multi-day optimization or rule replay.",
+  "source_pins": {
+    "freeze.json": "206f685baafe01485f7689d09ff149d3a842cf69607b8e31d311d6a26607af69",
+    "results/study.json": "9e0e038059104105ccdf388ac16ef81c78eda2451910e388ab411c1d2858d3c6",
+    "results/audit.json": "d295c6052ebfde6de2947a14a3adcb0e8a0db14f46b6c44a5345f39a175c2b2f"
+  },
+  "source_receipt_sha256": "e3a9e76b64ad6775f8cfc4a3b3a6fc3bedb376c3105d482f66a4ed8d451cf281",
+  "battery_capacity_kWh": [
+    "1",
+    "2",
+    "5"
+  ],
+  "primary_capacity_kWh": "2",
+  "power_kW": "1",
+  "one_way_efficiency": "9/10",
+  "target_peak_fraction": "4/5",
+  "adjacency": "Retain the inherited 2016 UTC site-day grid and missing-day refusals. Split each residence into maximal contiguous runs of complete UTC days. Start and finish each run empty. Overnight carry operates only within a run. Complete zero-peak days can supply charge but never add a success.",
+  "offline": "For each capacity maximize the number of positive-baseline days with hourly net import no higher than 80 percent of that day's baseline peak. In a second exact solve also require every day feasible under daily empty starts and ends to be served. Air gaps and missing days contribute no invented energy.",
+  "rule_information": "Closed-loop numerical replay supplies the current hour's net rate as if it were available and held over that hour, along with stored energy and the preceding complete day's baseline peak. Each rule charges available net surplus. Self-consumption discharges whenever there is net import. Previous-day threshold discharges only above 80 percent of the preceding day peak, using a 1 kW threshold on the first day of a run. The rules see no future hour or today's final baseline peak. The current-hour average is an explicit ideal observation assumption.",
+  "rule_terminal": "Report the raw rule terminal stock. Check that retrospectively omitting unused earlier charging can make the terminal stock zero while preserving every discharge and import peak. This is solely a comparability certificate, never an action change inside the causal replay or a power-export equivalence claim.",
+  "scoring": "Count attained positive-baseline days on the same cohort. Compare daily-empty optimum, multi-day optimum, multi-day optimum preserving daily-empty successes, and both rules. Compute exact per-run and per-site summaries. Retain causal rule state across midnight and reset only at a measured break.",
+  "limits": "Perfect-foresight optimum and rule simulations on regional hourly netted observations. Authored continuous battery model. No subhour peak, verified field telemetry timing, tariffs, lifetime or operating authority.",
+  "first_day_import_ceiling_kW": "1",
+  "previous_freeze_sha256": "f2be159eba31492be3c7eea49589d18fd14052cf406c801e87beb07e95fe7afb"
+}

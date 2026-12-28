@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "bracket/closing_cap": 9,
+    "bracket/gain": 58,
+    "chronological_references": 4,
+    "daily_maps": 224,
+    "exact/direct_handoff": 57,
+    "exact/self_replenishment": 38,
+    "graph_cases": 248,
+    "invariant_edge_checks": 328824,
+    "unit_excluded/closing_cap": 24,
+    "unit_excluded/negative_self_repeat": 62
+  },
+  "source_blocks_per_slice": 16128,
+  "status": "PASS",
+  "study_sha256": "e8154f9c4830cf44f1eafb7e8961831ccc5b5fe5796ec5f7778f84dfc6e19d7a"
+}

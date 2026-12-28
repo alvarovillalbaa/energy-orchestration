@@ -1,0 +1,144 @@
+{
+  "study": "en03/pv-compact-carryover/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "c6333ecb5ee619d1b8a6b5e0382ec5ec5712a2e8f3f242e19ece3f2099212d7c",
+  "parent_en03_receipt": {
+    "path": "energy-orchestration/docs/results/2026/11-27/pv-compact-cyclic-service-verification.json",
+    "sha256": "978dcf379ac5f4211e1ba114f54d9a06e33739af54c17bc12fcdd1f8576ad2f1"
+  },
+  "producer_exchange": {
+    "receipt": "solar-capture/docs/results/2026/11-27/pv-compact-dispatch-exchange-verification.json",
+    "receipt_sha256": "0555d0fa85a086d5becc00b43668cdf795a2f6ed8e4428056d6900f1e57e66c0",
+    "envelope": "solar-capture/successors/pv-compact-dispatch-exchange-v1/artifact-manifest.json",
+    "envelope_sha256": "74da099a9c84ac209ef0a93ce22dc57dc65ded9889f1c92bb55d3a1495397a72",
+    "payload": "solar-capture/successors/pv-compact-dispatch-exchange-v1/quarters.json",
+    "payload_sha256": "cd30ec9caeedb6571001b8c3128feeb81f4781b0eb0b4d5ec4101cbf85d09113",
+    "source": {
+      "band_width_mW": 256000,
+      "dataset_doi": "10.48726/6hayh-x0h25",
+      "distribution": "local_research_rights_review_pending",
+      "modeled_support_mW": 4620000,
+      "native_seconds": 10,
+      "producer_receipt_sha256": "928fa8aa2e498688d75dfec2e18a6edfb80be5e1e0989e45dd16fb4c836aab40",
+      "producer_study": "en01/pv-export-summary-bounds/1.0.0",
+      "producer_study_sha256": "a69edfde8d7d546f11fa5c22270051aa1600055c18fb9400e2dd542239de9b05",
+      "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+      "quarter_seconds": 900,
+      "schema": "en01/pv-compact-dispatch-exchange/1.0.0",
+      "slots_per_date": 95
+    }
+  },
+  "scenario": {
+    "admitted_dates": 83,
+    "excluded_dates": 9,
+    "native_seconds": 10,
+    "target_seconds": 900,
+    "usable_stock_Wh": "346.5",
+    "round_trip_efficiency": "81/100",
+    "directional_cap_W": [
+      2100,
+      4620
+    ],
+    "fraction_scale": 10000,
+    "cohort": "Admit only source dates with all 95 quarter positions. Use 00:00 as initial target history and serve 00:15 to 23:45. Retain the indices of missing quarters on excluded dates.",
+    "retention_percent": [
+      0,
+      50,
+      75,
+      90,
+      100
+    ],
+    "observed_run_lengths": [
+      4,
+      1,
+      4,
+      12,
+      5,
+      4,
+      10,
+      43
+    ]
+  },
+  "primary": {
+    "common_delivery_basis_points_at_zero_retention": {
+      "mean": 0,
+      "attained_extrema": 4849,
+      "bands_256": 5254
+    },
+    "common_delivery_basis_points_at_50_75_90_100_percent_retention": {
+      "mean": 3490,
+      "attained_extrema": 4849,
+      "bands_256": 5254
+    },
+    "same_thresholds_at_both_power_ratings_and_both_chronology_arms": true,
+    "pointwise_full_retention_interval_proof": "For extrema and bands, the respective 0-percent feasible points start empty on all dates and their adjacent exclusions follow from within-day capacity alone.",
+    "bands_gain_basis_points": 405,
+    "band_next_grid_within_day_witness": {
+      "available": "693/2",
+      "date": "2023-07-22",
+      "gate": "within_day_capacity",
+      "required": "22455042547/64800000",
+      "units": "Wh"
+    },
+    "extrema_next_grid_within_day_witness": {
+      "available": "693/2",
+      "date": "2023-07-20",
+      "gate": "within_day_capacity",
+      "required": "1122724991/3240000",
+      "units": "Wh"
+    }
+  },
+  "checks": {
+    "native_unit_tests": 13,
+    "study_unit_tests_per_isolated_runtime": 4,
+    "independent_audit": {
+      "adjacent_exclusions_checked": 60,
+      "admitted_days": 83,
+      "boundary_quarter_pairs": 5804688,
+      "feasible_thresholds_checked": 60,
+      "independent_daily_metrics": 1328,
+      "observed_runs": 8,
+      "status": "PASS",
+      "study_sha256": "8d06809ba0d6e2a52f553ee3b3ad849a57ceec290360e3cfc536cfba36204c8b"
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 26,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 864138,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "producer_files": [
+        "solar-capture/successors/pv-compact-dispatch-exchange-v1/quarters.json"
+      ],
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "changed first attempt",
+        "changed EN-01 payload",
+        "out-of-domain power fraction"
+      ]
+    }
+  },
+  "evidence_boundary": "Retrospective compact TalTech generation summaries and an ideal dispatch model for one stock and conversion efficiency. Measured losses, prospective summary availability, functioning battery controls and field delivery are unverified.",
+  "files_sha256": {
+    "successors/pv-compact-carryover-v1/freeze.json": "c6333ecb5ee619d1b8a6b5e0382ec5ec5712a2e8f3f242e19ece3f2099212d7c",
+    "successors/pv-compact-carryover-v1/results/first-attempt.json": "d8ffb5d1779d9702fccc5d44ef3e5cf0bea40bd5f1a41122720dc02003003644",
+    "successors/pv-compact-carryover-v1/results/study.json": "8d06809ba0d6e2a52f553ee3b3ad849a57ceec290360e3cfc536cfba36204c8b",
+    "successors/pv-compact-carryover-v1/results/audit.json": "b9016206ae20fd3d2bd0bcaf17a6025cab08c2283bc17482fed5f505e0e84406",
+    "successors/pv-compact-carryover-v1/results/export-manifest.json": "be3a9683dd617f1238e7585163686d2a1d42f7cf8816cee0990352e1854772a4",
+    "docs/results/2026/11-27/pv-compact-carryover-findings.md": "4fdec04ae62aaef1a1a27893912ff02c150e7e98314edc0262b43c3746201e43"
+  }
+}

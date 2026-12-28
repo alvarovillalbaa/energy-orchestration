@@ -1,0 +1,18 @@
+{
+  "study": "en03/metered-export-bounds/1.0.0",
+  "question": "When do hourly net export and directional export averages fall outside the feasible capped energy range given separate directional registers and authored rates?",
+  "registration": "The hourly records and earlier peak-shaving outcomes were previously exposed. Freeze source admission, the rate and cap grid, comparison definitions and independent audit before calculating a new export range.",
+  "meter_receipt_sha256": "e3a9e76b64ad6775f8cfc4a3b3a6fc3bedb376c3105d482f66a4ed8d451cf281",
+  "dataset": "https://data.open-power-system-data.org/household_data/2020-04-15",
+  "nominal_interval_hours": "1",
+  "envelopes_export_import_kW": [["3", "6"], ["6", "12"], ["12", "24"]],
+  "caps_kW": ["1", "21/10", "3"],
+  "direction_modes": ["exclusive", "overlap_allowed"],
+  "primary": ["6", "12", "21/10", "exclusive"],
+  "admission": "Reuse the exact 2016 UTC roster of three CoSSMic households with directional counters and documented PV. Evaluate each 24-hour day only when all nominal-hour import and export increments are supported by the frozen checks. Retain the disposition counts and all hours incompatible with each assumed rate envelope. Labels refer to the later bucket of a pair of last readings. Treat increments as nominal one-hour energy totals.",
+  "estimators": "Net-first is min(C*T,max(0,E-I)). Directional-first is min(C*T,E). Do not substitute these estimates for a within-hour trajectory. Compare each value with the closed attainable interval. Ties at either endpoint are inside.",
+  "bounds": "Exclusive assumes a single signed site flow throughout the nominal hour. Time fractions at the two rate limits must fit in the hour. Overlap_allowed permits independent nonnegative directional power with neither constraint on overlap nor a claim about the device. Lower is min(E,C*E/Ue) in each mode. Upper is min(E,C times available export duration), where the available duration is T-I/Ui under exclusivity and T when overlap is allowed. E=0 admits exactly zero if the rate envelope admits the registers. The fully matched totals sum independent hourly bounds without storage, demand response, or changing imported power.",
+  "reporting": "On the primary envelope keep pooled and household-specific totals for source, compatible and incompatible hours. Report any-direction and both-directions-positive cases separately. Count net-first and directional-first estimates strictly below and above their attainable interval and retain a greatest-error witness for each direction. Report summed lower and upper capped export on compatible hours. Use the same explanations on each grid cell and compare totals across envelopes only when support matches.",
+  "audit": "Use the predecessor's independent meter reader and clock mask. Reconstruct each bound by building its attainable time allocation and evaluating the clipped pieces. Compare exact per-hour digests, all three estimate classifications, per-site aggregates and selected witnesses, plus invariants relating the exclusive and overlap arms.",
+  "limits": "Nominal-hour counter endpoints, one region and complete observed days. Rate limits and direction modes are conditional inputs. Within-phase simultaneity, device ratings, actual short-term export trajectories, regions beyond the retained households, and physical curtailment effects are not established."
+}

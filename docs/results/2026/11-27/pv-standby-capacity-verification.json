@@ -1,0 +1,87 @@
+{
+  "study": "en03/pv-standby-capacity/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "6d86315dc2ac736d29e2527ea67663fa03a9efb80102cd31417ffa73f2bd8881",
+  "source": {
+    "dataset": "https://data.taltech.ee/records/6hayh-x0h25",
+    "producer_repository": "solar-capture",
+    "producer_projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "parent_owner_receipt_sha256": "7d5baf92bf47b1befae86f929c60955d4479d98080db7ca65a9588f16c47676f",
+    "source_lock_sha256": "a390f3f1c4fcbaf79daaf3d147237662123ef748f7ed4e9fa5792b8130c25945",
+    "locked_input_files": 112,
+    "admitted_dates": 56,
+    "excluded_dates": 6,
+    "observed_run_lengths": [1, 2, 10, 43],
+    "native_seconds": 10,
+    "charge_to_deliverable_factor": "81/100",
+    "original_deliverable_capacity_Wh": "693/2"
+  },
+  "primary": {
+    "gate_W": "2100",
+    "summary": "mean_and_extrema",
+    "standby_mW": 1000,
+    "chronological_capacity_original_targets_Wh": {
+      "distributed": "3881818703579/10800000000", "end_of_day": "10665702329/28800000"
+    },
+    "arbitrary_order_capacity_original_targets_Wh": {
+      "1": {"distributed": "1915687483477/5400000000", "end_of_day": "10665702329/28800000"},
+      "2": {"distributed": "263145224951/675000000", "end_of_day": "1419314618141/3600000000"},
+      "7": {"distributed": "687731375557/1350000000", "end_of_day": "1849823753221/3600000000"},
+      "14": {"distributed": "456874335737/675000000", "end_of_day": "2452536542333/3600000000"},
+      "56": {"distributed": "17733222242/10546875", "end_of_day": "1213762655401/720000000"}
+    },
+    "indefinite_original_targets_repeated_day": "2023-08-30",
+    "repeated_day_shortfall_Wh_both_placements": "10762728377/450000000",
+    "any_finite_capacity_indefinite_minimum_reduction_bp_both_placements": 87,
+    "indefinite_capacity_at_87_bp_Wh": {
+      "distributed": "582237659233/1800000000", "end_of_day": "29609004991/90000000"
+    },
+    "all_32_scenarios_original_targets_finite_capacity_in_observed_order": true,
+    "original_targets_indefinite_impossible_at_any_capacity_scenarios": 24,
+    "minimum_indefinite_reduction_relaxes_with_capacity_scenarios": 22
+  },
+  "audit_correction": {
+    "version": "en03/pv-standby-capacity-audit/1.0.1",
+    "first_refusal": "ImportError from module name run during inherited binding",
+    "first_refusal_observed_in_original_and_isolated_contexts": true,
+    "first_capture_and_numerical_audit_preserved": true,
+    "freeze_sha256": "8a10f2acb646fdf1812691fdaf4d67e5fabcf601faa1fe56addb3c7df882b713",
+    "result_sha256": "7b9f8f26e83847b2727526b81636de0a6730f20a9b8f5ca11b2e0f7740d2ab61"
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": 5,
+    "independent_cases": 32,
+    "independent_capacity_anchors": 311,
+    "independent_finite_horizon_checks": 1555,
+    "independent_day_envelopes": 17416,
+    "exact_fixed_capacity_parent_checks": 64,
+    "native_unit_tests": 13,
+    "native_main_replayed_runs": 270,
+    "native_main_replayed_decisions": 25920,
+    "native_main_replay_failures": 0,
+    "study_gitless": {
+      "primary_replay_python": "3.11.16",
+      "corrected_audit_replay_python": "3.12.14",
+      "files": 129,
+      "logical_bytes": 10476582,
+      "sha256_manifest_sha256": "8fa18a836a739c07006bad8ea6cf29f1bcf7f5e2fc73811860ccf7e846db93db",
+      "source_and_staged_digests_agree": true,
+      "byte_identical_primary_and_corrected_audit_replays": true,
+      "denial_probes": ["socket creation", "DNS", "original checkout read", "file write", "directory creation"],
+      "tamper_refusals": ["wrong freeze pin", "wrong study pin", "changed producer projection", "changed first attempt", "changed capacity result", "changed corrected audit result"]
+    },
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/pv-standby-capacity-v1/freeze.json": "6d86315dc2ac736d29e2527ea67663fa03a9efb80102cd31417ffa73f2bd8881",
+    "successors/pv-standby-capacity-v1/results/first-attempt.json": "c5187b736771a21c8b9acabdfbc8e6c498647d079a3cc0799caf86a6376bf925",
+    "successors/pv-standby-capacity-v1/results/study.json": "ddeb2487c44460a646bef8388c3cc98a9fb21cb58cea8254bbaedc0f57374943",
+    "successors/pv-standby-capacity-v1/audit-v1.0.1/first-audit-refusal.json": "f8f5c57917008b6ecb202befc28ffb4a843d05a9e41eb85ea1572983dcf9ba38",
+    "successors/pv-standby-capacity-v1/audit-v1.0.1/freeze.json": "8a10f2acb646fdf1812691fdaf4d67e5fabcf601faa1fe56addb3c7df882b713",
+    "successors/pv-standby-capacity-v1/audit-v1.0.1/first-attempt.json": "4631d2f8f696a13913dad31e53e6c0efeb9722b114d072a1be58aaf14ef92d23",
+    "successors/pv-standby-capacity-v1/audit-v1.0.1/result.json": "7b9f8f26e83847b2727526b81636de0a6730f20a9b8f5ca11b2e0f7740d2ab61",
+    "docs/results/2026/11-27/pv-standby-capacity-findings.md": "7b91609da1425f3e718798642c733f7b39e045439b79d5c5bab21d93ff3359dc"
+  },
+  "scope": "Continuous capacity thresholds on modeled deliverable stock with fixed causal ten-second actions, supplied opening reserves, and exact retrospective TalTech summary supports. No capacity claim for an installed pack, calibrated standby, or days outside the frozen archive."
+}

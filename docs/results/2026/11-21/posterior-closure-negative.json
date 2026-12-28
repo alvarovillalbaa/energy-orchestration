@@ -1,0 +1,252 @@
+{
+  "cached_complete_audit_reused_for_corruptions": true,
+  "checker_sha256": "73d155ee0f134dbe54027ee45c0c15f71dc00d142257f4e98beeec0bc61f26c1",
+  "checks": [
+    {
+      "case": "missing-cover-cell",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_complete_record_refusal",
+          "message": "complete report differs from independently certified source record"
+        }
+      ]
+    },
+    {
+      "case": "lower-chord-promotion",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_complete_record_refusal",
+          "message": "complete report differs from independently certified source record"
+        }
+      ]
+    },
+    {
+      "case": "upper-policy-loss",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_complete_record_refusal",
+          "message": "complete report differs from independently certified source record"
+        }
+      ]
+    },
+    {
+      "case": "gap-promotion",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_complete_record_refusal",
+          "message": "complete report differs from independently certified source record"
+        }
+      ]
+    },
+    {
+      "case": "oracle-loss",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_complete_record_refusal",
+          "message": "complete report differs from independently certified source record"
+        }
+      ]
+    },
+    {
+      "case": "duplicate-new-weight",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_complete_record_refusal",
+          "message": "complete report differs from independently certified source record"
+        }
+      ]
+    },
+    {
+      "case": "oracle-value-zero",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_complete_record_refusal",
+          "message": "complete report differs from independently certified source record"
+        }
+      ]
+    },
+    {
+      "case": "resource-watermark-zero",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_complete_record_refusal",
+          "message": "complete report differs from independently certified source record"
+        }
+      ]
+    },
+    {
+      "case": "false-stop-reason",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_complete_record_refusal",
+          "message": "complete report differs from independently certified source record"
+        }
+      ]
+    },
+    {
+      "case": "false-global-unresolved",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_complete_record_refusal",
+          "message": "complete report differs from independently certified source record"
+        }
+      ]
+    },
+    {
+      "case": "new-policy-invented",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_complete_record_refusal",
+          "message": "complete report differs from independently certified source record"
+        }
+      ]
+    },
+    {
+      "case": "old-proof-count-lost",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_complete_record_refusal",
+          "message": "complete report differs from independently certified source record"
+        }
+      ]
+    },
+    {
+      "case": "source-pool-hash",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_complete_record_refusal",
+          "message": "complete report differs from independently certified source record"
+        }
+      ]
+    },
+    {
+      "case": "summary-loss",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_complete_record_refusal",
+          "message": "complete report differs from independently certified source record"
+        }
+      ]
+    },
+    {
+      "case": "channel-support-change",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_complete_record_refusal",
+          "message": "complete report differs from independently certified source record"
+        }
+      ]
+    },
+    {
+      "case": "marginal-loss",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_complete_record_refusal",
+          "message": "complete report differs from independently certified source record"
+        }
+      ]
+    },
+    {
+      "case": "negative-support-erased",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_complete_record_refusal",
+          "message": "complete report differs from independently certified source record"
+        }
+      ]
+    },
+    {
+      "case": "empirical-forecast-promotion",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_complete_record_refusal",
+          "message": "complete report differs from independently certified source record"
+        }
+      ]
+    },
+    {
+      "case": "physical-promotion",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_complete_record_refusal",
+          "message": "complete report differs from independently certified source record"
+        }
+      ]
+    },
+    {
+      "case": "native-promotion",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_complete_record_refusal",
+          "message": "complete report differs from independently certified source record"
+        }
+      ]
+    },
+    {
+      "case": "extra-operating-claim",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_closure_complete_record_refusal",
+          "message": "complete report differs from independently certified source record"
+        }
+      ]
+    }
+  ],
+  "pool_refusals": [
+    {
+      "case": "path",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_pool_path_or_identity",
+          "message": "new certificate path"
+        }
+      ]
+    },
+    {
+      "case": "compressed-hash",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_pool_path_or_identity",
+          "message": "new pool external identity"
+        }
+      ]
+    },
+    {
+      "case": "pool-hash",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "posterior_pool_path_or_identity",
+          "message": "new pool external identity"
+        }
+      ]
+    }
+  ],
+  "positive_complete_audit_recomputed": true,
+  "status": "PASS",
+  "study_sha256": "cc7dbb8ed6b414b2a72b3c24a895e14948341d14c7ac8cd1355644432ed52942",
+  "whole_record_refusals": 21
+}

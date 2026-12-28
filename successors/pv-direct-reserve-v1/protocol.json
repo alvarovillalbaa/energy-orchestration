@@ -1,0 +1,21 @@
+{
+  "version": "en03/pv-direct-reserve/1.0.0",
+  "producer_version": "en01/pv-causal-bands/1.0.0",
+  "producer_result": "solar-capture/successors/pv-causal-bands-v1/results/study.json",
+  "producer_result_sha256": "7432c706879510acbe63daf2ab058009f9890b9024bee782610e1b70cb204039",
+  "projection": "solar-capture/successors/pv-ten-second-ramps-v1/power.csv.gz",
+  "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+  "development_end": "2023-06-15",
+  "calibration_end": "2023-06-30",
+  "holdout_months": ["2023-07", "2023-08"],
+  "rank": "9/10",
+  "active_W": 210,
+  "recent_range_W": 210,
+  "cap_W": 4620,
+  "charge_efficiency": "9/10",
+  "discharge_efficiency": "9/10",
+  "forecast": "Hold the last completed ten-second inverter mean for the next five minutes. Require the same past and future support and exact window denominators as the EN-01 producer.",
+  "comparison": "Propagate the EN-01 constant-rate power band through the rectangular battery inventory model. Compare two direct reserve rectangles using the coordinatewise maxima on the June calibration dates, pooled or stratified by completed history. The conditioned model falls back to pooled maxima for an absent calibration state.",
+  "primary": "The history-conditioned rectangle must reduce median total stored-energy reservation on active held-out windows and cover at least as many whole held-out days as the propagated bands. Preserve all four reserve coordinates, missing data and the modeled cap gate.",
+  "limits": "Simulation with measured inverter AC means as input. No spill, no grid, no carry across forecasts, fixed one-way efficiency and a cap sensitivity inherited from EN-01. Inputs were previously analyzed, and the held-out dates refer to the same site."
+}

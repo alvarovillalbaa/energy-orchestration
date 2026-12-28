@@ -1,0 +1,9 @@
+{
+  "status":"FAIL",
+  "phase":"pre_freeze_development_receipt",
+  "exception":"FileNotFoundError",
+  "reason":"The new dated owner evidence directory did not yet exist when the workflow attempted its exclusive development-receipt write.",
+  "correction":"Create only the task-owned dated directory before writing the receipt. No scientific source,input,budget or outcome changed.",
+  "scientific_freeze_created":false,
+  "complete_source_matrix_executed":false
+}

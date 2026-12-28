@@ -1,0 +1,9 @@
+{
+  "study": "en03/thermal-pv-native-import/1.0.0",
+  "parent_receipt_sha256": "bf6ac9b666c38d99e4c35aa2dab144ae7c9a4db9164e4eb8c24cc54184a04c2e",
+  "cohort": "Use the original 225 two-day heating-treatment windows, with both their matched-baseline and fixed-scenario quarter-average import caps and battery designs. Also preserve the one common quarter-average battery design and fixed cap per heating scenario, and check each of its 75 windows.",
+  "physics": "Use the inherited ordered 10-second EN-01 solar power, EN-05 demand and authored wind, missing final quarter policy, 3 kW charge and discharge limits and 0.9 efficiencies in each direction. Keep capacity and opening inventory at the exact registered quarter-average design values. Require at least that opening inventory at the end, and full service and nonnegative stock at every native boundary.",
+  "primary": "At or above each original import cap, find the exact minimum constant increase that makes the unchanged battery design feasible. Preserve a certificate of global optimality at the original cap, the discharge-power bound, or the tight stock interval. Report counts, ranges and the worst date pairs by scenario and cap policy. For common scenario designs take the greatest required cap across the 75 windows.",
+  "audit": "Decode the producer projection independently. Verify feasibility by backward minimum-reserve propagation and the lower bound by a literal finite interval identity with a positive left derivative, or by discharge power or the original-cap floor. Reconcile the inherited 102 individual failures. Keep exact units, cap, battery and date identities.",
+  "limits": "Retrospective active-power import and stock bounds over the authored site model and archived PV. Clocks are aligned by relative position. Grid-cap increases are conditional sensitivity results; physical service headroom, feeder behavior, costs, transients and prospective verification remain open."
+}

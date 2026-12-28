@@ -1,0 +1,13 @@
+{
+  "version": "en03/continuous-import-optimum/1.0.1",
+  "parent": "successors/continuous-import-optimum-v1/protocol.json, bound through the original freeze",
+  "stage": "Storage/verification implementation correction after v1 reached its artifact cap; reused conditions and first partial outcomes, no new confirmation",
+  "deviation": "docs/results/2026/11-18/continuous-import-optimum-storage-deviation.json",
+  "question": "The identical six-condition, two-arm global import-energy optimum question in v1",
+  "unchanged": ["v1 exact optimization kernel and coefficient values", "all six conditions and full thermal graph", "both arms and strict service/terminal stocks", "512-piece, 16384-candidate, 120s-per-condition and 900s-per-phase budgets", "all numeric gates and earlier outcomes"],
+  "correction": "Losslessly pool rational denominators/coefficients, affine pieces, functions and lattice tables, then use standard-library XZ/LZMA preset6 with an 8 MiB dictionary; check decoded scientific canonical bytes. The independent polygon argument is unchanged, with equivalent half-plane clipping and cached identical verification queries for bounded CPU.",
+  "changed_resource_limit": {"compressed_scientific_bytes": 16777216, "parent_compressed_bytes": 8388608, "reason": "Measured complete intermediate certificates exceed the initial estimate. Retain every condition and verification obligation rather than omitting proof data; this pre-freeze storage allocation changes no numerical threshold."},
+  "verification": "Exact round trip against both retained v1 condition artifacts before this freeze; independent polygon lower-bound, attainability, coverage and all witness checks on all six new results. Preserve v1 resource refusal and partial certificates byte-for-byte.",
+  "resource_scope": "No installations or source copies. Retain v1 evidence plus bounded successor output; canonical and pooled artifact <=64 MiB, compressed total <=16 MiB. The local estimate is increased explicitly in the storage-plan addendum, without changing Storage Guard or authorizing large builds.",
+  "limits": "Same finite thermal graph, time-discrete real-coefficient battery, perfect invented forcing and no actuation/empirical validation as v1. No revised historical native results or independent physical units."
+}

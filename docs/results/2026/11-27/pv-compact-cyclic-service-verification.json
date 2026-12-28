@@ -1,0 +1,170 @@
+{
+  "study": "en03/pv-compact-cyclic-service/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "69253de15231b56d8c8bea7a8a69ff3b4a4629c6d056752e65c63e53bbf53697",
+  "producer_exchange": {
+    "receipt": "solar-capture/docs/results/2026/11-27/pv-compact-dispatch-exchange-verification.json",
+    "receipt_sha256": "0555d0fa85a086d5becc00b43668cdf795a2f6ed8e4428056d6900f1e57e66c0",
+    "envelope": "solar-capture/successors/pv-compact-dispatch-exchange-v1/artifact-manifest.json",
+    "envelope_sha256": "74da099a9c84ac209ef0a93ce22dc57dc65ded9889f1c92bb55d3a1495397a72",
+    "payload": "solar-capture/successors/pv-compact-dispatch-exchange-v1/quarters.json",
+    "payload_sha256": "cd30ec9caeedb6571001b8c3128feeb81f4781b0eb0b4d5ec4101cbf85d09113",
+    "source": {
+      "band_width_mW": 256000,
+      "dataset_doi": "10.48726/6hayh-x0h25",
+      "distribution": "local_research_rights_review_pending",
+      "modeled_support_mW": 4620000,
+      "native_seconds": 10,
+      "producer_receipt_sha256": "928fa8aa2e498688d75dfec2e18a6edfb80be5e1e0989e45dd16fb4c836aab40",
+      "producer_study": "en01/pv-export-summary-bounds/1.0.0",
+      "producer_study_sha256": "a69edfde8d7d546f11fa5c22270051aa1600055c18fb9400e2dd542239de9b05",
+      "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+      "quarter_seconds": 900,
+      "schema": "en01/pv-compact-dispatch-exchange/1.0.0",
+      "slots_per_date": 95
+    }
+  },
+  "scenario": {
+    "admitted_dates": 83,
+    "excluded_dates": 9,
+    "native_seconds": 10,
+    "target_seconds": 900,
+    "usable_stock_Wh": "346.5",
+    "round_trip_efficiency": "81/100",
+    "directional_cap_W": [
+      2100,
+      4620
+    ],
+    "fraction_scale": 10000,
+    "cohort": "Admit only source dates with all 95 quarter positions. Use 00:00 as initial target history and serve 00:15 to 23:45. Retain the indices of missing quarters on excluded dates."
+  },
+  "by_gate_W": {
+    "2100": {
+      "band_improved_dates": 77,
+      "full_service_days": {
+        "attained_extrema": 0,
+        "bands_256": 0,
+        "constant_mean_ceiling": 0,
+        "mean": 0
+      },
+      "highest_band_gain_basis_points": 1238,
+      "mean_basis_points": {
+        "attained_extrema": "615166/83",
+        "bands_256": "648004/83",
+        "constant_mean_ceiling": "700401/83",
+        "mean": "360120/83"
+      },
+      "next_blockers": {
+        "attained_extrema": {
+          "capacity": 75,
+          "daily_replenishment": 3,
+          "discharge_power": 5
+        },
+        "bands_256": {
+          "capacity": 63,
+          "daily_replenishment": 3,
+          "discharge_power": 17
+        },
+        "mean": {
+          "capacity": 79,
+          "daily_replenishment": 4
+        }
+      },
+      "zero_service_days": {
+        "attained_extrema": 0,
+        "bands_256": 0,
+        "constant_mean_ceiling": 0,
+        "mean": 0
+      }
+    },
+    "4620": {
+      "band_improved_dates": 82,
+      "full_service_days": {
+        "attained_extrema": 0,
+        "bands_256": 0,
+        "constant_mean_ceiling": 0,
+        "mean": 0
+      },
+      "highest_band_gain_basis_points": 1401,
+      "mean_basis_points": {
+        "attained_extrema": "622507/83",
+        "bands_256": "662214/83",
+        "constant_mean_ceiling": "700401/83",
+        "mean": "383399/83"
+      },
+      "next_blockers": {
+        "attained_extrema": {
+          "capacity": 80,
+          "daily_replenishment": 3
+        },
+        "bands_256": {
+          "capacity": 80,
+          "daily_replenishment": 3
+        },
+        "mean": {
+          "capacity": 81,
+          "daily_replenishment": 2
+        }
+      },
+      "zero_service_days": {
+        "attained_extrema": 0,
+        "bands_256": 0,
+        "constant_mean_ceiling": 0,
+        "mean": 0
+      }
+    }
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_unit_tests": {
+      "3.11.16": 3,
+      "3.12.14": 3
+    },
+    "independent_audit": {
+      "dispatch_points_checked": 1328,
+      "distinct_circular_boundary_pairs_checked": 11382084,
+      "gate_date_combinations": 166,
+      "status": "PASS",
+      "study_sha256": "4c90f24204f3068da36e9216f008b463cced64621b2bd6ed1b9100938abc07de"
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 13,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 817163,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "producer_files": [
+        "solar-capture/successors/pv-compact-dispatch-exchange-v1/quarters.json"
+      ],
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "changed EN-01 payload"
+      ]
+    },
+    "native_unit_tests": 13,
+    "git_diff_check": "PASS"
+  },
+  "evidence_boundary": "Retrospective cyclic service at one site, with trace-dependent opening stock, completed quarter-hour summaries and ideal ten-second dispatch. Forecast availability, actual storage behavior, field delivery and outside-sample transfer remain unresolved.",
+  "files_sha256": {
+    "successors/pv-compact-cyclic-service-v1/freeze.json": "69253de15231b56d8c8bea7a8a69ff3b4a4629c6d056752e65c63e53bbf53697",
+    "successors/pv-compact-cyclic-service-v1/results/study.json": "4c90f24204f3068da36e9216f008b463cced64621b2bd6ed1b9100938abc07de",
+    "successors/pv-compact-cyclic-service-v1/results/audit.json": "0c9ff9a18fde2041297125003adee5d1195d4b728fc07c9985726434187e75c0",
+    "successors/pv-compact-cyclic-service-v1/results/export-manifest.json": "4a6f63f8b8d167048aeba6294e790e813aaf7e19e34b06071e94e5579bac5d3e",
+    "successors/pv-compact-cyclic-service-v1/results/first-attempt.json": "24a39ba7cd4b70d28fd760ecccb88a98ec039376282ccec8b350a59c3fca2d47",
+    "docs/results/2026/11-27/pv-compact-cyclic-service-findings.md": "f03d6de7f69b4205d46dd017ebf2788bafb39644a44318dcd4d934b036b63588"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "study": "en03/pv-carry-midnight-debit/1.0.0",
+  "status": "PASS",
+  "source": {
+    "dataset_doi": "10.48726/6hayh-x0h25",
+    "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "carry_receipt_sha256": "f94d7f8491eddd1bbf3f87c8c769824fa21ce6c0e9034a38030bea783c5091dd",
+    "admitted_dates": 56,
+    "excluded_dates": 6,
+    "consecutive_run_lengths_days": [1, 2, 10, 43],
+    "observed_midnight_links_per_gate_arm": 52,
+    "deliverable_capacity_Wh": 346.5,
+    "round_trip_efficiency": "81/100"
+  },
+  "primary": {
+    "largest_fixed_debit_at_any_original_target_Wh_exact": "4697671/28800000",
+    "gate_W": 2100,
+    "information": "mean_and_extrema",
+    "order": "chronological",
+    "binding_dates": ["2023-07-13", "2023-07-14"],
+    "minimum_reduction_basis_points_at_1_Wh": 2,
+    "minimum_reduction_basis_points_at_5_Wh": 11,
+    "zero_debit_optima_still_feasible_at_0_1_Wh": 8
+  },
+  "checks": {
+    "first_capture_python": "3.12.14",
+    "parent_zero_debit_optima_and_day_stock_parity": "PASS",
+    "owner_unit_tests": 13,
+    "focused_method_tests_per_interpreter": 4,
+    "git_diff_check": "PASS",
+    "independent_audit": {
+      "status": "PASS",
+      "frontiers": 16,
+      "optima": 40,
+      "predecessors_rejected": 38,
+      "infeasible_debits": 0,
+      "day_ledgers": 2688,
+      "paid_midnights": 2568
+    },
+    "separate_gitless_source_tree": {
+      "python": "3.11.16",
+      "read_only_hardlinked_source_files": 99,
+      "logical_source_bytes": 9415536,
+      "source_manifest_sha256": "a23fcad01aa9d1d5600fd52709c70b9af28d51a72376e75c74aa55238a1747ae",
+      "source_hash_readback": "PASS",
+      "exact_replay": "PASS",
+      "independent_audit": "PASS",
+      "runtime_guards": ["socket creation denied", "DNS lookup denied", "file writes denied", "original workspace path denied"],
+      "negative_cases_rejected": ["wrong pin", "changed debit method", "changed parent result", "changed EN-01 projection",
+        "changed exclusive-capture declaration", "false supported debit frontier"],
+      "negative_test_correction": "An appended newline preserved the marker's parsed JSON and the semantic audit accepted it. Changing the exclusive-capture declaration to false was rejected. The byte-exact replay and archived digest cover the marker bytes.",
+      "fresh_installation": false
+    }
+  },
+  "files_sha256": {
+    "successors/pv-carry-midnight-debit-v1/freeze.json": "6f9d6e9a02c67e1478709c76ca178155ee476168f2d9fd7ef5ff4b8414db39b4",
+    "successors/pv-carry-midnight-debit-v1/results/first-attempt.json": "4100896f3b501a57bef90a585cee787a68555f0911836ad4352088c4cf575f25",
+    "successors/pv-carry-midnight-debit-v1/results/study.json": "79a26419983236c47b47a15175feb964f2f0103db7a96fd390a2d447d8418d09",
+    "docs/results/2026/11-26/pv-carry-midnight-debit-findings.md": "f4b17749289177a4513a51280c147961f46b45311b39142c6e8873f01fac27b5"
+  },
+  "scope": "Hypothetical fixed delivered-stock energy debit with exact retrospective summaries. Observed chronology has four disjoint finite episodes. Arbitrary order and repetition operate on the fixed roster with original first-window commitments. Physical loss rates and unseen days remain unverified."
+}

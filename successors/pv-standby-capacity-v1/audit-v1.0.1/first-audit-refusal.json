@@ -1,0 +1,15 @@
+{
+  "study": "en03/pv-standby-capacity/1.0.0",
+  "entry": "audit.py",
+  "status": "FAIL",
+  "observed_on": "2026-11-27",
+  "runtime": "Python 3.12.14",
+  "observed_contexts": ["original checkout", "gitless read-only stage"],
+  "source_freeze_sha256": "6d86315dc2ac736d29e2527ea67663fa03a9efb80102cd31417ffa73f2bd8881",
+  "source_study_sha256": "ddeb2487c44460a646bef8388c3cc98a9fb21cb58cea8254bbaedc0f57374943",
+  "error": "ImportError: cannot import name 'bind' from 'run'",
+  "failing_import": "pv-summary-bounds-v1/study.py:46: from run import bind as bind_producer, read_days",
+  "resolved_module": "pv-standby-capacity-v1/run.py",
+  "phase": "inherited source admission, before independent numerical checks",
+  "isolated_primary_replay_already_passed": true
+}

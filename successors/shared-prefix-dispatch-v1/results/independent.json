@@ -1,0 +1,242 @@
+{
+  "complete_composed_thermal_paths_recomputed": true,
+  "counts": {
+    "attaining_trajectories": 9,
+    "exact_bus_quarters_checked": 1728,
+    "infeasible_trajectory_rows": 7,
+    "maximum_thermal_discrepancy": 3.217839005503149e-14,
+    "nonanticipating_prefix_pairs": 2,
+    "thermal_hours_checked": 432,
+    "thermal_scalar_comparisons": 6498
+  },
+  "freeze_sha256": "f877a03be4481791cacfc44f086ba2250178e646e25c6a077b066ae7255134b8",
+  "imports_primary_optimizer": false,
+  "mean_terminal_checks": [
+    63,
+    7
+  ],
+  "new_measurements": 0,
+  "new_prefix_certificates_verified_globally": true,
+  "operating_authority": "none",
+  "outcomes": [
+    {
+      "arm": "continuous_inventory",
+      "branch_import_kwh": {
+        "causal": {
+          "heating-cold": {
+            "$q": "52197309724843083081100204342131492717315256987055/730750818665451459101842416358141509827966271488"
+          },
+          "heating-warm": {
+            "$q": "61969861171553776873715004943316102665151653731425/1461501637330902918203684832716283019655932542976"
+          }
+        },
+        "oracle": {
+          "heating-cold": {
+            "$q": "52197309724843083081100204342131492717315256987055/730750818665451459101842416358141509827966271488"
+          },
+          "heating-warm": {
+            "$q": "61611943048267733774161257926444273086064317553761/1461501637330902918203684832716283019655932542976"
+          }
+        }
+      },
+      "causal_expected_import_kwh": {
+        "$q": "166364480621239943035915413627579088099782167705535/2923003274661805836407369665432566039311865085952"
+      },
+      "fork_stocks": {
+        "causal": {
+          "heating-cold": {
+            "battery_kwh": {
+              "$q": "136440776927102935145348992301809/162259276829213363391578010288128"
+            },
+            "thermal_kwh": 6
+          },
+          "heating-warm": {
+            "battery_kwh": {
+              "$q": "136440776927102935145348992301809/162259276829213363391578010288128"
+            },
+            "thermal_kwh": 6
+          }
+        },
+        "oracle": {
+          "heating-cold": {
+            "battery_kwh": {
+              "$q": "136440776927102935145348992301809/162259276829213363391578010288128"
+            },
+            "thermal_kwh": 6
+          },
+          "heating-warm": {
+            "battery_kwh": {
+              "$q": "0"
+            },
+            "thermal_kwh": 0
+          }
+        }
+      },
+      "grid_limit_kw": 4,
+      "oracle_expected_import_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "perfect_information_value_kwh": {
+        "$q": "2205840740081513/18014398509481984"
+      },
+      "status": "PAIRED_OPTIMA"
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "branch_import_kwh": {
+        "causal": {
+          "heating-cold": {
+            "$q": "11803487829417038144073692878560404101036147973979/164418934199726582354396464410915924500742668288"
+          },
+          "heating-warm": {
+            "$q": "7019381177450520996317215388810698183569441267547/164418934199726582354396464410915924500742668288"
+          }
+        },
+        "oracle": {
+          "heating-cold": {
+            "$q": "11803487829417038144073692878560404101036147973979/164418934199726582354396464410915924500742668288"
+          },
+          "heating-warm": {
+            "$q": "6979115388580841146623996495905641249198826823515/164418934199726582354396464410915924500742668288"
+          }
+        }
+      },
+      "causal_expected_import_kwh": {
+        "$q": "9411434503433779570195454133685551142302794620763/164418934199726582354396464410915924500742668288"
+      },
+      "fork_stocks": {
+        "causal": {
+          "heating-cold": {
+            "battery_kwh": {
+              "$q": "1"
+            },
+            "thermal_kwh": 6
+          },
+          "heating-warm": {
+            "battery_kwh": {
+              "$q": "1"
+            },
+            "thermal_kwh": 6
+          }
+        },
+        "oracle": {
+          "heating-cold": {
+            "battery_kwh": {
+              "$q": "1"
+            },
+            "thermal_kwh": 6
+          },
+          "heating-warm": {
+            "battery_kwh": {
+              "$q": "0"
+            },
+            "thermal_kwh": 0
+          }
+        }
+      },
+      "grid_limit_kw": 4,
+      "oracle_expected_import_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "perfect_information_value_kwh": {
+        "$q": "2205840740081513/18014398509481984"
+      },
+      "status": "PAIRED_OPTIMA"
+    },
+    {
+      "arm": "continuous_inventory",
+      "branch_import_kwh": {
+        "causal": {
+          "heating-cold": null,
+          "heating-warm": null
+        },
+        "oracle": {
+          "heating-cold": null,
+          "heating-warm": {
+            "$q": "61611943048267733774161257926444273086064317553761/1461501637330902918203684832716283019655932542976"
+          }
+        }
+      },
+      "causal_expected_import_kwh": null,
+      "fork_stocks": {
+        "causal": {
+          "heating-cold": null,
+          "heating-warm": null
+        },
+        "oracle": {
+          "heating-cold": null,
+          "heating-warm": {
+            "battery_kwh": {
+              "$q": "11129108774333/32425917317067572"
+            },
+            "thermal_kwh": 0
+          }
+        }
+      },
+      "grid_limit_kw": 2,
+      "oracle_expected_import_kwh": null,
+      "perfect_information_value_kwh": null,
+      "status": "INFEASIBLE_SUPPORT"
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "branch_import_kwh": {
+        "causal": {
+          "heating-cold": null,
+          "heating-warm": null
+        },
+        "oracle": {
+          "heating-cold": null,
+          "heating-warm": null
+        }
+      },
+      "causal_expected_import_kwh": null,
+      "fork_stocks": {
+        "causal": {
+          "heating-cold": null,
+          "heating-warm": null
+        },
+        "oracle": {
+          "heating-cold": null,
+          "heating-warm": null
+        }
+      },
+      "grid_limit_kw": 2,
+      "oracle_expected_import_kwh": null,
+      "perfect_information_value_kwh": null,
+      "status": "INFEASIBLE_SUPPORT"
+    }
+  ],
+  "physical_validation": false,
+  "prefix_checks": [
+    {
+      "grouped_exact_applications": 198649,
+      "verified_quarter_transforms": 3592
+    },
+    {
+      "grouped_exact_applications": 125379,
+      "verified_quarter_transforms": 3592
+    },
+    {
+      "grouped_exact_applications": 191715,
+      "verified_quarter_transforms": 3592
+    },
+    {
+      "grouped_exact_applications": 36088,
+      "verified_quarter_transforms": 3592
+    },
+    {
+      "grouped_exact_applications": 306567,
+      "verified_quarter_transforms": 3592
+    },
+    {
+      "grouped_exact_applications": 36088,
+      "verified_quarter_transforms": 3592
+    }
+  ],
+  "source_tail_audit": "continuous-import-optimum-v1.0.4/results/audit.json",
+  "source_tail_certificates_reverified_globally": false,
+  "status": "PASS",
+  "study_sha256": "8e388e7ab1fbebe1c133f21bc483a2b2cef4d682bfac7f028793f3b923d39a46",
+  "version": "en03/shared-prefix-dispatch/1.0.0"
+}

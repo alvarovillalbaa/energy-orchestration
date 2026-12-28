@@ -1,0 +1,15 @@
+{
+  "deviation": "Current released source has documented terminal-newline normalization after first study; these bind exact current bytes, historical archive preserved separately.",
+  "files": {
+    "src/energy_orchestration/__init__.py": "e87084260481543ebca7732b7dd73ff43a15138838677c6e843897aa6f025385",
+    "src/energy_orchestration/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "src/energy_orchestration/cli.py": "11c3a71d71dc00e21316d6a8f230c133a1d0b47ed8584301296e64451cbbae91",
+    "src/energy_orchestration/controllers.py": "5cadb9be855af832529cd00ff8e635c583a0ae5f3db5e63cc37db4553da67044",
+    "src/energy_orchestration/model.py": "4e7edadea0cbaefff18b01c7a97e8bce7cdba6ede8f45aaf620222ca2a060eac",
+    "src/energy_orchestration/physics.py": "749a7a87df9afcbb527e3acfe78c2004c0dd4169e60c91d609a9ac5bccd1b0be",
+    "src/energy_orchestration/runner.py": "9c94fb59d070447fceea340eeafcebc08a87b51efc9144211777ddb8dc200df5",
+    "src/energy_orchestration/simulator.py": "a95ecf229d65941da1baf3e1b03813367a809977a034f470f4dd04ae4151e0a0"
+  },
+  "historical_freeze_sha256": "e9b9f46b0600bbab5479dab17d6862a1e03378e24afe4c368e0160549731a772",
+  "historical_source_archive_sha256": "1f9bbc9070b595ef17f320ad551771943349884139debfe89878334a77a506fc"
+}

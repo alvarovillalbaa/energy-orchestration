@@ -1,0 +1,175 @@
+{
+  "study": "en03/source-diversity/1.0.0",
+  "question": "Can broad supply, storage and causal dispatch raise distinct source shares while limiting unmet demand, spillage and losses at fixed nameplate capacity?",
+  "files": [
+    "project.py",
+    "offers.json"
+  ],
+  "demand": "Fixed 48 hourly requests with complete EN-04 → EN-05 baseline and treatment electricity profiles including recovery. Match the same requests between dispatch arms. Failure to serve excludes a thermal-comfort claim. One location per scenario.",
+  "en04_sha256": "91ae8bc84386790c842a32428d6a1e8ee27ed3485b4bae2bf4645783b39920b0",
+  "en05_sha256": "53444bb8cbbc48115eeefe951119ab17469aa84186f73594727d5e60ab2a4b29",
+  "capacity_kW": 5.2,
+  "families": {
+    "pv": "solar",
+    "csp": "solar",
+    "onshore": "wind",
+    "offshore": "wind",
+    "run_river": "hydro",
+    "reservoir": "hydro",
+    "geothermal": "geothermal",
+    "nuclear": "nuclear",
+    "biomass": "bioenergy",
+    "biogas": "bioenergy",
+    "tidal": "tidal",
+    "wave": "wave",
+    "gas": "gas",
+    "coal": "coal"
+  },
+  "portfolios": {
+    "fossil": [
+      "gas",
+      "coal"
+    ],
+    "variable": [
+      "pv",
+      "onshore"
+    ],
+    "mixed": [
+      "pv",
+      "onshore",
+      "reservoir",
+      "gas"
+    ],
+    "nonfossil": [
+      "pv",
+      "csp",
+      "onshore",
+      "offshore",
+      "run_river",
+      "reservoir",
+      "geothermal",
+      "nuclear",
+      "biomass",
+      "biogas",
+      "tidal",
+      "wave"
+    ],
+    "broad": [
+      "pv",
+      "csp",
+      "onshore",
+      "offshore",
+      "run_river",
+      "reservoir",
+      "geothermal",
+      "nuclear",
+      "biomass",
+      "biogas",
+      "tidal",
+      "wave",
+      "gas",
+      "coal"
+    ]
+  },
+  "flexible_order_and_limits": {
+    "reservoir": [
+      1,
+      15
+    ],
+    "biogas": [
+      0.9,
+      17
+    ],
+    "biomass": [
+      0.5,
+      23
+    ],
+    "gas": [
+      0.85,
+      42
+    ],
+    "coal": [
+      0.25,
+      44
+    ]
+  },
+  "limit_order": [
+    "allowed upward ramp fraction of nameplate per hour, immediate downward ramp",
+    "48-hour dispatch energy budget in full-power hours"
+  ],
+  "weather": {
+    "fair": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "drought": [
+      1.1,
+      0.65,
+      0.25,
+      1
+    ],
+    "lull": [
+      0.3,
+      0.15,
+      0.65,
+      0.55
+    ]
+  },
+  "weather_order": [
+    "sun",
+    "wind",
+    "hydro availability and reservoir budget",
+    "nuclear supply after outage starts at hour 14 through 27"
+  ],
+  "storage_kWh": 2,
+  "storage_kW": 1,
+  "storage_charge_discharge_eta": {
+    "none": [
+      1,
+      1
+    ],
+    "lithium_ion": [
+      0.95,
+      0.95
+    ],
+    "sodium_ion": [
+      0.91,
+      0.92
+    ],
+    "flow": [
+      0.86,
+      0.87
+    ],
+    "pumped_hydro": [
+      0.89,
+      0.9
+    ],
+    "thermal_to_electric": [
+      0.91,
+      0.45
+    ],
+    "compressed_air": [
+      0.81,
+      0.75
+    ],
+    "hydrogen": [
+      0.68,
+      0.52
+    ]
+  },
+  "policies": [
+    "flex_first",
+    "storage_first"
+  ],
+  "threshold_pct": [
+    0.1,
+    1,
+    5,
+    10
+  ],
+  "primary": "Count families providing at least 1% of served power integrated across the entire episode, including proportional attribution through storage. Rank each portfolio by most complete service cases, then least total unmet energy, most mean families, least spill plus loss. Equal weights, all 18 deterministic stress windows per option. Report trade-offs, sensitivity and adverse cases, no population inference.",
+  "accounting": "Generation available at bus = served + spilled + storage losses. Empty initial/final inventory. No imports, exports or forced discharge credit. Retain all cases and reject unbalanced runs.",
+  "limitations": "Resource factors and all technology efficiency cards are invented sensitivities, with no economic, equipment, grid or deployment validation. Concentrated solar and thermal storage do not supply a separate primary source. Only upward flexible-source ramps and energy budgets are modeled."
+}

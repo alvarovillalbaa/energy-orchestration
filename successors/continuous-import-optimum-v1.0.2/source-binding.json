@@ -1,0 +1,13 @@
+{
+  "version": "en03/continuous-import-optimum/1.0.2",
+  "source_version": "en03/continuous-import-optimum/1.0.1",
+  "source_freeze_path": "successors/continuous-import-optimum-v1.0.1/freeze.json",
+  "source_freeze_sha256": "d00a7cde67999cbcb38e5b02272f5c392e6cd846bed8d5414ec72ba7bfc28061",
+  "source_manifest_path": "successors/continuous-import-optimum-v1.0.1/results/manifest.json",
+  "source_manifest_sha256": "b943cc73e83cc797c1c3f7969e89c3e6249ccd7483d554aa6d36b76a007cc1d3",
+  "payload_policy": "All six source compressed/pool/canonical hashes are in that manifest and rebound in this version's freeze; read the original payloads in place. No scientific value is modified or recopied.",
+  "first_audit_failure": "successors/continuous-import-optimum-v1.0.1/results/audit-first-failure.json",
+  "capture_complete": true,
+  "source_audit_passed": false,
+  "new_conditions_or_confirmation": false
+}

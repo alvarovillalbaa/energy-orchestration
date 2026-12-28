@@ -1,0 +1,51 @@
+{
+  "denial_probes_per_process": 8,
+  "exact_replay": true,
+  "files_sha256": {
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-charge-2c-origin-offset-sizing.json": "586ff209d000850f0d96832babb4a6aa3f6c021ca6aec502c6f3558f2eb8a78b",
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-offset-jitter-findings.md": "a0cef21f83e445f8f92b1ae3dbed9be195d35fc1dbb8a007994592b50ff74122",
+    "energy-orchestration/successors/solar-hakadi-offset-jitter-v1/README.md": "a046c0cd74d5377e2bd405c24e1eabafd8515ccd707dd21365703e9a4884c786",
+    "energy-orchestration/successors/solar-hakadi-offset-jitter-v1/freeze.json": "065a772c98ab98392d6bb0b2549d8cfd4ddc9d1c8dc0221aee0537c16da9caa8",
+    "energy-orchestration/successors/solar-hakadi-offset-jitter-v1/protocol.json": "d39345dcfdaa42c8bd4492df24b7bb3a7a3e26bb5b66588daa621ac6e8e907e0",
+    "energy-orchestration/successors/solar-hakadi-offset-jitter-v1/results/first-attempt.json": "c5547858566bb580f92569785896085b8ee7a5fe38c7ec33b446e5792ae3f8d5",
+    "energy-orchestration/successors/solar-hakadi-offset-jitter-v1/results/study.json": "5b86c6d444e37512451144949522ac5e4885113ecb669af850e8c52edc840e6f",
+    "energy-orchestration/successors/solar-hakadi-offset-jitter-v1/run_offset_jitter_join.py": "366e401fbf87530a63b0fefb9c2af27b290b974142f3b50d4fb69ad4424ef6a5",
+    "energy-orchestration/successors/solar-hakadi-offset-voltage-v1/run_join.py": "11535214b8e6f387bd3a523b91618c441d825b7dbdecaa78d1623223a0eeef0d",
+    "energy-orchestration/tools/verify_no_preview_export.py": "b835ab348b25aa747a692e31b6e464cdab1e7b32e76a0f473e09c4a617737d70",
+    "energy-orchestration/tools/verify_solar_hakadi_offset_jitter.py": "5e403d7901b059a78c0cb0d1c611eca02bfad88a67714dbdf24dc079dd24f8b1",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-2c-offset-jitter-verification.json": "fecec512d80e0c469040205683c660f538174c900a523e7f96c9efbd54cec714",
+    "storage-density/successors/hakadi-charge-2c-offset-jitter-v1/freeze.json": "a0dbc737c410962bbbc9aede230a0e2d351cbf4d5fe33c6d9dba3a079021546d",
+    "storage-density/successors/hakadi-charge-2c-offset-jitter-v1/results/study.json": "62153fa6104945f552bc9c4b7a9e9c4849b8dd4136250be0958cb31571629d8b"
+  },
+  "freeze_sha256": "065a772c98ab98392d6bb0b2549d8cfd4ddc9d1c8dc0221aee0537c16da9caa8",
+  "gitless": true,
+  "independent_audit": {
+    "continuous_allowance_power_rectangles": 2,
+    "endpoint_witnesses": 4,
+    "producer_json_only": true,
+    "status": "PASS",
+    "study_sha256": "5b86c6d444e37512451144949522ac5e4885113ecb669af850e8c52edc840e6f"
+  },
+  "logical_bytes": 140946,
+  "native_en03": {
+    "decisions": 25920,
+    "failed_runs": 0,
+    "runs": 270,
+    "status": "PASS",
+    "unit_tests": 13
+  },
+  "payload_bytes_copied": 0,
+  "producer_json_only": true,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 13,
+  "status": "PASS",
+  "study_sha256": "5b86c6d444e37512451144949522ac5e4885113ecb669af850e8c52edc840e6f",
+  "temporary_export_removed": true,
+  "wrong_pin_controls": {
+    "audit": "study",
+    "replay": "freeze"
+  }
+}

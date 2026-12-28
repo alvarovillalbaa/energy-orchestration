@@ -1,0 +1,47 @@
+{
+  "counts": {
+    "additional_oracle_weights": 2,
+    "additional_policy_vectors": 0,
+    "channel_joint_mass_roles": 24,
+    "cover_intervals": 59,
+    "exact_cover_intervals": 59,
+    "feasible_affine_policy_vectors": 16,
+    "new_compressed_scientific_bytes": 2087248,
+    "positive_gap_intervals": 0,
+    "posterior_oracle_weights": 15,
+    "reopened_source_compressed_bytes": 13436804,
+    "reused_oracle_weights": 13,
+    "source_branch_oracle_roles": 8,
+    "summary_roles": 24
+  },
+  "formal_proof_checker": false,
+  "freeze_sha256": "b789c0f1c0902b6199e1536343164aa5a54edf54afddb7303a0898585201d6a2",
+  "new_global_prefix_checks": [
+    {
+      "grouped_exact_applications": 192155,
+      "verified_quarter_transforms": 3592
+    },
+    {
+      "grouped_exact_applications": 192165,
+      "verified_quarter_transforms": 3592
+    }
+  ],
+  "new_measurements": 0,
+  "new_policy_witness_checks": {
+    "exact_bus_quarters_checked": 0,
+    "thermal_hours_checked": 0,
+    "thermal_scalar_comparisons": 0
+  },
+  "operating_authority": "none",
+  "physical_validation": false,
+  "primary_optimizer_imported": false,
+  "source_prefix_proofs_reused_not_globally_regenerated": 13,
+  "status": "PASS",
+  "study_sha256": "cc7dbb8ed6b414b2a72b3c24a895e14948341d14c7ac8cd1355644432ed52942",
+  "version": "en03/posterior-closure/1.0.1",
+  "weighted_terminal_checks": [
+    63,
+    63
+  ],
+  "whole_posterior_and_discovery_verified": true
+}

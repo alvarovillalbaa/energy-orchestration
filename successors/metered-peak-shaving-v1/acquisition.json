@@ -1,0 +1,33 @@
+{
+  "source": "Open Power System Data, Household Data package, 2020-04-15; original CoSSMic project measurements",
+  "index": "https://data.open-power-system-data.org/household_data/2020-04-15",
+  "license": "CC-BY-4.0",
+  "bodies": {
+    "hourly": {
+      "url": "https://data.open-power-system-data.org/household_data/2020-04-15/household_data_60min_singleindex.csv",
+      "path": "raw/household-hourly.csv",
+      "status": 200,
+      "bytes": 15654559,
+      "sha256": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+      "last_modified": "Tue, 14 Apr 2020 18:29:34 GMT",
+      "content_type": "text/csv; charset=utf-8"
+    },
+    "metadata": {
+      "url": "https://data.open-power-system-data.org/household_data/2020-04-15/datapackage.json",
+      "path": "raw/datapackage.json",
+      "status": 200,
+      "bytes": 127598,
+      "sha256": "93500241f4bb19f84f2668b100f53ec531e0c7dcbfa5d8759425c1375d588670",
+      "last_modified": "Mon, 12 Oct 2020 11:35:47 GMT",
+      "content_type": "application/json; charset=utf-8"
+    },
+    "processing": {
+      "url": "https://raw.githubusercontent.com/isc-konstanz/household_data/2020-04-15/processing.ipynb",
+      "path": "raw/processing.ipynb",
+      "bytes": 32245,
+      "sha256": "355932c852148b845dca679acdf855d3f2d01128dc5a38e1df794163d63a3116"
+    }
+  },
+  "processing_transport": "An initial combined command failed DNS. The direct bounded HTTPS request succeeded, and the notebook was inspected as text only.",
+  "digest_boundary": "Hashes bind the downloaded bodies. The official package metadata does not give a reference SHA-256 for the hourly file."
+}

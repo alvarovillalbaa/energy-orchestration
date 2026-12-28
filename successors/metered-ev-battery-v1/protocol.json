@@ -1,0 +1,40 @@
+{
+  "version": "en03/metered-ev-battery/1.0.0",
+  "question": "On matched metered household days, does shifting EV charging by clock change the daily net import peak reduction attainable by a small PV-charged battery?",
+  "registration": "Freeze the new hypothesis, scoring, parser, solver and audit before the first coupled run. Prior studies used this archive. Treat this as an exploratory counterfactual replay.",
+  "dataset_version": "2020-04-15",
+  "site": "DE_KN_residential4",
+  "first_day_utc": "2016-01-01",
+  "last_day_exclusive_utc": "2017-01-01",
+  "feeds": ["grid_import", "grid_export", "pv", "ev"],
+  "event_hours_utc": [16, 17, 18, 19],
+  "extension_hours": 2,
+  "capacity_kWh": 2,
+  "bus_rate_kW": 1,
+  "one_way_efficiency": "9/10",
+  "running_target_fraction": "4/5",
+  "input_sha256": {
+    "energy-orchestration/successors/metered-peak-shaving-v1/freeze.json": "206f685baafe01485f7689d09ff149d3a842cf69607b8e31d311d6a26607af69",
+    "energy-orchestration/successors/metered-peak-shaving-v1/acquisition.json": "c813ca5e77b749b62c9eeb28fc9f863a2d0067763b2612b7182f8366480d6bef",
+    "energy-orchestration/successors/metered-peak-shaving-v1/raw/datapackage.json": "93500241f4bb19f84f2668b100f53ec531e0c7dcbfa5d8759425c1375d588670",
+    "energy-orchestration/successors/metered-peak-shaving-v1/raw/household-hourly.csv": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+    "energy-orchestration/successors/metered-peak-floor-v1/freeze.json": "72b3f4f5a45f184415eb02937b81d091ae76118a533e15167429640a308911bb",
+    "energy-orchestration/successors/metered-peak-floor-v1/policy.py": "677113d59f0544da6a3b66aee7c75cce07db2d12e2d51b308fd792d2a5d72560",
+    "demand-flexibility/successors/metered-ev-shift-v1/source-binding.json": "50be7ed7fafd26cb494276b5c8791cd023f4645376d12551b7b346d6e89bca1e",
+    "demand-flexibility/successors/causal-ev-shift-v1/protocol.json": "2f8b14e763e856f12af498e917b0308aaddc9aab821213dc4146df0f9d889dae",
+    "demand-flexibility/successors/causal-ev-shift-v1/freeze.json": "86261581f155824e02cfa9329dcbd0bcb2184560cbcc84bcee8561bfa53f4aeb",
+    "demand-flexibility/successors/causal-ev-shift-v1/results/study.json": "e2cba03ec9b81da2b469ad66505b61427d925d826592f8330040de874b19bbcc",
+    "demand-flexibility/successors/causal-ev-shift-v1/results/audit.json": "9b8e2121b1d8666142cd83bf317dae3da664371b8f8fabf6c3cdc8d2bf1398ca"
+  },
+  "cohort": "Retain all 366 dates and exact EN-05 dispositions under the later-label hourly convention. Replay all complete days with contained nonzero charging, plus complete no-charge days as controls. Verify the original hourly tape digest and rederive each clock schedule from the declared release energy, window and cap.",
+  "arms": {
+    "recorded": "Recorded EV schedule with no battery.",
+    "shift": "Imported EN-05 clock schedule with no battery.",
+    "battery": "Recorded EV schedule with the EN-03 running threshold and peak floor.",
+    "shift_battery": "Imported clock schedule with the same EN-03 policy."
+  },
+  "dispatch": "Net kWh in a one-hour slot is grid import minus export plus scheduled EV minus recorded EV. Hold PV and other demand fixed. The battery observes exact current-hour net and past state. It charges only from current surplus. It discharges toward the greater of 80% of the running uncontrolled import peak and the previous controlled peak. Charging and discharging are each limited by 1 kW. The battery starts empty each UTC day. Record daily residual stock and do not transfer it between days.",
+  "benchmark": "Compute the exact minimum nonnegative full-day import peak for each fixed EV schedule under the same battery constraints and perfect foresight. Audit with backwards stock feasibility and a binding inequality. Joint optimization of EV and battery is outside this comparison.",
+  "scoring": "Analyze each metric on the 73 charging days. Primary metric is daily peak hourly net import in kW. Compare each arm vs recorded, shift plus battery vs battery, and conditional optimum with shift vs recorded. Daily interaction is peak(battery) + peak(shift) - peak(recorded) - peak(shift_battery). Positive values indicate more peak reduction than the sum of individual reductions. Report both signs and the mean. Also record evening and post-event peaks, net import energy, PV surplus absorbed, discharge energy, efficiency loss and terminal stock. Require identity within matched EV pairs on no-charge days.",
+  "limits": "One previously studied residence and calendar year with substantial incomplete coverage. Charging cards, EV connection windows, current-hour telemetry, perfect actuation, fixed battery parameters and a daily empty initialization are modeled. Evidence concerns counterfactual hourly net import under these assumptions."
+}

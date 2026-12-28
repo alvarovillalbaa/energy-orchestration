@@ -1,0 +1,43 @@
+{
+  "counts": {
+    "attained_rows": 700,
+    "battery_domains": 2,
+    "frontier_rows": 1400,
+    "infeasible_support_rows": 700,
+    "registered_channels": 14,
+    "reveal_hours": 25
+  },
+  "empirical_forecast_skill_identified": false,
+  "files_sha256": {
+    "energy-orchestration/docs/results/2026/11-24/delayed-alert-development.json": "a0b9c5aa509aa29111f12f7b54700199de48e2f6a389e866cc031f0b119f0990",
+    "energy-orchestration/docs/results/2026/11-24/delayed-alert-findings.md": "84a972e78c4a5418d47d77f67fef70db385af0f9a8ea317b7fb5d9ae3a8136ed",
+    "energy-orchestration/docs/results/2026/11-24/delayed-alert-first.json": "8e3b749e669c1e2609348133d1aa3ba8edee59f552cbef1ea69dcab683cf1f6d",
+    "energy-orchestration/docs/results/2026/11-24/delayed-alert-native.json": "957f42bd50e81634d8e4d917266e502b4cc71f5631709363e3cb6142efe497be",
+    "energy-orchestration/docs/results/2026/11-24/delayed-alert-python311.json": "28d8b67ce3fb03e162692c15a25a39f55f2680b9c8638083f759b09ee45b34b5",
+    "energy-orchestration/docs/results/2026/11-24/delayed-alert-python312.json": "0aecbabd10cc2cfca7b6dac2db656c5cd6a680976e9d599cf40029c6ea342619",
+    "energy-orchestration/docs/results/2026/11-24/delayed-alert-workspace.json": "4ebe3fdc21ef92730eef6bef8dc664756a8fb549d75278e53d035568979f8251",
+    "energy-orchestration/successors/delayed-alert-v1/README.md": "83db8c9d682e8a2d84eca0ccedddc18e7c01d4e01281676a36c3e0753e21b9ce",
+    "energy-orchestration/successors/delayed-alert-v1/audit.py": "63e7d6b6c7ebebd0abdda856444702ed3efc1e8176149c860ef1599a35815343",
+    "energy-orchestration/successors/delayed-alert-v1/freeze.json": "0207d241063de115d934b4549f978fda46d52f8a3b129e0898f814c1fb2ba784",
+    "energy-orchestration/successors/delayed-alert-v1/propagate.py": "7b99d6378412040cb7cf70e2f4ce4afe0ced33ba0a3deff7f6322d8e430eff98",
+    "energy-orchestration/successors/delayed-alert-v1/protocol.json": "c53cbca9cc9984155bfebf818409f7f30a52b5c89beaa7542411f0c6e433f240",
+    "energy-orchestration/successors/delayed-alert-v1/reference.md": "555dbb86d8f355f936edf01c6c1ee3dd3773cb5ace91625b7625cdab3638e95b",
+    "energy-orchestration/successors/delayed-alert-v1/results/audit.json": "d20fed5b5cfdf8fc4eced869a1a7416c4c8e9b6e0d57627a693d4bddd85bcccd",
+    "energy-orchestration/successors/delayed-alert-v1/results/first-attempt.json": "0f28df8e8bf929bd96844266282dcb55372d0656366968330580ee48dc375785",
+    "energy-orchestration/successors/delayed-alert-v1/results/study.json": "183b6225eaf9c1d3e564c43db70798fce6aef4bcd8da96b8d1a290022eec5447",
+    "energy-orchestration/successors/delayed-alert-v1/run.py": "a832f012ece1f9d592e487b6cd510957584238cb3571bb597c29079fbca6d6e7",
+    "energy-orchestration/successors/delayed-alert-v1/source.py": "1bb2c351280b358e64b078f4c005053253807a31d59ba39b7bca326278ebeee4",
+    "energy-orchestration/successors/delayed-alert-v1/tests/test_delay.py": "3f45d998ffac3380818502cba2de4576d4ed6f5f31110264282d14e4a15676a9"
+  },
+  "freeze_sha256": "0207d241063de115d934b4549f978fda46d52f8a3b129e0898f814c1fb2ba784",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 1479,
+  "scientific_sha256": {
+    "audit": "d20fed5b5cfdf8fc4eced869a1a7416c4c8e9b6e0d57627a693d4bddd85bcccd",
+    "study": "183b6225eaf9c1d3e564c43db70798fce6aef4bcd8da96b8d1a290022eec5447"
+  },
+  "status": "PASS"
+}

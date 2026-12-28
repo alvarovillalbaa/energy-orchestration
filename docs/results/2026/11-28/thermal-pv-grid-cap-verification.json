@@ -1,0 +1,212 @@
+{
+  "study": "en03/thermal-pv-grid-cap/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "5de2c1b3716ada399e7443680abc30bf99d14f5f06e88e56532a18f286ef82f2",
+  "source_pins": {
+    "site_receipt": {
+      "path": "energy-orchestration/docs/results/2026/11-16/thermal-dispatch-exchange-v1-verification.json",
+      "sha256": "69631e55ed46fb3e4fcde1c4678ef7ad8123b025cc9c54a0634f81249aced371"
+    },
+    "site_comparison": {
+      "path": "energy-orchestration/successors/thermal-dispatch-exchange-v1/results/comparison.json",
+      "sha256": "6f87fc0bdc58a8a73b560567b64d83bfd7a38c72b2d158a6d8135895918a1941"
+    },
+    "thermal_receipt": {
+      "path": "demand-flexibility/docs/results/2026/11-16/thermal-offer-exchange-v1-verification.json",
+      "sha256": "487848eb4321177fc838ccf4aeb571e389fa2c3fef28c18d63b911f3c03d2e35"
+    },
+    "thermal_artifact": {
+      "path": "demand-flexibility/successors/thermal-offer-exchange-v1/results/offers.json.artifact.json",
+      "sha256": "1a36a1e11141008e77092ff4934f9715753a35ab04dbe85aa73f4b25629cd643"
+    },
+    "thermal_payload": {
+      "path": "demand-flexibility/successors/thermal-offer-exchange-v1/results/offers.json",
+      "sha256": "53444bb8cbbc48115eeefe951119ab17469aa84186f73594727d5e60ab2a4b29"
+    },
+    "pv_receipt": {
+      "path": "solar-capture/docs/results/2026/11-27/pv-compact-dispatch-exchange-verification.json",
+      "sha256": "0555d0fa85a086d5becc00b43668cdf795a2f6ed8e4428056d6900f1e57e66c0"
+    },
+    "pv_artifact": {
+      "path": "solar-capture/successors/pv-compact-dispatch-exchange-v1/artifact-manifest.json",
+      "sha256": "74da099a9c84ac209ef0a93ce22dc57dc65ded9889f1c92bb55d3a1495397a72"
+    },
+    "pv_payload": {
+      "path": "solar-capture/successors/pv-compact-dispatch-exchange-v1/quarters.json",
+      "sha256": "cd30ec9caeedb6571001b8c3128feeb81f4781b0eb0b4d5ec4101cbf85d09113"
+    }
+  },
+  "producer_exchange": {
+    "thermal": {
+      "project_id": "EN-05",
+      "producer_version": "en05-thermal-offer-exchange/1.0.0",
+      "payload_schema": "en05-thermal-offer-exchange/1.0.0",
+      "evidence_class": "simulated"
+    },
+    "pv": {
+      "project_id": "EN-01",
+      "producer_version": "1.0.0",
+      "payload_schema": "en01/pv-compact-dispatch-exchange/1.0.0",
+      "evidence_class": "derived"
+    }
+  },
+  "primary": {
+    "model_plant": {
+      "step_h": "1/4",
+      "battery_kWh": "2",
+      "initial_kWh": "1",
+      "terminal_floor_kWh": "1",
+      "charge_limit_kW": "3",
+      "discharge_limit_kW": "3",
+      "charge_efficiency": "9/10",
+      "discharge_efficiency": "9/10"
+    },
+    "complete_source_days": 83,
+    "contiguous_day_pairs": 75,
+    "paired_thermal_comparisons": 225,
+    "exact_caps": 450,
+    "treatment_raises_every_cap": true,
+    "by_forcing": {
+      "heating-cold": {
+        "with_battery_kW": {
+          "change_kW": [
+            "32482292331514904371/93276000000000000000",
+            "939462202615424641/1923840000000000000",
+            "1168938996079782371729/1910160000000000000000"
+          ],
+          "treatment_lowers": 0,
+          "treatment_raises": 75,
+          "unchanged": 0
+        },
+        "without_battery_kW": {
+          "change_kW": [
+            "290675029621748099/180000000000000000",
+            "82358775891426563/45000000000000000",
+            "369037665719853/200000000000000"
+          ],
+          "treatment_lowers": 0,
+          "treatment_raises": 75,
+          "unchanged": 0
+        }
+      },
+      "heating-mild": {
+        "with_battery_kW": {
+          "change_kW": [
+            "119342493812503702679/694440000000000000000",
+            "108276008309449238677/360720000000000000000",
+            "331103830296746820001/825900000000000000000"
+          ],
+          "treatment_lowers": 0,
+          "treatment_raises": 75,
+          "unchanged": 0
+        },
+        "without_battery_kW": {
+          "change_kW": [
+            "252301067484580679/180000000000000000",
+            "15451577060627977/10000000000000000",
+            "15451577060627987/10000000000000000"
+          ],
+          "treatment_lowers": 0,
+          "treatment_raises": 75,
+          "unchanged": 0
+        }
+      },
+      "heating-warm": {
+        "with_battery_kW": {
+          "change_kW": [
+            "16005864748080981319/180360000000000000000",
+            "127522626803845234747/594648000000000000000",
+            "59944434934615078249/198216000000000000000"
+          ],
+          "treatment_lowers": 0,
+          "treatment_raises": 75,
+          "unchanged": 0
+        },
+        "without_battery_kW": {
+          "change_kW": [
+            "231867073008611519/180000000000000000",
+            "555714613583989/400000000000000",
+            "555714613583989/400000000000000"
+          ],
+          "treatment_lowers": 0,
+          "treatment_raises": 75,
+          "unchanged": 0
+        }
+      }
+    },
+    "treatment_first_day_binding_interval_start_quarter_range": [
+      21,
+      24
+    ],
+    "treatment_first_day_binding_interval_end_quarter_range": [
+      28,
+      29
+    ],
+    "highest_with_battery": {
+      "dates": [
+        "2023-08-30",
+        "2023-08-31"
+      ],
+      "forcing": "heating-cold",
+      "cap_kW": "61448650657009441/16000000000000000"
+    }
+  },
+  "checks": {
+    "native_unit_tests": 13,
+    "focused_fixtures_per_isolated_runtime": 4,
+    "independent_audit": {
+      "backward_quarters_checked": 86400,
+      "binding_constraints": {
+        "internal_stock": 450
+      },
+      "exact_critical_caps_checked": 450,
+      "status": "PASS",
+      "study_sha256": "372e126ef72114557478cc804d3f501c00162b7775aad07badc7230f904db7da"
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 17,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 4232626,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "producer_files": [
+        "demand-flexibility/docs/results/2026/11-16/thermal-offer-exchange-v1-verification.json",
+        "demand-flexibility/successors/thermal-offer-exchange-v1/results/offers.json",
+        "demand-flexibility/successors/thermal-offer-exchange-v1/results/offers.json.artifact.json",
+        "solar-capture/docs/results/2026/11-27/pv-compact-dispatch-exchange-verification.json",
+        "solar-capture/successors/pv-compact-dispatch-exchange-v1/artifact-manifest.json",
+        "solar-capture/successors/pv-compact-dispatch-exchange-v1/quarters.json"
+      ],
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "changed first attempt",
+        "changed EN-01 payload",
+        "changed EN-05 payload",
+        "false zero grid cap"
+      ]
+    }
+  },
+  "evidence_boundary": "Exact synthetic site-bus supply at quarter-average resolution using retrospective TalTech PV and separately authored thermal demand and wind. Sub-quarter behavior, co-location, plant performance, tariffs and realized site supply remain unverified.",
+  "files_sha256": {
+    "successors/thermal-pv-grid-cap-v1/freeze.json": "5de2c1b3716ada399e7443680abc30bf99d14f5f06e88e56532a18f286ef82f2",
+    "successors/thermal-pv-grid-cap-v1/results/first-attempt.json": "ad6c8d5c74e3aff67fc73cd53f3827f0a592106f76d4f4637528789891a61da7",
+    "successors/thermal-pv-grid-cap-v1/results/study.json": "372e126ef72114557478cc804d3f501c00162b7775aad07badc7230f904db7da",
+    "successors/thermal-pv-grid-cap-v1/results/audit.json": "c5edfc614437b9f0598a5c0c3ccc4949a26b3c8ad47b2bae0eeda73eb2d755d8",
+    "successors/thermal-pv-grid-cap-v1/results/export-manifest.json": "45e86308cd4c8b24eb2213378473a13d2a35e8a825e9796195f1667a33fb550a",
+    "docs/results/2026/11-28/thermal-pv-grid-cap-findings.md": "0f086ddaad600ba6637968409a3d2f774eee9b60ce9412a298d19adc5eb366ef"
+  }
+}

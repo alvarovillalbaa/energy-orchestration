@@ -1,0 +1,21 @@
+{
+  "study": "en03/solar-sodium-duration/1.0.0",
+  "solar": {
+    "stock_path": "successors/pv-slew-local-stock-v1/results/study.json",
+    "stock_sha256": "91b354ecf135de381cec2accde5a33dcc0cc3fde1776b5ce2a560f2c79a2f465",
+    "receipt_path": "docs/results/2026/11-28/pv-slew-converter-verification.json",
+    "receipt_sha256": "943ca41a896f68e7fedc528f8a77e94a57c1f4e1df56fc89b9468d49f0382cee"
+  },
+  "storage": {
+    "manifest_path": "successors/hakadi-terminal-window-exchange-v1/artifact-manifest.json",
+    "manifest_sha256": "8f43d02f6ee8afde40b55a62b645ff7292826ad056ee9c29da3f2ec9779d0153",
+    "receipt_path": "docs/results/2026/12-02/hakadi-terminal-window-exchange-verification.json",
+    "receipt_sha256": "d15e1ca582250fd2dc18b053c891d9a2cfbb6b426a24c3e622eb743b83aff4c4"
+  },
+  "cutoffs_mV": [2050, 3800, 5],
+  "reference_cutoffs_mV": [2700, 3000, 3200, 3500],
+  "question": "With the EN-01 converter fixed at its exact minimum rating, when does a cell-terminal resource have less work per watt of discharge than the ideal TalTech buffer requires?",
+  "primary": "Compare the per-trace duration bounds with the ideal buffer capacity interval divided by converter power. Report the last voltage certifying power sufficiency and the first voltage certifying strict energy dominance on the registered grid, with nominal and cutoff-sensitivity arms. Report cutoffs and durations at the registered references.",
+  "secondary": "Report common bounds for each current label and the voltage interval, if present, where both 1C traces are assured power-sufficient and both 2C traces are assured energy-dominant.",
+  "scope": "A per-trace discharge-only linear scaling screen. The EN-01 dispatch uses ideal lossless operation, native ten-second means and full preview. No charger, pack, causality or field operation is established."
+}

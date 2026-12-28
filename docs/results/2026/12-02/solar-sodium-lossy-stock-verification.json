@@ -1,0 +1,64 @@
+{
+  "byte_identical_replay": true,
+  "denial_probes_per_process": 8,
+  "files_sha256": {
+    "energy-orchestration/docs/results/2026/12-02/solar-sodium-duration-verification.json": "765c32cd500d7ea9a46a9d3a89c6aad60c5605041a8f85f7ed4fddaeac6b8563",
+    "energy-orchestration/successors/solar-sodium-duration-v1/README.md": "5e55288ec6248cb1ece0ebc4db09cd890771347fc2efe3ccb706504fdff73bbc",
+    "energy-orchestration/successors/solar-sodium-duration-v1/freeze.json": "42ebc0891b8bf2b5da224301f102e366c33b2fbdd1f931a5902ab1851fd122c8",
+    "energy-orchestration/successors/solar-sodium-duration-v1/protocol.json": "3781b519e608f68ec025981c4c4612e96ebf563317f88b634069265e0b65b749",
+    "energy-orchestration/successors/solar-sodium-duration-v1/results/first-attempt.json": "70c3d3119cc164b36d6ecf7c25908750a15c5d85ec0a1ac0e4c779385de54838",
+    "energy-orchestration/successors/solar-sodium-duration-v1/results/study.json": "a4b0b2e47dc10de0410a701d220ab273726bcfc5967c3a5c88fcc90d939d0043",
+    "energy-orchestration/successors/solar-sodium-duration-v1/run_duration.py": "92fc87c81eebe8fdddcea320aa66148ffa4a29698064c9ad5e8ea645c1db0b2a",
+    "energy-orchestration/successors/solar-sodium-duration-v1/tests/test_duration.py": "9bd64303296afe0677992ce8d896a6235251e9bc1d40c363f44f3e7a67140529",
+    "energy-orchestration/successors/solar-sodium-lossy-stock-v1/README.md": "da7dff718eef7038bce5c78340b07a750d53aa372f09c4b56d03640aad7c2d0f",
+    "energy-orchestration/successors/solar-sodium-lossy-stock-v1/freeze.json": "5ca881ee9cbf5e084cd778e22ecfb813214262c4c8a4c3ea13388f3126b86886",
+    "energy-orchestration/successors/solar-sodium-lossy-stock-v1/protocol.json": "3ea4888dc1bc332b9c619b02f6ba194f0c92ea0e1ba5276a493a9c21a44f9136",
+    "energy-orchestration/successors/solar-sodium-lossy-stock-v1/results/first-attempt.json": "bd5cf76bf69909b494d3deb71f699665af3fac8d60e5d4f0bc50efbeea12e753",
+    "energy-orchestration/successors/solar-sodium-lossy-stock-v1/results/study.json": "7bfe06ebf301e8be8d1636f4485201b836ec3bae38ca5769d643b0610bbde2da",
+    "energy-orchestration/successors/solar-sodium-lossy-stock-v1/run_screen.py": "9a862502cf536650d62a9f7da42a7bf4aa2ed9664d45c9054aabcc25fe9ea59f",
+    "energy-orchestration/successors/solar-sodium-lossy-stock-v1/tests/test_screen.py": "02bde8fb32c34d52da36380f34bb700b278575eeec763f5e04f3374e8fdc52fc",
+    "energy-orchestration/tools/verify_solar_sodium_lossy_export.py": "7e369e784a959642a94e1f87a441174c0304d6359fa206e609ee8eaeddfd6430",
+    "solar-capture/docs/results/2026/11-28/pv-slew-converter-verification.json": "943ca41a896f68e7fedc528f8a77e94a57c1f4e1df56fc89b9468d49f0382cee",
+    "solar-capture/docs/results/2026/12-02/pv-slew-lossy-stock-verification.json": "f562841777ecad7539e3a3b9fc12cd70aef2426536a201b51572a366e603cb9b",
+    "solar-capture/successors/pv-slew-local-stock-v1/results/study.json": "91b354ecf135de381cec2accde5a33dcc0cc3fde1776b5ce2a560f2c79a2f465",
+    "solar-capture/successors/pv-slew-lossy-stock-v1/results/study.json": "e9e8c940d76b77bbaf7a54af063cbe103690e859e58cae99946ba76a499a5a4b",
+    "storage-density/docs/results/2026/12-02/hakadi-terminal-window-exchange-verification.json": "d15e1ca582250fd2dc18b053c891d9a2cfbb6b426a24c3e622eb743b83aff4c4",
+    "storage-density/successors/hakadi-terminal-window-exchange-v1/artifact-manifest.json": "8f43d02f6ee8afde40b55a62b645ff7292826ad056ee9c29da3f2ec9779d0153",
+    "storage-density/successors/hakadi-terminal-window-exchange-v1/results/terminal-windows.json": "59a8d07863a07af7f6854b1cf95db097a262355f18f9c1d1917f08402018aa28"
+  },
+  "freeze_sha256": "5ca881ee9cbf5e084cd778e22ecfb813214262c4c8a4c3ea13388f3126b86886",
+  "gitless": true,
+  "independent_audit": {
+    "action": "audit",
+    "charge_ratings": 3,
+    "status": "PASS",
+    "study_sha256": "7bfe06ebf301e8be8d1636f4485201b836ec3bae38ca5769d643b0610bbde2da",
+    "window_classifications": 4212
+  },
+  "logical_bytes": 461229,
+  "payload_bytes_copied": 0,
+  "replay": {
+    "action": "replay",
+    "charge_ratings": 3,
+    "status": "PASS",
+    "study_sha256": "7bfe06ebf301e8be8d1636f4485201b836ec3bae38ca5769d643b0610bbde2da",
+    "window_classifications": 4212
+  },
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 23,
+  "staged_owners": [
+    "energy-orchestration",
+    "solar-capture",
+    "storage-density"
+  ],
+  "status": "PASS",
+  "study_sha256": "7bfe06ebf301e8be8d1636f4485201b836ec3bae38ca5769d643b0610bbde2da",
+  "temporary_export_removed": true,
+  "wrong_pin_controls": {
+    "audit": "wrong study pin rejected",
+    "replay": "wrong freeze pin rejected"
+  }
+}

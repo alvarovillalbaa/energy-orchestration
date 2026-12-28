@@ -1,0 +1,10 @@
+{
+  "status": "FAILED_RESULT_ENCODING",
+  "version": "en03/pv-firming/1.0.0",
+  "freeze_sha256": "8593ad86118adbf89222a6c8a024d8d09dd499d1b5a6fec636272ec82e879695",
+  "first_attempt_sha256": "74f1fc71228cf17a0af1a90231cb0e3ed7b188a828d48debe059dd8e7bf1a3d0",
+  "exception": "ValueError: Exceeds the limit (4300 digits) for integer string conversion",
+  "stage": "json.dumps after calculation, in Fraction.__str__",
+  "study_result_written": false,
+  "successor": "en03/pv-firming/1.0.1"
+}

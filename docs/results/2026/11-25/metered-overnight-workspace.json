@@ -1,0 +1,33 @@
+{
+  "checks": [
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/unit",
+        "-p",
+        "test_workspace.py"
+      ],
+      "cwd": ".",
+      "returncode": 0,
+      "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 3.495s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "cwd": "energy-orchestration",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": ""
+    }
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "continuous-battery-checker-development/1.0.0",
+  "classification": "Authored pre-capture arithmetic helper verification; not a registered diagnostic, new experiment or preregistration",
+  "checked_at_utc": "2026-11-17T00:31:03.890201Z",
+  "checker": {
+    "path": "docs/results/2026/11-17/check_continuous_battery_feasibility_v1.py",
+    "sha256": "e5f31928f0d2a9efd33685a4638ae3b2b42655be478ca0ec77e9511ce11ab33a"
+  },
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 docs/results/2026/11-17/check_continuous_battery_feasibility_v1.py --self-check",
+  "status": "PASS_AUTHORED_HELPER_ORACLES",
+  "exit_code": 0,
+  "registered_main_inputs_read": false,
+  "analyzer_or_native_model_imports": [],
+  "independent_derivation": "Separate charge/discharge bus elimination, exact interval endpoint-event sweep and all-layer completeness equalities; not an import or replay of the analyzer's backward merge implementation.",
+  "authored_checks": [
+    "Disjoint singleton intervals preserve their gap; touching closed intervals merge",
+    "Idle full-service bus permits only zero battery increment",
+    "Required discharge exceeding3kW gives an empty power domain",
+    "Renewable-only curtailment imposes discharge<=load+grid, including zero-renewable cases",
+    "A selected exact discharge quarter closes battery and site balances; fictitious battery curtailment refuses",
+    "Capacity clipping retains exact singleton endpoints",
+    "Intermediate-quarter underflow refuses despite a possible aggregate net-zero increment",
+    "Malformed, zero-denominator and unreduced rational records refuse",
+    "A wholly authored48h idle completeness certificate passes; a false infeasible label on it refuses"
+  ],
+  "main_check_scope": [
+    "Exact pinned result, artifact, source freeze, protocol, prior finite study, independent EN05 admission and frozen site-input identities",
+    "All six ordered conditions and retained typed error denominators",
+    "Every processed backward layer and all seven thermal states, terminal singleton, independent full Bellman set equality; complete infeasible certificates must exclude the initial point",
+    "All193 exact battery states and192 bus actions of each complete feasible witness,48 selected admitted thermal edges, strict matched stocks and no midnight reset",
+    "Independent private-Decimal carried thermal/zone/service replay of each complete feasible witness",
+    "Any available completed error-witness prefix checked without inventing an unexecuted terminal state"
+  ],
+  "site_input_raw_sha256": "fee0399cc3f40c087185816d17de0d397c1445e69ca048df536dedd57f07568a",
+  "numerical_boundary": "Use the native rounded float(base.load+edge.electrical_kw), then exact Fractions of stored binary64 frame values and eta=.9. Rational continuous witnesses are not native integer Action/Simulator execution.",
+  "limits": "No full registered continuous-battery diagnostic has been read or checked. Main checks require root source freeze and capture handoff with separately reviewed raw hashes. No energy optimum, continuous thermal model, empirical evidence or operating authority is claimed.",
+  "scientific_source_edits": 0,
+  "dependencies_or_environments_installed": 0,
+  "source_exports_or_copies": 0
+}

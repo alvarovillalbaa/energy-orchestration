@@ -1,0 +1,7 @@
+{
+  "dispatch_points_checked": 1328,
+  "distinct_circular_boundary_pairs_checked": 11382084,
+  "gate_date_combinations": 166,
+  "status": "PASS",
+  "study_sha256": "4c90f24204f3068da36e9216f008b463cced64621b2bd6ed1b9100938abc07de"
+}

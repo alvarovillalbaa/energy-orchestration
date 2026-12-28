@@ -1,0 +1,22 @@
+{
+  "version": "en03/pv-stock-carry/1.0.0",
+  "producer_version": "en01/pv-causal-bands/1.0.0",
+  "producer_result": "solar-capture/successors/pv-causal-bands-v1/results/study.json",
+  "producer_result_sha256": "7432c706879510acbe63daf2ab058009f9890b9024bee782610e1b70cb204039",
+  "projection": "solar-capture/successors/pv-ten-second-ramps-v1/power.csv.gz",
+  "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+  "parent_result": "energy-orchestration/successors/pv-direct-reserve-v1/results/study.json",
+  "parent_result_sha256": "ec91a7c76efa0939d3f6eea9a27447c6bbba4c0dba8f2899d0817469ab1276a0",
+  "months": ["2023-07", "2023-08"],
+  "native_seconds": 10,
+  "bins_per_window": 30,
+  "one_way_efficiency": "9/10",
+  "lossless_ablation_efficiency": "1",
+  "capacity_gate_Wh": 385,
+  "directional_power_gates_W": [2100, 4620],
+  "coverage": "Match the EN-01 support for both completed history and target on all 62 July and August days. Carry one continuous inventory through consecutive five-minute windows. Break at an unscored origin or the end of the source-clock day. Report complete days separately. Choose one opening inventory retrospectively per admitted chain.",
+  "schedules": "Compare the last complete ten-second mean, the mean of the preceding thirty completed bins, and an efficiency-balanced level using the same completed bins. The latter is the exact constant level that, on the previous block replayed at 90 percent efficiency each way, causes zero inventory drift. All schedules have the same information and change only at five-minute origins.",
+  "primary": "At 90 percent efficiency, the efficiency-balanced schedule must strictly lower median carried capacity relative to the preceding-block mean and fit the 385 Wh and 4620 W-per-direction gate on at least as many gap-free scored days.",
+  "secondary": "Keep the lossless ablation, worst independent-window capacity under the same schedule, power extrema, total scheduled AC energy, and per-run terminal change and loss. The 385 Wh sensitivity is one five-minute window at 4620 W. The power-gate comparison changes feasibility only.",
+  "limits": "Observed ten-second mean AC generation, modeled as constant over each accounting bin. No storage carry across archive gaps or calendar days, material cell model, standby losses, grid exchange, curtailment or availability claim."
+}

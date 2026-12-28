@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "873457df6d8719c6ae83479da1a1d470e6ad398e179f3d7f43832f5d043b9ce2",
+    "archive.py": "270ce6ec9f7cb142ebda27a28b06af9d0d7e5a7eec595d0555d88a19ee11abe2",
+    "audit.py": "cdd7a1a0934f9c7433eb545a16f8fb372fd4b828949e0066b9c4d9c851f926ab",
+    "frontier.py": "d48737cc579f10d79a5422d12fc4786a12f1ee5b6e04c1abe5bcbe6f6a98c22b",
+    "protocol.json": "3b37dedeca1a90af719c7aa473aeffddba8b382923c9fd1d5d91bcc4323e670d",
+    "record.py": "5721e0b2963c2259c9fee6d6e648c8ab03b61337c37e96bad2c81f46872a4953",
+    "reference.md": "22e61bb55cf3f066c6fde0912d334af4cfe93751b86329c049af7bc29039cc2e",
+    "source-binding.json": "0bb3c6fff54ec76ad4146fba8d7515a9ae61f49e360dc0000a1ba5d75090cf7f",
+    "study.py": "71c805e30eeb54387de13210a85b9cf009bbf5fe20da0fa655a2fa41530d5790",
+    "tests/unit/test_information.py": "280990c87e8a1cbe9b17412fa019a7b9530ffbfd9efdf33bdca65ae53ea2efb7"
+  },
+  "parent_outcomes_exposed": true,
+  "recorded_at": "2026-11-20T18:34:24.055803+00:00",
+  "version": "en03/noisy-signal/1.0.0"
+}

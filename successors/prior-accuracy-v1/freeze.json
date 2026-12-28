@@ -1,0 +1,18 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "48a90f1477e44c5d115780ce35f807ba230c6869339bf3887d36f59201cf4bb9",
+    "audit.py": "8a5418aa648b43428faf3ddfa8b07c1a593b8431a77c78ff0f8fa1658fbb93d4",
+    "protocol.json": "c1392d76a282ee64672e49504008ad70c8e6c21593e628e506aff26c034f5c16",
+    "record.py": "04dfa7d0c29f06c99573f863ee610dfdce3f831e4d7873689d1809088f25db28",
+    "reference.md": "e0392c95f1fd8838b7ef2a1c67ecd5911f4349ff7cf75aecf04fde9916b0df3b",
+    "run.py": "e39e35b45da28f11ee16abf44083a2061ce33eeca2f0ff5b71498eb491ec50f5",
+    "source-binding.json": "47a662fa02d0cd7b7a43982ddf581332e29617c0d798e478859418fb58b8631a",
+    "study.py": "46160f0f0ead052be32dae47ca280d1082fafa1e568bab1810dcfb13a126fc54",
+    "tests/unit/test_prior_accuracy.py": "c5108b917df99fe5958e7192533719b0b8b3ee7a3f2bb6971f70d5c6db84512b"
+  },
+  "recorded_at": "2026-11-24T20:01:08.743938+00:00",
+  "source_outcomes_and_scalar_pilots_exposed": true,
+  "version": "en03/prior-accuracy/1.0.0"
+}

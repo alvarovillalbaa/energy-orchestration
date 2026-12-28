@@ -1,0 +1,17 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "47b60108e65776270ec9504688e6f23f5ab853c56d47e4c87cf647c32a81f628",
+    "acquisition.json": "c813ca5e77b749b62c9eeb28fc9f863a2d0067763b2612b7182f8366480d6bef",
+    "independent.py": "fd82dffeea86274a1bc59dd6ae769e65aa250d4c386019228574c56d39753bf3",
+    "meters.py": "be38f7a1227b6f8cbfcb86c0d056f30c03676cf64b3c3cd110c7f3c21d980dfd",
+    "protocol.json": "0a1250ff6a211ddfbb9de40065e40c4415210b970973f2ef39110c6c541f2f4b",
+    "raw/datapackage.json": "93500241f4bb19f84f2668b100f53ec531e0c7dcbfa5d8759425c1375d588670",
+    "raw/household-hourly.csv": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+    "raw/processing.ipynb": "355932c852148b845dca679acdf855d3f2d01128dc5a38e1df794163d63a3116",
+    "run.py": "71a8b13046312cdaa124bad891dfbd670ec2d26ab65e8ee472847ba5b7e834e9",
+    "tests/test_shaving.py": "93c0d62ee1a8fcd73731f0ff96d880598a55b3fd6f896afcfda765303eeeaaea"
+  },
+  "recorded_at": "2026-11-25T04:25:53.821337+00:00",
+  "version": "en03/metered-peak-shaving/1.0.0"
+}

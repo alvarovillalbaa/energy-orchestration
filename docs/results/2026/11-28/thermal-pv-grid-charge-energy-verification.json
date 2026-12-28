@@ -1,0 +1,114 @@
+{
+  "checkout_head": "da1ad4df12bcb0e9411cbfd34b3db4bdc881353e",
+  "checks": {
+    "audit": {
+      "accepted_quarters_checked": 8729,
+      "freeze_sha256": "4bb2547f11fe96e9ce4068872f1b2766dfd24d8930ede63a2b5416025027d79f",
+      "grid_budget_optima": 2025,
+      "native_value_steps": 34992000,
+      "projected_rows_checked": 794880,
+      "status": "PASS",
+      "study_sha256": "3db0e4bcb2ab746b1de245c793da2fa4054b46a5edc8665f302e68c1c7b8e53a"
+    },
+    "exact_integer_control_tapes": 5488,
+    "gitless_files": 101,
+    "isolated_cross_runtime_replay": true,
+    "main_table_values_checked": 12,
+    "owner_unit_tests": 13,
+    "successor_unit_tests": 3,
+    "temporary_stage_removed": true,
+    "workspace_unit_tests": 23,
+    "wrong_pins_refused": 2
+  },
+  "date": "2026-11-28",
+  "evidence_scope": "Exact charging and grid energy under the stated dispatch priority, measured AC PV source order, modeled site series and full foresight. Separate path-specific cap families keep the earlier solar and thermal producer limits.",
+  "files_sha256": {
+    "docs/results/2026/11-28/thermal-pv-grid-charge-energy-findings.md": "68405122c8f0aa9c1ac53b2894e8ee46ff6dbafeb00d84402f83745aceedff3d",
+    "successors/thermal-pv-grid-charge-energy-v1/README.md": "17ffade2b1528b22ab6503dfc119a11756b78954b8c258e9594fe1123c20fb0d",
+    "successors/thermal-pv-grid-charge-energy-v1/audit_budget.py": "c48a9bfe8931d776882b04566b17819f4ea25d0544bacddb1a473004b54b29f2",
+    "successors/thermal-pv-grid-charge-energy-v1/budget.py": "3322eef1cbc57361d4dbf88e1e52783b413fbbf4f554574060ab3de868953207",
+    "successors/thermal-pv-grid-charge-energy-v1/freeze.json": "4bb2547f11fe96e9ce4068872f1b2766dfd24d8930ede63a2b5416025027d79f",
+    "successors/thermal-pv-grid-charge-energy-v1/protocol.json": "961a6e8f7f3f41b3943c553e20ff804c8dda75c156c2e8d0f7e74d6effa749b3",
+    "successors/thermal-pv-grid-charge-energy-v1/results/audit.json": "fdf10e66b6033b8d32ad5324149c75173a98a633a7b7d3f3516329ac5e474d11",
+    "successors/thermal-pv-grid-charge-energy-v1/results/export-manifest.json": "7109f71b97f911639f1e336f15b4fa5b399101e1e5e98bc6a5b399c0b88750d8",
+    "successors/thermal-pv-grid-charge-energy-v1/results/first-attempt.json": "367dae3f9b37a69384436044f688b913cd641ee0439bb76aca24c32b2c7f3f14",
+    "successors/thermal-pv-grid-charge-energy-v1/results/study.json": "3db0e4bcb2ab746b1de245c793da2fa4054b46a5edc8665f302e68c1c7b8e53a",
+    "successors/thermal-pv-grid-charge-energy-v1/run_budget.py": "bfca545ae633b67d1125d7e19f6a3061698eacb9a72f7eb66b66313f84996134",
+    "successors/thermal-pv-grid-charge-energy-v1/tests/test_budget.py": "1d1d572fae9c3524c656a49d4d38e36df80f2a10e10a77a47c7a66a6db0ac280"
+  },
+  "freeze_sha256": "4bb2547f11fe96e9ce4068872f1b2766dfd24d8930ede63a2b5416025027d79f",
+  "primary": {
+    "assisted_minimum": {
+      "charging_needed": 675,
+      "fraction_of_assisted_energy": {
+        "max": "1",
+        "median": "1",
+        "min": "1"
+      },
+      "grid_charge_AC_kWh": {
+        "max": "8660441280182656659499/1749600000000000000000",
+        "median": "10/9",
+        "min": "10/9"
+      },
+      "total_grid_import_change_AC_kWh_from_assisted": {
+        "max": "0",
+        "median": "0",
+        "min": "0"
+      },
+      "total_grid_import_increased": 0
+    },
+    "midpoint": {
+      "charging_needed": 675,
+      "fraction_of_assisted_energy": {
+        "max": "1/2",
+        "median": "3966804770280345117/8580310302928670566",
+        "min": "172253824489508693841875/770565147923309124073732"
+      },
+      "grid_charge_AC_kWh": {
+        "max": "3629466503337744541/1944000000000000000",
+        "median": "3078177916394645651/5832000000000000000",
+        "min": "39372302740459130021/83980800000000000000"
+      },
+      "total_grid_import_change_AC_kWh_from_assisted": {
+        "max": "344978117124283344701341553/365975496000000000000000000",
+        "median": "-3606388484915540647838328456624988465887712722253703/46323430129908220279753613502287829000000000000000000",
+        "min": "-5685833781464650631015689/8748000000000000000000000"
+      },
+      "total_grid_import_increased": 253
+    },
+    "surplus_minimum": {
+      "charging_needed": 0,
+      "fraction_of_assisted_energy": {
+        "max": "0",
+        "median": "0",
+        "min": "0"
+      },
+      "grid_charge_AC_kWh": {
+        "max": "0",
+        "median": "0",
+        "min": "0"
+      },
+      "total_grid_import_change_AC_kWh_from_assisted": {
+        "max": "2118397521448413852513679/1550275200000000000000000",
+        "median": "-3509063325868971651528968575685713217/21168449282568367407600000000000000000",
+        "min": "-164548384323470476530481/174960000000000000000000"
+      },
+      "total_grid_import_increased": 223
+    }
+  },
+  "sources": {
+    "PV": "10.48726/6hayh-x0h25",
+    "parent_inputs": {
+      "accepted_quarters_checked": 8729,
+      "projected_rows_checked": 794880
+    },
+    "producer_roots": [
+      "solar-capture",
+      "demand-flexibility"
+    ],
+    "upstream_receipt_sha256": "9cb310acad5e6fb10271397cd7c5590959653a371d2dbf8e52a8db04391f72fc"
+  },
+  "status": "PASS",
+  "study": "en03/thermal-pv-grid-charge-energy/1.0.0",
+  "study_sha256": "3db0e4bcb2ab746b1de245c793da2fa4054b46a5edc8665f302e68c1c7b8e53a"
+}

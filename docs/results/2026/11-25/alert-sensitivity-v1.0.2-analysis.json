@@ -1,0 +1,392 @@
+{
+  "counts": {
+    "continuous_interval_dispositions": {
+      "IMMEDIATE_CURVE_LOWER_BOUND": 139,
+      "THREE_AFFINE_CONTACTS": 30
+    },
+    "continuous_threshold_dispositions": {
+      "EXACT": 24,
+      "NO_GAIN": 1
+    },
+    "hours": 25,
+    "lattice_affine_intervals": 169,
+    "new_continuous_probes": 21,
+    "prior_2kw_infeasible_roles": 700,
+    "sampled_source_values_reopened": 700
+  },
+  "status": "PASS",
+  "study_sha256": "0087bcfe9ce7e37f16921f3377503e3a7f3980af700e8474433ecbc49114e072",
+  "thresholds": [
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 0,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 1,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 2,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 3,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 4,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 5,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 6,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 7,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 8,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 9,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 10,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 11,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 12,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 13,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 14,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 15,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 16,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 17,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 18,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 19,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 20,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 21,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      },
+      "hour": 22,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "105034453292009/1031485795109062"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": {
+          "$q": "38430083327019/345537897817862"
+        },
+        "status": "EXACT"
+      },
+      "hour": 23,
+      "lattice": {
+        "infimum_positive_sensitivity": {
+          "$q": "38430083327019/345537897817862"
+        },
+        "status": "EXACT"
+      }
+    },
+    {
+      "continuous": {
+        "infimum_positive_sensitivity": null,
+        "status": "NO_GAIN"
+      },
+      "hour": 24,
+      "lattice": {
+        "infimum_positive_sensitivity": null,
+        "status": "NO_GAIN"
+      }
+    }
+  ]
+}

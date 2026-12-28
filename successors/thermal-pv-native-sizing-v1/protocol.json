@@ -1,0 +1,10 @@
+{
+  "study": "en03/thermal-pv-native-sizing/1.0.0",
+  "parent_receipt_sha256": "4d50d771ace97e664731d4e9dab45575bf9974b9a976c314cea35c4fa156b531",
+  "projection_receipt_sha256": "da1e2e10c971ec4420f467e78cf49dcbf5683f54554b174af3a9bc279bdce296",
+  "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+  "support": "All 75 source date pairs and three authored heating scenarios from the parent, with both parent caps. Reconstruct the same 95 admitted quarter positions from EN-01's signed projection. Floor negative generation at zero. The last unsupported quarter on every complete day has zero guaranteed PV. Hold each authored quarter's load and wind constant within its 90 source bins. Keep the original converter limits, efficiencies, 1 kWh minimum opening, and final stock at least the selected opening.",
+  "primary": "Separate native converter power, within-quarter changes to net stored energy, and the effect of native order. Compare the original quarter-average calculation to storage bounds at quarter boundaries using summed native increments and to exact bounds at every 10-second boundary. Apply the same native converter check to both new arms. Retain all failures and recompute one shared battery and opening per scenario at its fixed cap.",
+  "audit": "Read the native projection a second way, verify all 8729 accepted quarter records against the compact exchange, and reconstruct both energy regions by backward stock accounting on independent exact integer increments.",
+  "limits": "Same archive and authored demand with separate clocks. The 10-second projection is not an electrical transient measurement and the final quarter uses the inherited zero PV policy. Conditional stock sizing at fixed rates only. No claims about synchronized field supply, commissioning, nominal equipment performance or sub-10-second excursions."
+}

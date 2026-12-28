@@ -1,0 +1,11 @@
+{
+  "version": "en03/pv-causal-tolerance/1.0.0",
+  "dataset_doi": "10.48726/6hayh-x0h25",
+  "parent_receipt_sha256": "9e4f6c70ffa6156bfde6e304e8a9d54e2cd8c52de1c61bb3e2528978304adc3b",
+  "question": "How much terminal battery-stock tolerance makes the inherited noncausal delivery targets causal?",
+  "cohort": "All 56 parent dates, both converter limits and both exact summary arms. Use the matching inherited noncausal common-opening benchmark target on each date. Preserve the previously determined exact-restoration classifications.",
+  "terminal_bands": "For opening inventory s, allow closing at any stock in [max(0,s-a), min(capacity,s+b)]. Certify the feasible shortfall and surplus budget frontier on the inherited exact stock lattice and report the smallest symmetric, shortfall-only and surplus-only allowances.",
+  "opening_designs": "Report the entire opening band both for a per-date choice and for one opening shared by all 56 retrospective dates. Replay recorded PV at the lowest opening of every feasible mode. For per-date symmetric tolerance also replay both concentrated stress tapes.",
+  "primary": "At each gate compare the mean and worst minimal symmetric tolerance for means alone and means plus extrema, the count requiring zero, and the common-opening tolerance. Report whether surplus-only operation preserves at least the opening inventory.",
+  "limits": "Exact whole-day summaries supplied at opening, current native power observed before curtailment, no discretionary discharge, no actual forecast, carryover, hardware validation or actuator integration."
+}

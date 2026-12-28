@@ -1,0 +1,51 @@
+{
+  "study": "en03/pv-causal-window-shape/1.0.1",
+  "timing_bound": "en03/pv-window-timing-oracle/1.0.0",
+  "status": "PASS",
+  "artifacts_sha256": {
+    "successors/pv-causal-window-shape-v1/freeze.json": "9bc2b6d3a68ef5de9239bef59d8ba9b1ef4a4505032509511157d64f3e3670a7",
+    "successors/pv-causal-window-shape-v1/results/first-attempt.json": "d3b4068ed4cf28a17e8ea1662d9a39804869b823376d59cfaa97ae110613d617",
+    "successors/pv-causal-window-shape-v1/results/failure.json": "bb3c905e67c0c7adcb1994e1a20278cdb0094a275c8e6e2f8a7d96dc4f493f5d",
+    "successors/pv-causal-window-shape-v1.0.1/freeze.json": "93facab89dcda83258dd1e39a66500a9dc5c9c2042e9a84fc0795a01ff048cc1",
+    "successors/pv-causal-window-shape-v1.0.1/results/first-attempt.json": "fff60a680250252cbae3dd66834a00893cfb30952ecfba6c5a2d7f5ca6b512e1",
+    "successors/pv-causal-window-shape-v1.0.1/results/june-selection.json": "ec23737733b24674d162d658b273b2d910b987cae640099254e172bb4c277d4b",
+    "successors/pv-causal-window-shape-v1.0.1/results/study.json": "3f34a5db15aff974f2d85f1170b469513e48a321a588e901f330a491b7becdc9",
+    "successors/pv-window-timing-oracle-v1/freeze.json": "7834e1603ddd4c4480449818f2393b469a59216b3db2c61bfe0d677789a99275",
+    "successors/pv-window-timing-oracle-v1/results/first-attempt.json": "59dee53909fa8a6b0525eb28137b2822e433c43536ea8aa81623f9793be619b6",
+    "successors/pv-window-timing-oracle-v1/results/study.json": "dc545bb916a55ac794e3397971940d2f208a9d5a8fdc66cdc76696d1c845e769"
+  },
+  "checks": {
+    "native_unit_tests": 13,
+    "focused_unit_tests": 5,
+    "calibration_windows": 4318,
+    "holdout_dates": 62,
+    "holdout_windows_per_shape": 17842,
+    "holdout_calendar_segments": 67,
+    "holdout_midnight_links": 60,
+    "parent_exact_flat_segment_checks": 134,
+    "independent_causal_ledger_bin_updates": 11240460,
+    "independent_segment_ledger_checks": 1407,
+    "independent_energy_absolute_tolerance_Wh_with_relative_tolerance": 2e-8,
+    "independent_relative_tolerance": 2e-10,
+    "retrospective_exact_window_witnesses": 53526,
+    "retrospective_exhaustive_three_bin_integer_cases": 5760
+  },
+  "isolated_replay": {
+    "capture_python": "3.12",
+    "replay_python": "3.11",
+    "denied_python_socket_and_dns_probes_per_export": 2,
+    "causal": {
+      "files": 17,
+      "bytes": 5953596,
+      "byte_identical_selection_and_study": true,
+      "refusals": ["wrong freeze pin", "repeat capture", "changed projection", "changed midnight comparator", "changed predecessor first attempt", "changed corrected first attempt"]
+    },
+    "retrospective": {
+      "files": 13,
+      "bytes": 4771281,
+      "byte_identical_study": true,
+      "refusals": ["wrong freeze pin"]
+    }
+  },
+  "scope": "Same per-window AC budgets on one measured inverter tape, with an authored battery and ideal local generation visibility. The timing oracle uses complete generation within each block and gives an exact information upper bound conditional on the model and tape."
+}

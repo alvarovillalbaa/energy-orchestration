@@ -1,0 +1,24 @@
+{
+  "study": "en03/thermal-pv-grid-cap/1.0.0",
+  "site_receipt_sha256": "69631e55ed46fb3e4fcde1c4678ef7ad8123b025cc9c54a0634f81249aced371",
+  "site_comparison_sha256": "6f87fc0bdc58a8a73b560567b64d83bfd7a38c72b2d158a6d8135895918a1941",
+  "thermal_receipt_sha256": "487848eb4321177fc838ccf4aeb571e389fa2c3fef28c18d63b911f3c03d2e35",
+  "thermal_artifact_sha256": "1a36a1e11141008e77092ff4934f9715753a35ab04dbe85aa73f4b25629cd643",
+  "thermal_payload_sha256": "53444bb8cbbc48115eeefe951119ab17469aa84186f73594727d5e60ab2a4b29",
+  "pv_receipt_sha256": "0555d0fa85a086d5becc00b43668cdf795a2f6ed8e4428056d6900f1e57e66c0",
+  "pv_artifact_sha256": "74da099a9c84ac209ef0a93ce22dc57dc65ded9889f1c92bb55d3a1495397a72",
+  "pv_payload_sha256": "cd30ec9caeedb6571001b8c3128feeb81f4781b0eb0b4d5ec4101cbf85d09113",
+  "plant": {
+    "step_h": "1/4",
+    "battery_kWh": "2",
+    "initial_kWh": "1",
+    "terminal_floor_kWh": "1",
+    "charge_limit_kW": "3",
+    "discharge_limit_kW": "3",
+    "charge_efficiency": "9/10",
+    "discharge_efficiency": "9/10"
+  },
+  "cohort": "Use every successive pair of complete TalTech dates in the frozen summer extract. Keep the six full-service site rows at the prior 4 kW reference, with their total demand and invented wind. Replace only their PV channel by exact recorded quarter means, aligned by consecutive quarter index. The calendar pair and the hypothetical thermal forcing are separate sources. The unobserved last quarter of each day guarantees zero PV support.",
+  "primary": "Find the least continuous constant grid import cap supplying all load and meeting the terminal stock floor. Retain an exact witness and an active power, internal-energy or terminal-energy constraint. Compare baseline and treatment across all three forcings, with the continuous store and with no battery.",
+  "evidence": "Retrospective cross-source stress test. Demand and wind are hypothetical. TalTech dates overlap and carry no co-location or synchronized heating-weather interpretation. Availability is defined at quarter-average resolution with curtailment, no export requirement and no claim about dispatch cost, transients, field delivery or equipment calibration."
+}

@@ -1,0 +1,11 @@
+{
+  "status": "FAIL",
+  "phase": "native regression invocation before correction",
+  "command": ["/opt/homebrew/bin/python3.11", "-B", "-m", "unittest", "discover", "-s", "tests/unit"],
+  "returncode": 1,
+  "exception": "ModuleNotFoundError: No module named 'energy_orchestration'",
+  "cause": "The new outer verification helper omitted the owner-documented PYTHONPATH=src. Scientific code, frozen files and first results were unchanged.",
+  "correction": "Outer helper sets the existing owner src directory on PYTHONPATH for regression and readback commands; no dependency installation or scientific protocol change.",
+  "scientific_freeze_sha256": "f877a03be4481791cacfc44f086ba2250178e646e25c6a077b066ae7255134b8",
+  "scientific_outcome_overwritten": false
+}

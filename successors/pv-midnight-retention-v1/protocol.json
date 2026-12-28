@@ -1,0 +1,14 @@
+{
+  "study": "en03/pv-midnight-retention/1.0.0",
+  "parent_receipt_sha256": "e8856a55a0d959faa930df6fc0455ab573650b6250500c011883be68b1aeb439",
+  "dataset": "https://data.taltech.ee/records/6hayh-x0h25",
+  "efficiency_interval": ["0.70", "1"],
+  "retention_interval": ["0.5", "1"],
+  "retention_slices": ["0.90", "0.95", "0.98", "0.99", "1"],
+  "efficiency_slices": ["0.81", "0.85", "0.90", "0.95", "1"],
+  "standby_W": ["0", "1"],
+  "retention_bisections": 32,
+  "primary": "At 2.1 kW with means and extrema and 1 W continuous standby, calculate exact minimum conversion efficiencies and minimum supplied openings at the registered multiplicative midnight retentions. At fixed efficiencies find the weakest compatible retention by observed run and arbitrary indefinite repetition.",
+  "controls": "Keep both converter and summary arms, 56 admitted dates, all six omissions, 346.5 Wh of deliverable stock, original daily commitments, four observed runs and an indefinite arbitrary-repeat requirement. At retention one recover the original efficiency slices. Whole stock loss across an omitted date stays outside the model.",
+  "limits": "A daily stock-dependent handoff sensitivity under allowed summary sequences, with a zero final reserve per observed run. No measured retention, pack sizing advice, prospective summaries, ageing or operating instruction."
+}

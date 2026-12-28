@@ -1,0 +1,11 @@
+{
+  "study": "en03/thermal-wind-import/1.0.0",
+  "parent_outage_receipt_sha256": "58ef4c521f5022e008c3bb0f7387f5f42c26682b4a7edc4e897a49a154b97cf6",
+  "site_paths": 675,
+  "distinct_zero_solar_traces": 9,
+  "quarters_per_path": 192,
+  "outage_quarters": [0, 1, 2, 3, 4, 5, 6, 7, 8, 12, 16, 24, 32, 48, 96, 192],
+  "primary": "Find the smallest exact grid import cap that guarantees full electricity service and terminal battery stock at zero solar for each budget, under a single block of wind loss and under arbitrary placement. Preserve each distinct trace and compare the matched thermal commands and an all-trace common cap.",
+  "controls": "Check the nominal and all-outage caps against the pinned wind-floor anchors. At every registered budget recover both fixed-cap classifications on all 675 inherited roles at each of their three cap settings. Independently rebuild each path and verify each cap with backward reserves and a sharp lower witness.",
+  "scope": "Keep the model's zero solar, authored wind when available, fixed thermal electricity commands, 15-minute slots, battery assumptions, immediate knowledge of observed supply and grid charging. Dates from the solar cohort share the same nine zero-solar paths. Use their repeated roles for parity only."
+}

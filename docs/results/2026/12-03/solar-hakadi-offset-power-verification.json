@@ -1,0 +1,55 @@
+{
+  "denial_probes_per_process": 8,
+  "exact_replay": true,
+  "files_sha256": {
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-charge-2c-origin-offset-sizing.json": "586ff209d000850f0d96832babb4a6aa3f6c021ca6aec502c6f3558f2eb8a78b",
+    "energy-orchestration/successors/solar-hakadi-offset-power-v1/README.md": "1ba7c266dcaeeed4cac90429bcd6ed9135eeac5335563b22187bbe4a7dce27eb",
+    "energy-orchestration/successors/solar-hakadi-offset-power-v1/freeze.json": "09c0868cb46104685ef73aaebf20263d123ee66ccbf585d5fdd02cec890c5c04",
+    "energy-orchestration/successors/solar-hakadi-offset-power-v1/protocol.json": "84a2371893bad76202971140e0fc7be38cf85016030efa44568acdd7c7a67940",
+    "energy-orchestration/successors/solar-hakadi-offset-power-v1/results/first-attempt.json": "029ac8d6894fb5aa5e1b5bc069e7b48ada6be54bb05a498d1ba56e89d5cec09c",
+    "energy-orchestration/successors/solar-hakadi-offset-power-v1/results/study.json": "1cf5212d0278d2a0b6fbd1ca1ca6197658927955fb3472268d40b4a02a8c1fb1",
+    "energy-orchestration/successors/solar-hakadi-offset-power-v1/run_join.py": "dc22ceedb2e6f10c7b4123a33795ea8b1dcfb7004533e92fa6d1a11ea7ecc807",
+    "energy-orchestration/tools/verify_solar_hakadi_offset_power.py": "ad447c7966ce2e7b48a37b095d0dcbb6ecb2de7eea3f019c200df488eced3ba4",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-2c-offset-power-verification.json": "08530b308f9cdd39fa06606d81c018bf7af7d113929bd56748b97f26846a6926",
+    "storage-density/successors/hakadi-charge-2c-offset-power-v1/freeze.json": "4b7473456844dd1fc89334c46e2f75bf5eac727cd1dbd57325ee4d805c3258e7",
+    "storage-density/successors/hakadi-charge-2c-offset-power-v1/results/study.json": "6ac0303505a2adffe865a0b9b365fa65eef7bc5e5a1c7662214f46f564a1cb74"
+  },
+  "freeze_sha256": "09c0868cb46104685ef73aaebf20263d123ee66ccbf585d5fdd02cec890c5c04",
+  "gitless": true,
+  "independent_audit": {
+    "status": "PASS",
+    "study_sha256": "1cf5212d0278d2a0b6fbd1ca1ca6197658927955fb3472268d40b4a02a8c1fb1",
+    "threshold_verdicts": {
+      "attained": 16,
+      "excluded": 20,
+      "unresolved": 0
+    },
+    "verified_thresholds": 36,
+    "verified_witnesses": 16
+  },
+  "logical_bytes": 118761,
+  "native_EN03": {
+    "retained_main_replay": {
+      "decisions": 25920,
+      "failed_runs": 0,
+      "runs": 270,
+      "status": "PASS"
+    },
+    "runtime": "CPython 3.12.14",
+    "unit_tests": 13
+  },
+  "payload_bytes_copied": 0,
+  "producer_json_only": true,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 11,
+  "status": "PASS",
+  "study_sha256": "1cf5212d0278d2a0b6fbd1ca1ca6197658927955fb3472268d40b4a02a8c1fb1",
+  "temporary_export_removed": true,
+  "wrong_pin_controls": {
+    "audit": "study",
+    "replay": "freeze"
+  }
+}

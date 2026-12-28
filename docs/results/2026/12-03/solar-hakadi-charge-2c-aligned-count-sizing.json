@@ -1,0 +1,55 @@
+{
+  "cells_per_series_string": 2,
+  "charge_AC_W": "809290368017/798000000",
+  "charge_efficiency": "9/10",
+  "charge_window_ms": 10000,
+  "current_bias_bound_A": "1/100000",
+  "pack_terminal_requirement_W": "2427871104051/2660000000",
+  "quarter_ms": 2500,
+  "reserve_target_pack_W": "2430531104051/2660000000",
+  "reserve_W": 1,
+  "tolerance_A": "1/10000",
+  "voltage_bias_bound_V": "1/20000",
+  "voltage_tick_V": "1/10000",
+  "preceding_discharge_label_C": 2,
+  "dispatch_stock_AC_requirement_Wh": "814529999/15000000",
+  "kind": "post_2c_archive_aligned_count_exclusion",
+  "producer_study": "en02/hakadi-charge-2c-aligned-complete/1.0.0",
+  "support": "fixed-start recharge after 2C with equal nominal net terminal charge since the recorded discharge starts, fixed quarter-current tolerance and worst static sensor corners",
+  "status": "PASS",
+  "bounded_count_ceiling": 128,
+  "scope": {
+    "origin": "first observed 2C discharge sample on each trace",
+    "equality_coordinate": "nominal net terminal ampere-hours from each recorded origin",
+    "phase_shift": "nominal recorded channel and start timing",
+    "coverage": "all voltage-eligible recharge-window starts at the broader cap without a power floor"
+  },
+  "cases": [
+    {
+      "all_finite_counts_excluded": true,
+      "cap_ticks": 40760,
+      "equal_charge_overlap_boxes": 138298,
+      "quarter_current_surviving_boxes": 0,
+      "uniform_pair_power_lower_W": "699807/125000",
+      "voltage_eligible_pieces": [
+        69942,
+        71338
+      ],
+      "whole_current_surviving_boxes": 9
+    },
+    {
+      "all_finite_counts_excluded": true,
+      "cap_ticks": 40400,
+      "inherited_exclusion_cap_ticks": 40760
+    }
+  ],
+  "source_sha256_from_workspace": {
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-charge-2c-cycle-origin-sizing.json": "d9ee205b717e3e922678e668c339048f49a4c21bc62032acabaceadf42d661c6",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-2c-aligned-complete-verification.json": "d24849882eb94a313bb5106853a3c977774a4cf1c1b6ce872971e7aeab93f0ac",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-2c-aligned-count-verification.json": "ac9da02a502e4e86e6ddc322e939aea8a4df8d6356e92beb947f12ee1f97f87b",
+    "storage-density/successors/hakadi-charge-2c-aligned-count-v1/freeze.json": "ad042aa19cfda4b0851d049c5b4d0bb2915d8672152bd9c1eea0fd512b114f10",
+    "storage-density/successors/hakadi-charge-2c-aligned-count-v1/results/study.json": "38263532776675cc75c71a044eb609097518b4eebdf7c91892f00fb47d5ef6cc",
+    "storage-density/successors/hakadi-charge-2c-aligned-complete-v1/freeze.json": "ca55c8cceda8bc0939bbd25bd6a030158c6cf9ebb28ac6eaf5f23aaa4eded9ac",
+    "storage-density/successors/hakadi-charge-2c-aligned-complete-v1/results/study.json": "1e9220b10436220acb88b0815cbb8d188429da53ce1a0f730af8a9464f32fcf8"
+  }
+}

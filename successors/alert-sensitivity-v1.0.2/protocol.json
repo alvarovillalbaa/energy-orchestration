@@ -1,0 +1,21 @@
+{
+  "version": "en03/alert-sensitivity/1.0.2",
+  "supersedes": "en03/alert-sensitivity/1.0.1",
+  "deviation": "The 1.0.0 capture stopped at a module-name collision. The 1.0.1 capture stopped during source admission because the delayed-alert audit predates the study_sha256 field. Check the certified older schema and both frozen artifact hashes directly. Exercise source admission and read back existing immediate-alert observations in development. Neither failure generated sensitivity observations. The registered model, data, and query plan are unchanged.",
+  "question": "What is the smallest one-sided cold-detection sensitivity that can save import at each report hour, and is there a discontinuity at perfect sensitivity?",
+  "registration": "Exploratory successor after exposure to the 14 sampled sensitivities and earlier global posterior curve.",
+  "source_files_sha256": {
+    "successors/delayed-alert-v1/freeze.json": "0207d241063de115d934b4549f978fda46d52f8a3b129e0898f814c1fb2ba784",
+    "successors/delayed-alert-v1/protocol.json": "c53cbca9cc9984155bfebf818409f7f30a52b5c89beaa7542411f0c6e433f240",
+    "successors/delayed-alert-v1/results/study.json": "183b6225eaf9c1d3e564c43db70798fce6aef4bcd8da96b8d1a290022eec5447",
+    "successors/delayed-alert-v1/results/audit.json": "d20fed5b5cfdf8fc4eced869a1a7416c4c8e9b6e0d57627a693d4bddd85bcccd"
+  },
+  "source_report_hours": 25,
+  "source_channels": 14,
+  "grid_limit_kw": 4,
+  "negative_grid_limit_kw": 2,
+  "prior_cold": "1/2",
+  "maximum_new_continuous_queries": 36,
+  "continuous_probe_order": "Certify accepted root-dominance and sampled-affine intervals first. Rank missing probes by coverage of threshold cells, then by coverage of other cells and increasing sensitivity. Retain unresolved cells after the cap or exact unequal probes.",
+  "scope": "One-sided authored alerts with no false positives. Retained finite thermal tree and fixed weather split at hour 24, hard service and terminal inventories. Exact lattice frontier and separately certified continuous portions. No empirical forecast or operating claim."
+}

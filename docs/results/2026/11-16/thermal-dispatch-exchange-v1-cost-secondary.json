@@ -1,0 +1,37 @@
+{
+  "empirical_validation": false,
+  "first_code_results_and_owner_receipts_modified": false,
+  "interpretation": "Mild/cold have lower hypothetical bill and original objective, warm has higher values. All3pairs import more electricity; cost/proxy improvement is not an energy-efficiency finding.",
+  "new_execution_or_observations": false,
+  "recorded_at": "2026-11-16T22:00:15.649157Z",
+  "registered_secondary": "Full-horizon cost and declared original site objective; only eligible matched-service4kW pairs",
+  "rows": [
+    {
+      "grid_import_change_treatment_minus_baseline_kwh": 0.3126266987930748,
+      "grid_limit_kw": 4.0,
+      "hypothetical_net_grid_bill_reduction_eur": 0.068941922833897,
+      "matched_full_service": true,
+      "original_site_objective_reduction_baseline_minus_treatment": 0.13933081172274697,
+      "scenario_id": "heating-mild"
+    },
+    {
+      "grid_import_change_treatment_minus_baseline_kwh": 0.07407349462674517,
+      "grid_limit_kw": 4.0,
+      "hypothetical_net_grid_bill_reduction_eur": 0.16043465689415015,
+      "matched_full_service": true,
+      "original_site_objective_reduction_baseline_minus_treatment": 0.029712434671985477,
+      "scenario_id": "heating-cold"
+    },
+    {
+      "grid_import_change_treatment_minus_baseline_kwh": 0.5048858907232514,
+      "grid_limit_kw": 4.0,
+      "hypothetical_net_grid_bill_reduction_eur": -0.13452068156493002,
+      "matched_full_service": true,
+      "original_site_objective_reduction_baseline_minus_treatment": -0.10435401489825491,
+      "scenario_id": "heating-warm"
+    }
+  ],
+  "source_path": "energy-orchestration/successors/thermal-dispatch-exchange-v1/results/comparison.json",
+  "source_sha256": "6f87fc0bdc58a8a73b560567b64d83bfd7a38c72b2d158a6d8135895918a1941",
+  "study": "coupled-thermal-exchange/1.0.0"
+}

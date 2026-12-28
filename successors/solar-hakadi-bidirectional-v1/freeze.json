@@ -1,0 +1,31 @@
+{
+  "binding_sha256": {
+    "energy-orchestration/docs/results/2026/12-02/solar-hakadi-continuous-cutoff-verification.json": "0f2eec55fc066f0ef62dce69b74234e66fdbe6d21cf03b41168f4eba1d5b6697",
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-grid-stock-verification.json": "2ea5dba9a95c97da7a5fa0ecd697ee34da67cfe2e2ded6f67c572e217f78773c",
+    "energy-orchestration/successors/solar-hakadi-continuous-cutoff-v1/request.json": "7580939f1b805621778c32dc8e5fd973197816a2a5f0fb9a1e32bf580e8bf198",
+    "energy-orchestration/successors/solar-hakadi-fixed-cutoff-v1/request.json": "7e03cfb99e7d57433130d780a9564f2a250ae7ff8274a1f20bfead941afe1d53",
+    "energy-orchestration/successors/solar-hakadi-grid-stock-v1/results/study.json": "2003f035d16e2b69d24787c14e7816aef9db60708a44873778958e4ba2292c37",
+    "solar-capture/docs/results/2026/12-03/pv-hakadi-charge-threshold-verification.json": "1a9efa359385e2d57a53c87801850e1c0f0467ab32d627ac570f9fbb8177645e",
+    "solar-capture/docs/results/2026/12-03/pv-hakadi-minimum-replacements-verification.json": "c5d3ad5b8aa0d5c5664e08e7e1ebc76c101ef010a4cab3466efd94d829784ec7",
+    "solar-capture/successors/pv-hakadi-charge-threshold-v1/results/study.json": "09c16c426cb8dd8beb5358b28ce6c8ccfb53214faebd98f9f92d87656446ed6b",
+    "solar-capture/successors/pv-hakadi-minimum-replacements-v1/freeze.json": "e712155aceaafe9375a59586748e46d87b7ab205eca314a8dce1671f71995c5f",
+    "solar-capture/successors/pv-hakadi-minimum-replacements-v1/results/study.json": "92fbd863d6c4fec57b1c1e82fb250bf4bcfb54a944af10156acc3075c6dfc412",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-count-frontier-verification.json": "6494480496b0203702d019d0987a84b99eed32bdc75adfbe0d6dac38d4e34191",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-half-window-verification.json": "71f2f51398837eb204a3d8949303d27440398a27bd0b63e2e6d013189ea23dd0",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-voltage-ceiling-verification.json": "0b324d75c01f97818a564beecabdb47b83e65de32a9db9cde2cd6e94af2bec29",
+    "storage-density/docs/results/2026/12-03/hakadi-grid-stock-verification.json": "273317500314fcfbd84c88a56005be48c93f5a82d1db8f6a9c09f21e0eb56cae",
+    "storage-density/successors/hakadi-charge-count-frontier-v1/results/study.json": "776db3ddda654bd88502310c3f666c7b2303874282bf7d6110deac5895b0bb92",
+    "storage-density/successors/hakadi-charge-half-window-v1/results/study.json": "b8f954deb01da6c81a919aa3eccef7a8e1b9aa67db0d816fcaa7b8192fc0ef82",
+    "storage-density/successors/hakadi-charge-voltage-ceiling-v1/results/study.json": "e452f4dff7f3a90c82edefbf72af1e64271fab280af6ec4d5b0c99ddb4ab4db1",
+    "storage-density/successors/hakadi-grid-stock-v1/results/study.json": "611ff7cd84fa8762dbd5a81c74d161b0e36ea877f35492423379bd534770c785"
+  },
+  "files_sha256": {
+    "README.md": "95b5409dd22bac77b12854031e6738df921b50aafb064b9f37d20fd4f48a26b9",
+    "protocol.json": "a6d2c4eac9d70947433f22e24be4871e9c138184e18a7d5608b085c469502c60",
+    "run_join.py": "666a17b3a51c0e78350c4d26951dcc6f0c72af6f1c643a512f9448065c33a3ec"
+  },
+  "owner_tools_sha256": {
+    "tools/verify_no_preview_export.py": "b835ab348b25aa747a692e31b6e464cdab1e7b32e76a0f473e09c4a617737d70"
+  },
+  "study": "en03/solar-hakadi-bidirectional/1.0.0"
+}

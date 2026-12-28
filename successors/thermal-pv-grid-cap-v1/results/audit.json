@@ -1,0 +1,9 @@
+{
+  "backward_quarters_checked": 86400,
+  "binding_constraints": {
+    "internal_stock": 450
+  },
+  "exact_critical_caps_checked": 450,
+  "status": "PASS",
+  "study_sha256": "372e126ef72114557478cc804d3f501c00162b7775aad07badc7230f904db7da"
+}

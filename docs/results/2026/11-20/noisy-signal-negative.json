@@ -1,0 +1,92 @@
+{
+  "audit_sha256": "ff6fc0a3bfbf0614e58f2711b38f4f2dcf335f7a5f26b36e21ade0803ed80460",
+  "certified_baseline_cached_within_process": true,
+  "checker_sha256": "03ad019994c9feda1d402c43109eb0e01d9f4948fe6c5eb04a5d4d35d300a476",
+  "checks": [
+    {
+      "case": "missing-posterior-oracle",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "certified_full_report_mismatch",
+          "message": "report differs from independently certified complete source report"
+        }
+      ]
+    },
+    {
+      "case": "wrong-signal-mass",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "certified_full_report_mismatch",
+          "message": "report differs from independently certified complete source report"
+        }
+      ]
+    },
+    {
+      "case": "false-perfect-endpoint",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "certified_full_report_mismatch",
+          "message": "report differs from independently certified complete source report"
+        }
+      ]
+    },
+    {
+      "case": "infeasible-support-promoted",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "certified_full_report_mismatch",
+          "message": "report differs from independently certified complete source report"
+        }
+      ]
+    },
+    {
+      "case": "global-closure-flag-reversed",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "certified_full_report_mismatch",
+          "message": "report differs from independently certified complete source report"
+        }
+      ]
+    },
+    {
+      "case": "future-prefix-stock-changed",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "certified_full_report_mismatch",
+          "message": "report differs from independently certified complete source report"
+        }
+      ]
+    },
+    {
+      "case": "feasible-affine-cost-rewritten",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "certified_full_report_mismatch",
+          "message": "report differs from independently certified complete source report"
+        }
+      ]
+    },
+    {
+      "case": "physical-validation-promoted",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "certified_full_report_mismatch",
+          "message": "report differs from independently certified complete source report"
+        }
+      ]
+    }
+  ],
+  "complete_report_corruptions_refused": 8,
+  "positive_baseline_independently_recomputed": true,
+  "source_or_first_outcomes_mutated": false,
+  "status": "PASS",
+  "study_sha256": "7810189777cd0687d344dd4f48f4a64ae29be5f4693faff2588a213a4adcb1a7"
+}

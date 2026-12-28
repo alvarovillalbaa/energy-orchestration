@@ -1,0 +1,32 @@
+[
+  {
+    "source": "docs/results/2026/11-17/continuous-battery-initial-development-checks.json",
+    "original_sha256": "2c3104fb073e09e4dc7dd5ca4a24450ba38d326bc314f89e5634224c99dcba8d",
+    "content": {
+      "scope": "First pre-freeze unit attempt only; no full six-condition diagnostic or scientific outcome",
+      "results": [
+        {
+          "status": "fulfilled",
+          "value": {
+            "chunk_id": "bc8aa6",
+            "wall_time_seconds": 0.087779291,
+            "exit_code": 1,
+            "original_token_count": 659,
+            "output": "test_budget_error_is_retained_instead_of_infeasibility (test_reachability.ReachabilityTests.test_budget_error_is_retained_instead_of_infeasibility) ... ok\ntest_coarse_lattice_failure_has_continuous_constructive_witness (test_reachability.ReachabilityTests.test_coarse_lattice_failure_has_continuous_constructive_witness) ... ok\ntest_every_rational_action_in_delta_interval_has_exact_balances (test_reachability.ReachabilityTests.test_every_rational_action_in_delta_interval_has_exact_balances) ... ok\ntest_full_horizon_carries_energy_across_midnight (test_reachability.ReachabilityTests.test_full_horizon_carries_energy_across_midnight) ... ok\ntest_interval_union_retains_gaps_and_touching_endpoints (test_reachability.ReachabilityTests.test_interval_union_retains_gaps_and_touching_endpoints) ... ok\ntest_outage_empty_generation_cannot_dump_battery_into_curtailment (test_reachability.ReachabilityTests.test_outage_empty_generation_cannot_dump_battery_into_curtailment) ... FAIL\ntest_preimage_preserves_capacity_and_singleton (test_reachability.ReachabilityTests.test_preimage_preserves_capacity_and_singleton) ... ok\ntest_reconstruction_failure_retains_partial_ledger (test_reachability.ReachabilityTests.test_reconstruction_failure_retains_partial_ledger) ... ok\ntest_required_discharge_and_charge_headroom (test_reachability.ReachabilityTests.test_required_discharge_and_charge_headroom) ... ok\ntest_strict_terminal_energy_cannot_be_created (test_reachability.ReachabilityTests.test_strict_terminal_energy_cannot_be_created) ... ok\ntest_thermal_path_must_reach_terminal_zero (test_reachability.ReachabilityTests.test_thermal_path_must_reach_terminal_zero) ... ok\n\n======================================================================\nFAIL: test_outage_empty_generation_cannot_dump_battery_into_curtailment (test_reachability.ReachabilityTests.test_outage_empty_generation_cannot_dump_battery_into_curtailment)\n----------------------------------------------------------------------\nValueError: battery power\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"{workspace}/energy-orchestration/successors/continuous-battery-feasibility-v1/tests/test_reachability.py\", line 27, in test_outage_empty_generation_cannot_dump_battery_into_curtailment\n    with self.assertRaisesRegex(ValueError, \"curtailment\"):\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: \"curtailment\" does not match \"battery power\"\n\n----------------------------------------------------------------------\nRan 11 tests in 0.058s\n\nFAILED (failures=1)\n"
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "chunk_id": "ae4751",
+            "wall_time_seconds": 0.4809295,
+            "exit_code": 1,
+            "original_token_count": 644,
+            "output": "test_budget_error_is_retained_instead_of_infeasibility (test_reachability.ReachabilityTests.test_budget_error_is_retained_instead_of_infeasibility) ... ok\ntest_coarse_lattice_failure_has_continuous_constructive_witness (test_reachability.ReachabilityTests.test_coarse_lattice_failure_has_continuous_constructive_witness) ... ok\ntest_every_rational_action_in_delta_interval_has_exact_balances (test_reachability.ReachabilityTests.test_every_rational_action_in_delta_interval_has_exact_balances) ... ok\ntest_full_horizon_carries_energy_across_midnight (test_reachability.ReachabilityTests.test_full_horizon_carries_energy_across_midnight) ... ok\ntest_interval_union_retains_gaps_and_touching_endpoints (test_reachability.ReachabilityTests.test_interval_union_retains_gaps_and_touching_endpoints) ... ok\ntest_outage_empty_generation_cannot_dump_battery_into_curtailment (test_reachability.ReachabilityTests.test_outage_empty_generation_cannot_dump_battery_into_curtailment) ... FAIL\ntest_preimage_preserves_capacity_and_singleton (test_reachability.ReachabilityTests.test_preimage_preserves_capacity_and_singleton) ... ok\ntest_reconstruction_failure_retains_partial_ledger (test_reachability.ReachabilityTests.test_reconstruction_failure_retains_partial_ledger) ... ok\ntest_required_discharge_and_charge_headroom (test_reachability.ReachabilityTests.test_required_discharge_and_charge_headroom) ... ok\ntest_strict_terminal_energy_cannot_be_created (test_reachability.ReachabilityTests.test_strict_terminal_energy_cannot_be_created) ... ok\ntest_thermal_path_must_reach_terminal_zero (test_reachability.ReachabilityTests.test_thermal_path_must_reach_terminal_zero) ... ok\n\n======================================================================\nFAIL: test_outage_empty_generation_cannot_dump_battery_into_curtailment (test_reachability.ReachabilityTests.test_outage_empty_generation_cannot_dump_battery_into_curtailment)\n----------------------------------------------------------------------\nValueError: battery power\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"{workspace}/energy-orchestration/successors/continuous-battery-feasibility-v1/tests/test_reachability.py\", line 27, in test_outage_empty_generation_cannot_dump_battery_into_curtailment\n    with self.assertRaisesRegex(ValueError, \"curtailment\"):\nAssertionError: \"curtailment\" does not match \"battery power\"\n\n----------------------------------------------------------------------\nRan 11 tests in 0.172s\n\nFAILED (failures=1)\n"
+          }
+        }
+      ],
+      "interpretation": "Both runtimes retained one test fixture failure: a requested 1 kWh quarter-hour discharge exceeded 3 kW before reaching the intended curtailment check. Fixture changed to a 0.25 kWh discharge; no algorithm change was needed for this finding."
+    }
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "version": "en03/pv-causal-restoration/1.0.0",
+  "question": "Can a causal controller restore the same opening stock on every compatible ten-second PV trace at the parent delivery guarantees?",
+  "common_opening_receipt_sha256": "7cfc9a7f1d768896d5f5dba089b1b8b0bf6d442045347857b9f70029bfe11611",
+  "dataset_doi": "10.48726/6hayh-x0h25",
+  "registration": "The block summaries and perfect-trace common opening outcomes are exposed. Freeze the causal information, exact interval certificate, level probes, replay cases and independent audit before calculating the results.",
+  "information": "All exact five-minute generation sums and registered within-block bounds are given at the start of the day. At each ten-second step observe current generation before deciding how much excess to store. Later ten-second powers remain unknown. The elapsed slot count and unspent block sum determine the possible continuations.",
+  "plant": "The inherited 346.5 Wh of deliverable stock, 81% charging factor in deliverable units, 2100 or 4620 W per direction, exact closing stock equal to a preselected opening, no voluntary battery discharge and optional curtailment of PV surplus. No initial energy is credited in a completed day.",
+  "cohort": "All 56 complete matched dates, two power gates and both parent block summaries. Retain the same six excluded dates. The preceding-window target is multiplied by a fixed per-day service fraction on the same integer basis-point grid.",
+  "level_multipliers": ["0", "1/4", "1/2", "3/4", "1"],
+  "level_rule": "Take floor(parent common-per-day optimum times multiplier). Classify only these registered levels. No monotonicity of exact causal restoration in the service fraction is assumed.",
+  "proof": "At any history intersect the minimum needed stock max(0, worst prefix loss, target closing stock minus minimum potential increment) with the maximum admissible stock min(capacity, target closing stock plus minimum mandatory discharge). Nonempty bands at every possible history and a valid initial band enable an explicit causal controller. For a partial block, the constraint against the latter upper bound is worst where its remaining PV total is closest to remaining target energy, since the lower constraints decrease at most as fast as the minimum mandatory discharge.",
+  "witnesses": "Retain the most restrictive opening lower edge and the worst history incompatibility of minimum potential increment versus minimum mandatory discharge. Store the date-specific observed block, remaining slot count and feasible sum and the two continuation ledger terms. For every feasible parent-level case replay the causal policy on the recorded trace and the two ordered extreme-block tapes; close exactly with no voluntary discharge.",
+  "primary": "Count how many parent common-opening optimum levels retain causal exact restoration in each power and summary arm. Distinguish a conflict for every opening from an opening constraint. Retain the registered smaller-factor results, including zero service, without inferring a causal maximum.",
+  "limits": "Conditional controller with retrospective day-level block summaries, perfect current telemetry and ideal substep actuation. Single recorded PV site, authored storage and converter model, exact time boundary and no battery wear or physical validation."
+}

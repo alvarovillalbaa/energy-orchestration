@@ -1,0 +1,81 @@
+{
+  "study": "en03/thermal-pv-battery-sizing/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "8e59446fe8bbde836d28d6de02b3318e42228a75ffddd1537c74f1bfd198e55a",
+  "source": {
+    "parent_receipt": "docs/results/2026/11-28/thermal-pv-grid-cap-verification.json",
+    "parent_receipt_sha256": "53d3ecf044eb87bf48ecbabe0d10fbd84ad0955785fc3c761aa04746e49bee88",
+    "EN-01": {
+      "source_doi": "10.48726/6hayh-x0h25",
+      "schema": "en01/pv-compact-dispatch-exchange/1.0.0",
+      "payload_sha256": "cd30ec9caeedb6571001b8c3128feeb81f4781b0eb0b4d5ec4101cbf85d09113",
+      "units": "kW at 15-minute average resolution after conversion from the producer's milliwatt sums"
+    },
+    "EN-05": {
+      "schema": "en05-thermal-offer-exchange/1.0.0",
+      "payload_sha256": "53444bb8cbbc48115eeefe951119ab17469aa84186f73594727d5e60ab2a4b29",
+      "units": "kW, inherited authored offers sampled on the original site ledger"
+    }
+  },
+  "primary": {
+    "baseline_matched_treatment_windows": 225,
+    "additional_capacity_only": 32,
+    "additional_opening_and_capacity": 193,
+    "minimum_capacity_range_kWh": ["117437196602619417583/54108000000000000000", "440915235172875146236573/130863600000000000000000"],
+    "opening_shortfall_prefix_end_quarters": [28, 29],
+    "least_common_designs_at_fixed_scenario_caps": {
+      "heating-cold": {
+        "cap_kW": "831821352778666405957/256770000000000000000",
+        "opening_kWh": "938955190365787195478939/924372000000000000000000",
+        "capacity_kWh": "5427460223269012214359/1848744000000000000000"
+      },
+      "heating-mild": {
+        "cap_kW": "3253291383540478627/1454040000000000000",
+        "opening_kWh": "1",
+        "capacity_kWh": "966803499231491213311/373896000000000000000"
+      },
+      "heating-warm": {
+        "cap_kW": "124441998775714559777/72360000000000000000",
+        "opening_kWh": "1",
+        "capacity_kWh": "3034521578386661552077/1085400000000000000000"
+      }
+    }
+  },
+  "checks": {
+    "focused_tests": {"3.11.16": 5, "3.12.14": 5},
+    "rational_trace_fixtures_per_runtime": 160,
+    "native_tests": 13,
+    "workspace_tests": 23,
+    "independent_audit": {
+      "status": "PASS",
+      "baseline_cap_certificates": 225,
+      "treatment_regions_checked": 450,
+      "treatment_quarters_checked": 86400,
+      "feasible_paths_checked": 450,
+      "common_design_paths_checked": 225
+    },
+    "capture_python": "3.12.14",
+    "isolated_stage": {
+      "gitless": true,
+      "files": 31,
+      "logical_bytes": 4550363,
+      "duplicated_payload_bytes": 0,
+      "source_and_stage_hashes_verified": true,
+      "parent_manifest_sha256": "45e86308cd4c8b24eb2213378473a13d2a35e8a825e9796195f1667a33fb550a",
+      "byte_identical_replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "denial_probes": ["socket", "DNS", "original workspace read", "file write", "directory creation"],
+      "incorrect_pins_refused": ["method SHA-256", "study SHA-256"],
+      "stage_removed": true
+    },
+    "git_diff_check": "PASS"
+  },
+  "evidence_boundary": "Continuous nameplate and opening energy at fixed converter ratings, exact only for the inherited quarter-average model. Heating and wind are authored and use separate clocks from measured solar. Opening-stock acquisition, physical equipment, site reliability and sub-quarter constraints are unverified.",
+  "files_sha256": {
+    "successors/thermal-pv-battery-sizing-v1/freeze.json": "8e59446fe8bbde836d28d6de02b3318e42228a75ffddd1537c74f1bfd198e55a",
+    "successors/thermal-pv-battery-sizing-v1/results/first-attempt.json": "45f1945cbc68ad34924295c9679affef9285d2498da91435bb525d098c4dcf66",
+    "successors/thermal-pv-battery-sizing-v1/results/study.json": "0bfe49756f39860bd2195dc9365ab7f1dd0726a663bf473ac0dc332966a4aac3",
+    "successors/thermal-pv-battery-sizing-v1/results/audit.json": "24d6389bd96aeee06c940268da7653a1308fe96b935c844b42e7219fe854e418",
+    "docs/results/2026/11-28/thermal-pv-battery-sizing-findings.md": "60addea2a19ac87c2c87a559d44d04e45f336f763c499dab777a598b015f7d9c"
+  }
+}

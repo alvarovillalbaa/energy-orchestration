@@ -1,0 +1,17 @@
+{
+  "authority": "Read-only mathematical research, no physical control authority.",
+  "contextual_source": {
+    "authors": [
+      "Matt Kraning",
+      "Yang Wang",
+      "Ekine Akuiyibo",
+      "Stephen Boyd"
+    ],
+    "inspected": "Official author-hosted PDF text: abstract and section 2, dynamics/rate/capacity/loss model, pages 1-2. No authenticated local PDF or experiment data copied.",
+    "publication": "IFAC World Congress, 2011",
+    "title": "Operation and Configuration of a Storage Portfolio via Convex Optimization",
+    "url": "https://web.stanford.edu/~boyd/papers/pdf/storage_opt_ifac.pdf",
+    "used_for": "Context for storage dynamics and optimization boundaries. No performance result, solver or dataset reused; discrete thermal choices here require a separate Bellman certificate."
+  },
+  "governing_inputs": "Pinned EN-03 continuous-feasibility coefficient schedules and EN-05 admitted EN-04 thermal graph; all reused invented worlds."
+}

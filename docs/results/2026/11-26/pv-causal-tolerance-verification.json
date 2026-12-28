@@ -1,0 +1,71 @@
+{
+  "study": "en03/pv-causal-tolerance/1.0.0",
+  "status": "PASS",
+  "source": {
+    "dataset_doi": "10.48726/6hayh-x0h25",
+    "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "causal_maximum_receipt_sha256": "9e4f6c70ffa6156bfde6e304e8a9d54e2cd8c52de1c61bb3e2528978304adc3b",
+    "complete_days": 56,
+    "excluded_days": 6,
+    "deliverable_capacity_Wh": 346.5,
+    "round_trip_efficiency": "81/100"
+  },
+  "primary": {
+    "worst_minimum_daily_symmetric_Wh_rounded": {
+      "2100": {"mean_only": 126.696877, "mean_and_extrema": 0.288922},
+      "4620": {"mean_only": 122.241011, "mean_and_extrema": 0.558931}
+    },
+    "minimum_common_opening_symmetric_Wh_rounded": {
+      "2100": {"mean_only": 126.696877, "mean_and_extrema": 28.764517},
+      "4620": {"mean_only": 122.241011, "mean_and_extrema": 65.770114}
+    },
+    "zero_symmetric_days": {"2100": {"mean_only": 0, "mean_and_extrema": 53},
+      "4620": {"mean_only": 0, "mean_and_extrema": 40}},
+    "surplus_only_available_individual_day_gate_arm_cases": 224,
+    "surplus_only_available_common_opening_groups": 0,
+    "extrema_4620_common_opening": {
+      "binding_prefix_date": "2023-07-21",
+      "binding_suffix_date": "2023-07-05",
+      "opening_Wh_rounded": 65.936964,
+      "highest_guaranteed_terminal_floor_Wh_rounded": 0.166851,
+      "mandatory_shortfall_allowance_Wh_rounded": 65.770114
+    }
+  },
+  "checks": {
+    "first_capture_python": "3.12.14",
+    "exact_restoration_parity": "PASS",
+    "owner_unit_tests": 13,
+    "focused_method_tests_per_interpreter": 4,
+    "git_diff_check": "PASS",
+    "independent_audit": {
+      "status": "PASS",
+      "individual_day_gate_arm_cases": 224,
+      "common_opening_groups": 4,
+      "bounded_tolerance_modes": 680,
+      "unavailable_modes": 4,
+      "preceding_levels_rejected": 401,
+      "shortfall_floor_rejections": 4,
+      "independent_ledgers": 1568
+    },
+    "separate_gitless_source_tree": {
+      "python": "3.11.16",
+      "read_only_hardlinked_source_files": 77,
+      "logical_source_bytes": 7598207,
+      "source_manifest_sha256": "f1f9a60682dffda18863952cddd93f218f31b8b0fe24ac8574db507e141ed494",
+      "source_hash_readback": "PASS",
+      "exact_replay": "PASS",
+      "independent_audit": "PASS",
+      "runtime_guards": ["socket creation denied", "DNS lookup denied", "file writes denied", "original workspace path denied"],
+      "negative_cases_rejected": ["wrong pin", "changed tolerance method", "changed maximum result",
+        "changed EN-01 projection", "changed attempt marker", "feasible but nonminimal submitted tolerance"],
+      "fresh_installation": false
+    }
+  },
+  "files_sha256": {
+    "successors/pv-causal-tolerance-v1/freeze.json": "a9768623a4f83ff88be10b67799936502ba4517e0634a59fe4f708f58e131b83",
+    "successors/pv-causal-tolerance-v1/results/first-attempt.json": "c30a1a8f118a7232d82ffe84a607e1e9c7f14537cbcf1687c3cdfa7682075ceb",
+    "successors/pv-causal-tolerance-v1/results/study.json": "a5eabce4f7acd9d9e30d66ab44c95cb35903742bb807d2de9870789e0f2e220c",
+    "docs/results/2026/11-26/pv-causal-tolerance-findings.md": "88251a44f8e9bc4d29f1a802fdcd17351987bf6358ff10e016927d63891f5eae"
+  },
+  "scope": "Exact terminal-stock allowances at frozen inherited delivery targets with retrospective summaries and contemporaneous power. This study leaves actual forecasts, interday carryover and equipment validation open."
+}

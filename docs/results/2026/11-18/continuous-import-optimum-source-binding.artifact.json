@@ -1,0 +1,31 @@
+{
+  "artifact_id": "EN-03:continuous-import-optimum:1.0.4:source-binding",
+  "artifact_type": "ContinuousImportOptimumSourceBinding",
+  "evidence_class": "derived",
+  "limitations": [
+    "Only the registered finite thermal graph and quarter-hour real-coefficient battery with known invented forcing.",
+    "All six source certificates are reused in place; original resource and audit failures remain unchanged. No new confirmation.",
+    "FND checks the envelope schema/semantics and raw payload integrity, not mathematical or physical truth; transitive certificates are checked by the domain audit.",
+    "No empirical validation, continuous thermal optimum, actuation, publication, source export or fresh-install proof."
+  ],
+  "payload_path": "successors/continuous-import-optimum-v1.0.4/source-binding.json",
+  "payload_schema": "en03/continuous-import-optimum/source-binding/1.0.4",
+  "payload_sha256": "5dcee1a33b60f4870235ac15da1a12974e533ac18c8b901e75bb05ba58888eb5",
+  "producer_version": "en03/continuous-import-optimum/1.0.4",
+  "project_id": "EN-03",
+  "provenance": {
+    "created_at": "2026-11-18T19:57:55.148048+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "sha256:4e879f7221e5d5aea2ed367360249616e661ad8489add333bb23d289118b26f8",
+    "source_refs": [
+      "urn:sha256:b943cc73e83cc797c1c3f7969e89c3e6249ccd7483d554aa6d36b76a007cc1d3",
+      "urn:sha256:5dcee1a33b60f4870235ac15da1a12974e533ac18c8b901e75bb05ba58888eb5"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy": "kWh",
+    "power": "kW",
+    "time": "h"
+  }
+}

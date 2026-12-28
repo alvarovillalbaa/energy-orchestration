@@ -1,0 +1,10 @@
+{
+  "predecessor": "en03/pv-calendar-handoff/1.0.0",
+  "successor": "en03/pv-calendar-handoff/1.0.1",
+  "predecessor_freeze_sha256": "87a5228f1fafbd0366c72bfd1a8ff233b17c76bc4e6951bc0fecd9eb1fb3e77d",
+  "predecessor_attempt_sha256": "60d3e0fba1f85dbf89d96949ea9699f786e06468cd6df3d2c295dbac26ae6dc7",
+  "predecessor_failure_sha256": "1ad19d571a788dd3f340b3352c0acaf6270ebf42af6892a9fa2fd95bdf04a8d1",
+  "reason": "The initial frozen runner looked up condition in run_retention. The defining module is retention.",
+  "change": "Import condition from its defining module and call it directly. Add an integration test of the chronological comparison and retain the failed version and attempt.",
+  "scientific_scope": "The original inputs, graph support, witness construction, certificate auditor, efficiency slices and bisection budget are unchanged."
+}

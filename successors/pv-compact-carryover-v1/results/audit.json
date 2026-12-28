@@ -1,0 +1,510 @@
+{
+  "adjacent_exclusions_checked": 60,
+  "admitted_days": 83,
+  "boundary_quarter_pairs": 5804688,
+  "feasible_thresholds_checked": 60,
+  "independent_daily_metrics": 1328,
+  "next_grid_witnesses": {
+    "2100": {
+      "attained_extrema": {
+        "0": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-20",
+            "gate": "within_day_capacity",
+            "required": "1122724991/3240000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-20",
+            "gate": "within_day_capacity",
+            "required": "1122724991/3240000",
+            "units": "Wh"
+          }
+        },
+        "100": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-20",
+            "gate": "within_day_capacity",
+            "required": "1122724991/3240000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-20",
+            "gate": "within_day_capacity",
+            "required": "1122724991/3240000",
+            "units": "Wh"
+          }
+        },
+        "50": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-20",
+            "gate": "within_day_capacity",
+            "required": "1122724991/3240000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-20",
+            "gate": "within_day_capacity",
+            "required": "1122724991/3240000",
+            "units": "Wh"
+          }
+        },
+        "75": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-20",
+            "gate": "within_day_capacity",
+            "required": "1122724991/3240000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-20",
+            "gate": "within_day_capacity",
+            "required": "1122724991/3240000",
+            "units": "Wh"
+          }
+        },
+        "90": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-20",
+            "gate": "within_day_capacity",
+            "required": "1122724991/3240000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-20",
+            "gate": "within_day_capacity",
+            "required": "1122724991/3240000",
+            "units": "Wh"
+          }
+        }
+      },
+      "bands_256": {
+        "0": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-22",
+            "gate": "within_day_capacity",
+            "required": "22455042547/64800000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-22",
+            "gate": "within_day_capacity",
+            "required": "22455042547/64800000",
+            "units": "Wh"
+          }
+        },
+        "100": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-22",
+            "gate": "within_day_capacity",
+            "required": "22455042547/64800000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-22",
+            "gate": "within_day_capacity",
+            "required": "22455042547/64800000",
+            "units": "Wh"
+          }
+        },
+        "50": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-22",
+            "gate": "within_day_capacity",
+            "required": "22455042547/64800000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-22",
+            "gate": "within_day_capacity",
+            "required": "22455042547/64800000",
+            "units": "Wh"
+          }
+        },
+        "75": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-22",
+            "gate": "within_day_capacity",
+            "required": "22455042547/64800000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-22",
+            "gate": "within_day_capacity",
+            "required": "22455042547/64800000",
+            "units": "Wh"
+          }
+        },
+        "90": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-22",
+            "gate": "within_day_capacity",
+            "required": "22455042547/64800000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-22",
+            "gate": "within_day_capacity",
+            "required": "22455042547/64800000",
+            "units": "Wh"
+          }
+        }
+      },
+      "mean": {
+        "0": {
+          "arbitrary_repetition": {
+            "available": "0",
+            "gate": "arbitrary_capacity_handoff",
+            "receiving_date": "2023-06-02",
+            "required": "89/1800000",
+            "source_date": "2023-06-02",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "0",
+            "date": "2023-06-03",
+            "gate": "observed_carryover",
+            "required": "89/1800000",
+            "units": "Wh"
+          }
+        },
+        "100": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-23",
+            "gate": "within_day_capacity",
+            "required": "28069368913/81000000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-23",
+            "gate": "within_day_capacity",
+            "required": "28069368913/81000000",
+            "units": "Wh"
+          }
+        },
+        "50": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-23",
+            "gate": "within_day_capacity",
+            "required": "28069368913/81000000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-23",
+            "gate": "within_day_capacity",
+            "required": "28069368913/81000000",
+            "units": "Wh"
+          }
+        },
+        "75": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-23",
+            "gate": "within_day_capacity",
+            "required": "28069368913/81000000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-23",
+            "gate": "within_day_capacity",
+            "required": "28069368913/81000000",
+            "units": "Wh"
+          }
+        },
+        "90": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-23",
+            "gate": "within_day_capacity",
+            "required": "28069368913/81000000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-23",
+            "gate": "within_day_capacity",
+            "required": "28069368913/81000000",
+            "units": "Wh"
+          }
+        }
+      }
+    },
+    "4620": {
+      "attained_extrema": {
+        "0": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-20",
+            "gate": "within_day_capacity",
+            "required": "1122724991/3240000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-20",
+            "gate": "within_day_capacity",
+            "required": "1122724991/3240000",
+            "units": "Wh"
+          }
+        },
+        "100": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-20",
+            "gate": "within_day_capacity",
+            "required": "1122724991/3240000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-20",
+            "gate": "within_day_capacity",
+            "required": "1122724991/3240000",
+            "units": "Wh"
+          }
+        },
+        "50": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-20",
+            "gate": "within_day_capacity",
+            "required": "1122724991/3240000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-20",
+            "gate": "within_day_capacity",
+            "required": "1122724991/3240000",
+            "units": "Wh"
+          }
+        },
+        "75": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-20",
+            "gate": "within_day_capacity",
+            "required": "1122724991/3240000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-20",
+            "gate": "within_day_capacity",
+            "required": "1122724991/3240000",
+            "units": "Wh"
+          }
+        },
+        "90": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-20",
+            "gate": "within_day_capacity",
+            "required": "1122724991/3240000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-20",
+            "gate": "within_day_capacity",
+            "required": "1122724991/3240000",
+            "units": "Wh"
+          }
+        }
+      },
+      "bands_256": {
+        "0": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-22",
+            "gate": "within_day_capacity",
+            "required": "22455042547/64800000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-22",
+            "gate": "within_day_capacity",
+            "required": "22455042547/64800000",
+            "units": "Wh"
+          }
+        },
+        "100": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-22",
+            "gate": "within_day_capacity",
+            "required": "22455042547/64800000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-22",
+            "gate": "within_day_capacity",
+            "required": "22455042547/64800000",
+            "units": "Wh"
+          }
+        },
+        "50": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-22",
+            "gate": "within_day_capacity",
+            "required": "22455042547/64800000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-22",
+            "gate": "within_day_capacity",
+            "required": "22455042547/64800000",
+            "units": "Wh"
+          }
+        },
+        "75": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-22",
+            "gate": "within_day_capacity",
+            "required": "22455042547/64800000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-22",
+            "gate": "within_day_capacity",
+            "required": "22455042547/64800000",
+            "units": "Wh"
+          }
+        },
+        "90": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-22",
+            "gate": "within_day_capacity",
+            "required": "22455042547/64800000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-22",
+            "gate": "within_day_capacity",
+            "required": "22455042547/64800000",
+            "units": "Wh"
+          }
+        }
+      },
+      "mean": {
+        "0": {
+          "arbitrary_repetition": {
+            "available": "0",
+            "gate": "arbitrary_capacity_handoff",
+            "receiving_date": "2023-06-02",
+            "required": "89/1800000",
+            "source_date": "2023-06-02",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "0",
+            "date": "2023-06-03",
+            "gate": "observed_carryover",
+            "required": "89/1800000",
+            "units": "Wh"
+          }
+        },
+        "100": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-23",
+            "gate": "within_day_capacity",
+            "required": "28069368913/81000000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-23",
+            "gate": "within_day_capacity",
+            "required": "28069368913/81000000",
+            "units": "Wh"
+          }
+        },
+        "50": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-23",
+            "gate": "within_day_capacity",
+            "required": "28069368913/81000000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-23",
+            "gate": "within_day_capacity",
+            "required": "28069368913/81000000",
+            "units": "Wh"
+          }
+        },
+        "75": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-23",
+            "gate": "within_day_capacity",
+            "required": "28069368913/81000000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-23",
+            "gate": "within_day_capacity",
+            "required": "28069368913/81000000",
+            "units": "Wh"
+          }
+        },
+        "90": {
+          "arbitrary_repetition": {
+            "available": "693/2",
+            "date": "2023-07-23",
+            "gate": "within_day_capacity",
+            "required": "28069368913/81000000",
+            "units": "Wh"
+          },
+          "observed_runs": {
+            "available": "693/2",
+            "date": "2023-07-23",
+            "gate": "within_day_capacity",
+            "required": "28069368913/81000000",
+            "units": "Wh"
+          }
+        }
+      }
+    }
+  },
+  "observed_runs": 8,
+  "status": "PASS",
+  "study_sha256": "8d06809ba0d6e2a52f553ee3b3ad849a57ceec290360e3cfc536cfba36204c8b"
+}

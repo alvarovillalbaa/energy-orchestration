@@ -1,0 +1,22 @@
+{
+  "before_first_complete_matrix": true,
+  "files_sha256": {
+    "README.md": "03385d93d5221b12c8b9ad9d2e1194edac9cfc2ef08219e9115e84107ae2372e",
+    "check_frontier.py": "c29f8ed0582b050944f011f783e1919a8468b23c52d46814748709a1c131b2b5",
+    "continuous.py": "3692d93ed9d45661e4e4f9985d029fcd331e5d85e07a2d070779116d835c9dcf",
+    "inputs.py": "fcd1db596f4bcf8c032cc6c6bfd79a0582600006c7be1fa273e9de4d910bab77",
+    "lattice.py": "6966ec6326908eea5e439d89a09b92ddd84efe069ded27b9a68a9db830b1252b",
+    "protocol.json": "daa13af600133cdecd2d3f36383531c2592384dbf32f241a99ab02be66be2520",
+    "run.py": "b6c155b670bd34aa5c956a853b038d0a5f58362f27a5619ac8464adb815980d7",
+    "tests/test_sensitivity.py": "7a7c26a0f87ee7f5f74f5b7bb7a17d9647b6ebf25178012817712ce8fc22d36e"
+  },
+  "recorded_at": "2026-11-25T00:28:56.958953+00:00",
+  "source_and_parent_exposed": true,
+  "source_files_sha256": {
+    "successors/delayed-alert-v1/freeze.json": "0207d241063de115d934b4549f978fda46d52f8a3b129e0898f814c1fb2ba784",
+    "successors/delayed-alert-v1/protocol.json": "c53cbca9cc9984155bfebf818409f7f30a52b5c89beaa7542411f0c6e433f240",
+    "successors/delayed-alert-v1/results/audit.json": "d20fed5b5cfdf8fc4eced869a1a7416c4c8e9b6e0d57627a693d4bddd85bcccd",
+    "successors/delayed-alert-v1/results/study.json": "183b6225eaf9c1d3e564c43db70798fce6aef4bcd8da96b8d1a290022eec5447"
+  },
+  "version": "en03/alert-sensitivity/1.0.0"
+}

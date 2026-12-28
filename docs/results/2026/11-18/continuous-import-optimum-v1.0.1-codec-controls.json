@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "codec": "standard-library LZMA/XZ preset6, bounded 8 MiB dictionary",
+  "rows": [
+    {
+      "file": "condition-0.json.gz",
+      "xz_bytes": 1523140,
+      "compression_s": 6.970552124999813,
+      "pooled_bytes": 7527012
+    },
+    {
+      "file": "condition-1.json.gz",
+      "xz_bytes": 4060644,
+      "compression_s": 22.798369625001214,
+      "pooled_bytes": 19521796
+    }
+  ],
+  "source_or_numeric_result_changed": false
+}

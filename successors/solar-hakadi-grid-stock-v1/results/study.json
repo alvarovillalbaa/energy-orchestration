@@ -1,0 +1,1220 @@
+{
+  "AC_discharge_W": "1015",
+  "counts": [
+    {
+      "extra_halfwidth_uV": 0,
+      "grid_mV": 1,
+      "minimum_strings_lower": 105,
+      "minimum_strings_proved": 105,
+      "minimum_strings_upper": 105,
+      "rate_C": "1"
+    },
+    {
+      "extra_halfwidth_uV": 500,
+      "grid_mV": 1,
+      "minimum_strings_lower": 105,
+      "minimum_strings_proved": 105,
+      "minimum_strings_upper": 105,
+      "rate_C": "1"
+    },
+    {
+      "extra_halfwidth_uV": 1000,
+      "grid_mV": 1,
+      "minimum_strings_lower": 105,
+      "minimum_strings_proved": 105,
+      "minimum_strings_upper": 105,
+      "rate_C": "1"
+    },
+    {
+      "extra_halfwidth_uV": 2500,
+      "grid_mV": 1,
+      "minimum_strings_lower": 105,
+      "minimum_strings_proved": 105,
+      "minimum_strings_upper": 105,
+      "rate_C": "1"
+    },
+    {
+      "extra_halfwidth_uV": 5000,
+      "grid_mV": 1,
+      "minimum_strings_lower": 105,
+      "minimum_strings_proved": 105,
+      "minimum_strings_upper": 105,
+      "rate_C": "1"
+    },
+    {
+      "extra_halfwidth_uV": 0,
+      "grid_mV": 5,
+      "minimum_strings_lower": 105,
+      "minimum_strings_proved": 105,
+      "minimum_strings_upper": 105,
+      "rate_C": "1"
+    },
+    {
+      "extra_halfwidth_uV": 500,
+      "grid_mV": 5,
+      "minimum_strings_lower": 105,
+      "minimum_strings_proved": 105,
+      "minimum_strings_upper": 105,
+      "rate_C": "1"
+    },
+    {
+      "extra_halfwidth_uV": 1000,
+      "grid_mV": 5,
+      "minimum_strings_lower": 105,
+      "minimum_strings_proved": 105,
+      "minimum_strings_upper": 105,
+      "rate_C": "1"
+    },
+    {
+      "extra_halfwidth_uV": 2500,
+      "grid_mV": 5,
+      "minimum_strings_lower": 105,
+      "minimum_strings_proved": 105,
+      "minimum_strings_upper": 105,
+      "rate_C": "1"
+    },
+    {
+      "extra_halfwidth_uV": 5000,
+      "grid_mV": 5,
+      "minimum_strings_lower": 105,
+      "minimum_strings_proved": null,
+      "minimum_strings_upper": 106,
+      "rate_C": "1"
+    },
+    {
+      "extra_halfwidth_uV": 0,
+      "grid_mV": 10,
+      "minimum_strings_lower": 105,
+      "minimum_strings_proved": 105,
+      "minimum_strings_upper": 105,
+      "rate_C": "1"
+    },
+    {
+      "extra_halfwidth_uV": 500,
+      "grid_mV": 10,
+      "minimum_strings_lower": 105,
+      "minimum_strings_proved": 105,
+      "minimum_strings_upper": 105,
+      "rate_C": "1"
+    },
+    {
+      "extra_halfwidth_uV": 1000,
+      "grid_mV": 10,
+      "minimum_strings_lower": 105,
+      "minimum_strings_proved": 105,
+      "minimum_strings_upper": 105,
+      "rate_C": "1"
+    },
+    {
+      "extra_halfwidth_uV": 2500,
+      "grid_mV": 10,
+      "minimum_strings_lower": 105,
+      "minimum_strings_proved": null,
+      "minimum_strings_upper": 106,
+      "rate_C": "1"
+    },
+    {
+      "extra_halfwidth_uV": 5000,
+      "grid_mV": 10,
+      "minimum_strings_lower": 105,
+      "minimum_strings_proved": null,
+      "minimum_strings_upper": 106,
+      "rate_C": "1"
+    },
+    {
+      "extra_halfwidth_uV": 0,
+      "grid_mV": 1,
+      "minimum_strings_lower": 55,
+      "minimum_strings_proved": 55,
+      "minimum_strings_upper": 55,
+      "rate_C": "2"
+    },
+    {
+      "extra_halfwidth_uV": 500,
+      "grid_mV": 1,
+      "minimum_strings_lower": 55,
+      "minimum_strings_proved": 55,
+      "minimum_strings_upper": 55,
+      "rate_C": "2"
+    },
+    {
+      "extra_halfwidth_uV": 1000,
+      "grid_mV": 1,
+      "minimum_strings_lower": 55,
+      "minimum_strings_proved": null,
+      "minimum_strings_upper": 56,
+      "rate_C": "2"
+    },
+    {
+      "extra_halfwidth_uV": 2500,
+      "grid_mV": 1,
+      "minimum_strings_lower": 55,
+      "minimum_strings_proved": null,
+      "minimum_strings_upper": 56,
+      "rate_C": "2"
+    },
+    {
+      "extra_halfwidth_uV": 5000,
+      "grid_mV": 1,
+      "minimum_strings_lower": 55,
+      "minimum_strings_proved": null,
+      "minimum_strings_upper": 56,
+      "rate_C": "2"
+    },
+    {
+      "extra_halfwidth_uV": 0,
+      "grid_mV": 5,
+      "minimum_strings_lower": 55,
+      "minimum_strings_proved": 55,
+      "minimum_strings_upper": 55,
+      "rate_C": "2"
+    },
+    {
+      "extra_halfwidth_uV": 500,
+      "grid_mV": 5,
+      "minimum_strings_lower": 55,
+      "minimum_strings_proved": null,
+      "minimum_strings_upper": 56,
+      "rate_C": "2"
+    },
+    {
+      "extra_halfwidth_uV": 1000,
+      "grid_mV": 5,
+      "minimum_strings_lower": 55,
+      "minimum_strings_proved": null,
+      "minimum_strings_upper": 56,
+      "rate_C": "2"
+    },
+    {
+      "extra_halfwidth_uV": 2500,
+      "grid_mV": 5,
+      "minimum_strings_lower": 55,
+      "minimum_strings_proved": null,
+      "minimum_strings_upper": 56,
+      "rate_C": "2"
+    },
+    {
+      "extra_halfwidth_uV": 5000,
+      "grid_mV": 5,
+      "minimum_strings_lower": 55,
+      "minimum_strings_proved": null,
+      "minimum_strings_upper": 56,
+      "rate_C": "2"
+    },
+    {
+      "extra_halfwidth_uV": 0,
+      "grid_mV": 10,
+      "minimum_strings_lower": 55,
+      "minimum_strings_proved": 55,
+      "minimum_strings_upper": 55,
+      "rate_C": "2"
+    },
+    {
+      "extra_halfwidth_uV": 500,
+      "grid_mV": 10,
+      "minimum_strings_lower": 55,
+      "minimum_strings_proved": null,
+      "minimum_strings_upper": 56,
+      "rate_C": "2"
+    },
+    {
+      "extra_halfwidth_uV": 1000,
+      "grid_mV": 10,
+      "minimum_strings_lower": 55,
+      "minimum_strings_proved": null,
+      "minimum_strings_upper": 56,
+      "rate_C": "2"
+    },
+    {
+      "extra_halfwidth_uV": 2500,
+      "grid_mV": 10,
+      "minimum_strings_lower": 55,
+      "minimum_strings_proved": null,
+      "minimum_strings_upper": 56,
+      "rate_C": "2"
+    },
+    {
+      "extra_halfwidth_uV": 5000,
+      "grid_mV": 10,
+      "minimum_strings_lower": 56,
+      "minimum_strings_proved": 56,
+      "minimum_strings_upper": 56,
+      "rate_C": "2"
+    }
+  ],
+  "dispatch_capacity_Wh": [
+    "450299911342271326589/8938080000000000000",
+    "821159999/15000000"
+  ],
+  "freeze_sha256": "23aa7ca0876825dfd10f36e81faacf3caafa6de1516262040cea915bc419fdba",
+  "rows": [
+    {
+      "extra_halfwidth_uV": 0,
+      "grid_mV": 1,
+      "maximum_robust_AC_stock_Wh": [
+        "60344354889/1000000000",
+        "120688709967/2000000000"
+      ],
+      "programmed_cutoff_uV": 3701000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 105,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 500,
+      "grid_mV": 1,
+      "maximum_robust_AC_stock_Wh": [
+        "5956186257/100000000",
+        "119123725329/2000000000"
+      ],
+      "programmed_cutoff_uV": 3702000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 105,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 1000,
+      "grid_mV": 1,
+      "maximum_robust_AC_stock_Wh": [
+        "59407177977/1000000000",
+        "118814356143/2000000000"
+      ],
+      "programmed_cutoff_uV": 3702000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 105,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 2500,
+      "grid_mV": 1,
+      "maximum_robust_AC_stock_Wh": [
+        "114596360361/2000000000",
+        "2291927211/40000000"
+      ],
+      "programmed_cutoff_uV": 3704000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 105,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 5000,
+      "grid_mV": 1,
+      "maximum_robust_AC_stock_Wh": [
+        "109945405647/2000000000",
+        "27486351459/500000000"
+      ],
+      "programmed_cutoff_uV": 3706000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 105,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 0,
+      "grid_mV": 5,
+      "maximum_robust_AC_stock_Wh": [
+        "11674552491/200000000",
+        "116745525099/2000000000"
+      ],
+      "programmed_cutoff_uV": 3705000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 105,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 500,
+      "grid_mV": 5,
+      "maximum_robust_AC_stock_Wh": [
+        "5790604491/100000000",
+        "115812090009/2000000000"
+      ],
+      "programmed_cutoff_uV": 3705000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 105,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 1000,
+      "grid_mV": 5,
+      "maximum_robust_AC_stock_Wh": [
+        "28900190529/500000000",
+        "23120152461/400000000"
+      ],
+      "programmed_cutoff_uV": 3705000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 105,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 2500,
+      "grid_mV": 5,
+      "maximum_robust_AC_stock_Wh": [
+        "113808194451/2000000000",
+        "1422602433/25000000"
+      ],
+      "programmed_cutoff_uV": 3705000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 105,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 5000,
+      "grid_mV": 5,
+      "maximum_robust_AC_stock_Wh": [
+        "26505753309/500000000",
+        "4240920537/80000000"
+      ],
+      "programmed_cutoff_uV": 3710000,
+      "rate_C": "1",
+      "status": "dispatch_open",
+      "strings": 105,
+      "witness_stock_saving_required_Wh": [
+        "415798373/240000000",
+        "2598739973/1500000000"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 0,
+      "grid_mV": 10,
+      "maximum_robust_AC_stock_Wh": [
+        "110807633097/2000000000",
+        "55403816643/1000000000"
+      ],
+      "programmed_cutoff_uV": 3710000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 105,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 500,
+      "grid_mV": 10,
+      "maximum_robust_AC_stock_Wh": [
+        "110494029177/2000000000",
+        "55247014683/1000000000"
+      ],
+      "programmed_cutoff_uV": 3710000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 105,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 1000,
+      "grid_mV": 10,
+      "maximum_robust_AC_stock_Wh": [
+        "109945405647/2000000000",
+        "27486351459/500000000"
+      ],
+      "programmed_cutoff_uV": 3710000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 105,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 2500,
+      "grid_mV": 10,
+      "maximum_robust_AC_stock_Wh": [
+        "108604671021/2000000000",
+        "10860467121/200000000"
+      ],
+      "programmed_cutoff_uV": 3710000,
+      "rate_C": "1",
+      "status": "dispatch_open",
+      "strings": 105,
+      "witness_stock_saving_required_Wh": [
+        "264998597/600000000",
+        "2649986537/6000000000"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 5000,
+      "grid_mV": 10,
+      "maximum_robust_AC_stock_Wh": [
+        "26505753309/500000000",
+        "4240920537/80000000"
+      ],
+      "programmed_cutoff_uV": 3710000,
+      "rate_C": "1",
+      "status": "dispatch_open",
+      "strings": 105,
+      "witness_stock_saving_required_Wh": [
+        "415798373/240000000",
+        "2598739973/1500000000"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 0,
+      "grid_mV": 1,
+      "maximum_robust_AC_stock_Wh": [
+        "644626863/8000000",
+        "100722947463/1250000000"
+      ],
+      "programmed_cutoff_uV": 3667000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 106,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 500,
+      "grid_mV": 1,
+      "maximum_robust_AC_stock_Wh": [
+        "100262589039/1250000000",
+        "401050356633/5000000000"
+      ],
+      "programmed_cutoff_uV": 3667000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 106,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 1000,
+      "grid_mV": 1,
+      "maximum_robust_AC_stock_Wh": [
+        "396139856283/5000000000",
+        "9903496419/125000000"
+      ],
+      "programmed_cutoff_uV": 3668000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 106,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 2500,
+      "grid_mV": 1,
+      "maximum_robust_AC_stock_Wh": [
+        "38862056709/500000000",
+        "388620567567/5000000000"
+      ],
+      "programmed_cutoff_uV": 3669000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 106,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 5000,
+      "grid_mV": 1,
+      "maximum_robust_AC_stock_Wh": [
+        "74625629697/1000000000",
+        "186564074481/2500000000"
+      ],
+      "programmed_cutoff_uV": 3672000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 106,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 0,
+      "grid_mV": 5,
+      "maximum_robust_AC_stock_Wh": [
+        "196615922193/2500000000",
+        "393231844863/5000000000"
+      ],
+      "programmed_cutoff_uV": 3670000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 106,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 500,
+      "grid_mV": 5,
+      "maximum_robust_AC_stock_Wh": [
+        "391715422749/5000000000",
+        "195857711613/2500000000"
+      ],
+      "programmed_cutoff_uV": 3670000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 106,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 1000,
+      "grid_mV": 5,
+      "maximum_robust_AC_stock_Wh": [
+        "39029814747/500000000",
+        "390298147947/5000000000"
+      ],
+      "programmed_cutoff_uV": 3670000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 106,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 2500,
+      "grid_mV": 5,
+      "maximum_robust_AC_stock_Wh": [
+        "192740550957/2500000000",
+        "385481102391/5000000000"
+      ],
+      "programmed_cutoff_uV": 3670000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 106,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 5000,
+      "grid_mV": 5,
+      "maximum_robust_AC_stock_Wh": [
+        "91123610571/1250000000",
+        "364494442761/5000000000"
+      ],
+      "programmed_cutoff_uV": 3675000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 106,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 0,
+      "grid_mV": 10,
+      "maximum_robust_AC_stock_Wh": [
+        "196615922193/2500000000",
+        "393231844863/5000000000"
+      ],
+      "programmed_cutoff_uV": 3670000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 106,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 500,
+      "grid_mV": 10,
+      "maximum_robust_AC_stock_Wh": [
+        "391715422749/5000000000",
+        "195857711613/2500000000"
+      ],
+      "programmed_cutoff_uV": 3670000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 106,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 1000,
+      "grid_mV": 10,
+      "maximum_robust_AC_stock_Wh": [
+        "39029814747/500000000",
+        "390298147947/5000000000"
+      ],
+      "programmed_cutoff_uV": 3670000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 106,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 2500,
+      "grid_mV": 10,
+      "maximum_robust_AC_stock_Wh": [
+        "192740550957/2500000000",
+        "385481102391/5000000000"
+      ],
+      "programmed_cutoff_uV": 3670000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 106,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 5000,
+      "grid_mV": 10,
+      "maximum_robust_AC_stock_Wh": [
+        "349809763077/5000000000",
+        "174904881777/2500000000"
+      ],
+      "programmed_cutoff_uV": 3680000,
+      "rate_C": "1",
+      "status": "witnessed",
+      "strings": 106,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 0,
+      "grid_mV": 1,
+      "maximum_robust_AC_stock_Wh": [
+        "5506226847/100000000",
+        "110124537039/2000000000"
+      ],
+      "programmed_cutoff_uV": 3509000,
+      "rate_C": "2",
+      "status": "witnessed",
+      "strings": 55,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 500,
+      "grid_mV": 1,
+      "maximum_robust_AC_stock_Wh": [
+        "109877576391/2000000000",
+        "10987757649/200000000"
+      ],
+      "programmed_cutoff_uV": 3509000,
+      "rate_C": "2",
+      "status": "witnessed",
+      "strings": 55,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 1000,
+      "grid_mV": 1,
+      "maximum_robust_AC_stock_Wh": [
+        "108624311829/2000000000",
+        "13578038991/250000000"
+      ],
+      "programmed_cutoff_uV": 3510000,
+      "rate_C": "2",
+      "status": "dispatch_open",
+      "strings": 55,
+      "witness_stock_saving_required_Wh": [
+        "323882977/750000000",
+        "2591064113/6000000000"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 2500,
+      "grid_mV": 1,
+      "maximum_robust_AC_stock_Wh": [
+        "107005188411/2000000000",
+        "10700518851/200000000"
+      ],
+      "programmed_cutoff_uV": 3511000,
+      "rate_C": "2",
+      "status": "dispatch_open",
+      "strings": 55,
+      "witness_stock_saving_required_Wh": [
+        "744843407/600000000",
+        "7448434367/6000000000"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 5000,
+      "grid_mV": 1,
+      "maximum_robust_AC_stock_Wh": [
+        "12941069229/250000000",
+        "103528553931/2000000000"
+      ],
+      "programmed_cutoff_uV": 3514000,
+      "rate_C": "2",
+      "status": "dispatch_open",
+      "strings": 55,
+      "witness_stock_saving_required_Wh": [
+        "17878337807/6000000000",
+        "2234792263/750000000"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 0,
+      "grid_mV": 5,
+      "maximum_robust_AC_stock_Wh": [
+        "109488358089/2000000000",
+        "27372089547/500000000"
+      ],
+      "programmed_cutoff_uV": 3510000,
+      "rate_C": "2",
+      "status": "witnessed",
+      "strings": 55,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 500,
+      "grid_mV": 5,
+      "maximum_robust_AC_stock_Wh": [
+        "13646221083/250000000",
+        "109169768763/2000000000"
+      ],
+      "programmed_cutoff_uV": 3510000,
+      "rate_C": "2",
+      "status": "dispatch_open",
+      "strings": 55,
+      "witness_stock_saving_required_Wh": [
+        "954693311/6000000000",
+        "119336701/750000000"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 1000,
+      "grid_mV": 5,
+      "maximum_robust_AC_stock_Wh": [
+        "108624311829/2000000000",
+        "13578038991/250000000"
+      ],
+      "programmed_cutoff_uV": 3510000,
+      "rate_C": "2",
+      "status": "dispatch_open",
+      "strings": 55,
+      "witness_stock_saving_required_Wh": [
+        "323882977/750000000",
+        "2591064113/6000000000"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 2500,
+      "grid_mV": 5,
+      "maximum_robust_AC_stock_Wh": [
+        "104375258559/2000000000",
+        "52187629329/1000000000"
+      ],
+      "programmed_cutoff_uV": 3515000,
+      "rate_C": "2",
+      "status": "dispatch_open",
+      "strings": 55,
+      "witness_stock_saving_required_Wh": [
+        "7669111813/3000000000",
+        "15338223923/6000000000"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 5000,
+      "grid_mV": 5,
+      "maximum_robust_AC_stock_Wh": [
+        "102984217677/2000000000",
+        "6436513611/125000000"
+      ],
+      "programmed_cutoff_uV": 3515000,
+      "rate_C": "2",
+      "status": "dispatch_open",
+      "strings": 55,
+      "witness_stock_saving_required_Wh": [
+        "609729571/187500000",
+        "19511346569/6000000000"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 0,
+      "grid_mV": 10,
+      "maximum_robust_AC_stock_Wh": [
+        "109488358089/2000000000",
+        "27372089547/500000000"
+      ],
+      "programmed_cutoff_uV": 3510000,
+      "rate_C": "2",
+      "status": "witnessed",
+      "strings": 55,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 500,
+      "grid_mV": 10,
+      "maximum_robust_AC_stock_Wh": [
+        "13646221083/250000000",
+        "109169768763/2000000000"
+      ],
+      "programmed_cutoff_uV": 3510000,
+      "rate_C": "2",
+      "status": "dispatch_open",
+      "strings": 55,
+      "witness_stock_saving_required_Wh": [
+        "954693311/6000000000",
+        "119336701/750000000"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 1000,
+      "grid_mV": 10,
+      "maximum_robust_AC_stock_Wh": [
+        "108624311829/2000000000",
+        "13578038991/250000000"
+      ],
+      "programmed_cutoff_uV": 3510000,
+      "rate_C": "2",
+      "status": "dispatch_open",
+      "strings": 55,
+      "witness_stock_saving_required_Wh": [
+        "323882977/750000000",
+        "2591064113/6000000000"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 2500,
+      "grid_mV": 10,
+      "maximum_robust_AC_stock_Wh": [
+        "101397920481/2000000000",
+        "5069896029/100000000"
+      ],
+      "programmed_cutoff_uV": 3520000,
+      "rate_C": "2",
+      "status": "dispatch_open",
+      "strings": 55,
+      "witness_stock_saving_required_Wh": [
+        "1213511893/300000000",
+        "24270238157/6000000000"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 5000,
+      "grid_mV": 10,
+      "maximum_robust_AC_stock_Wh": [
+        "78249303/1562500",
+        "100159107939/2000000000"
+      ],
+      "programmed_cutoff_uV": 3520000,
+      "rate_C": "2",
+      "status": "excluded",
+      "strings": 55,
+      "witness_stock_saving_required_Wh": [
+        "27986675783/6000000000",
+        "349833451/75000000"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 0,
+      "grid_mV": 1,
+      "maximum_robust_AC_stock_Wh": [
+        "19592895609/250000000",
+        "24491119527/312500000"
+      ],
+      "programmed_cutoff_uV": 3446000,
+      "rate_C": "2",
+      "status": "witnessed",
+      "strings": 56,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 500,
+      "grid_mV": 1,
+      "maximum_robust_AC_stock_Wh": [
+        "48778247511/625000000",
+        "19511299017/250000000"
+      ],
+      "programmed_cutoff_uV": 3447000,
+      "rate_C": "2",
+      "status": "witnessed",
+      "strings": 56,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 1000,
+      "grid_mV": 1,
+      "maximum_robust_AC_stock_Wh": [
+        "19475986383/250000000",
+        "48689965989/625000000"
+      ],
+      "programmed_cutoff_uV": 3447000,
+      "rate_C": "2",
+      "status": "witnessed",
+      "strings": 56,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 2500,
+      "grid_mV": 1,
+      "maximum_robust_AC_stock_Wh": [
+        "959917581/12500000",
+        "95991758163/1250000000"
+      ],
+      "programmed_cutoff_uV": 3449000,
+      "rate_C": "2",
+      "status": "witnessed",
+      "strings": 56,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 5000,
+      "grid_mV": 1,
+      "maximum_robust_AC_stock_Wh": [
+        "23615748387/312500000",
+        "94462993611/1250000000"
+      ],
+      "programmed_cutoff_uV": 3451000,
+      "rate_C": "2",
+      "status": "witnessed",
+      "strings": 56,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 0,
+      "grid_mV": 5,
+      "maximum_robust_AC_stock_Wh": [
+        "96572289051/1250000000",
+        "48286144557/625000000"
+      ],
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2",
+      "status": "witnessed",
+      "strings": 56,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 500,
+      "grid_mV": 5,
+      "maximum_robust_AC_stock_Wh": [
+        "48214987569/625000000",
+        "96429975201/1250000000"
+      ],
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2",
+      "status": "witnessed",
+      "strings": 56,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 1000,
+      "grid_mV": 5,
+      "maximum_robust_AC_stock_Wh": [
+        "48142291743/625000000",
+        "96284583549/1250000000"
+      ],
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2",
+      "status": "witnessed",
+      "strings": 56,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 2500,
+      "grid_mV": 5,
+      "maximum_robust_AC_stock_Wh": [
+        "19138375431/250000000",
+        "47845938609/625000000"
+      ],
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2",
+      "status": "witnessed",
+      "strings": 56,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 5000,
+      "grid_mV": 5,
+      "maximum_robust_AC_stock_Wh": [
+        "46542985083/625000000",
+        "93085970229/1250000000"
+      ],
+      "programmed_cutoff_uV": 3455000,
+      "rate_C": "2",
+      "status": "witnessed",
+      "strings": 56,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 0,
+      "grid_mV": 10,
+      "maximum_robust_AC_stock_Wh": [
+        "96572289051/1250000000",
+        "48286144557/625000000"
+      ],
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2",
+      "status": "witnessed",
+      "strings": 56,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 500,
+      "grid_mV": 10,
+      "maximum_robust_AC_stock_Wh": [
+        "48214987569/625000000",
+        "96429975201/1250000000"
+      ],
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2",
+      "status": "witnessed",
+      "strings": 56,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 1000,
+      "grid_mV": 10,
+      "maximum_robust_AC_stock_Wh": [
+        "48142291743/625000000",
+        "96284583549/1250000000"
+      ],
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2",
+      "status": "witnessed",
+      "strings": 56,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 2500,
+      "grid_mV": 10,
+      "maximum_robust_AC_stock_Wh": [
+        "19138375431/250000000",
+        "47845938609/625000000"
+      ],
+      "programmed_cutoff_uV": 3450000,
+      "rate_C": "2",
+      "status": "witnessed",
+      "strings": 56,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "extra_halfwidth_uV": 5000,
+      "grid_mV": 10,
+      "maximum_robust_AC_stock_Wh": [
+        "22870692621/312500000",
+        "91482770547/1250000000"
+      ],
+      "programmed_cutoff_uV": 3460000,
+      "rate_C": "2",
+      "status": "witnessed",
+      "strings": 56,
+      "witness_stock_saving_required_Wh": [
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "source_cases": 60,
+  "status": "PASS",
+  "statuses": {
+    "dispatch_open": 13,
+    "excluded": 1,
+    "witnessed": 46
+  },
+  "study": "en03/solar-hakadi-grid-stock/1.0.0"
+}

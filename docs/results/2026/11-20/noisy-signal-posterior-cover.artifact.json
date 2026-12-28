@@ -1,0 +1,38 @@
+{
+  "artifact_id": "EN-03:noisy-signal:1.0.1:posterior-cover",
+  "artifact_type": "ConditionalImperfectSignalEvidence",
+  "evidence_class": "derived",
+  "limitations": [
+    "Known two-future composed synthetic support,authored probabilities and signal likelihoods;zero new measurements or empirical forecast calibration.",
+    "Global energy optimality is conditional on the finite admitted thermal graph and the declared exact rounded battery coefficients,not a continuous physical plant.",
+    "Hard service is required in every positive-probability branch;no chance-constraint relaxation,hidden warm marginal failure or zero-mass service obligation.",
+    "The literal perfect-signal endpoint changes support and is evaluated separately from the full-support limit.",
+    "All older suffix,mean and infeasibility proofs are reused bound evidence,not new confirmation or held-out data.",
+    "No actuator,native/EN05new admission,physical validation,installation,publication or recovered-laptop merge;source export/fresh installation remain storage-gated."
+  ],
+  "payload_path": "docs/results/2026/11-20/noisy-signal-cover.csv",
+  "payload_schema": "en03/noisy-signal/posterior-cover/1.0.1",
+  "payload_sha256": "cfe3dbf99c5cb970e0e54e7cc4649e129a04d9f3d6d21383feaa1bb2b27b545b",
+  "producer_version": "sha256:de4ad9886e965d22b28ba9433b13a5b5c4ddfbf8de08afd89005d8603bd10998",
+  "project_id": "EN-03",
+  "provenance": {
+    "created_at": "2026-11-20T18:52:19.046927+00:00",
+    "parent_artifact_ids": [
+      "EN-03:shared-prefix-dispatch:1.0.0:study"
+    ],
+    "producer_revision": "sha256:de4ad9886e965d22b28ba9433b13a5b5c4ddfbf8de08afd89005d8603bd10998",
+    "source_refs": [
+      "successors/noisy-signal-v1/reference.md",
+      "successors/noisy-signal-v1/resource-v1.0.1/deviation.md",
+      "successors/shared-prefix-dispatch-v1/reference.md"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy": "kWh",
+    "power": "kW",
+    "probability": "1",
+    "temperature": "degC",
+    "time": "hour"
+  }
+}

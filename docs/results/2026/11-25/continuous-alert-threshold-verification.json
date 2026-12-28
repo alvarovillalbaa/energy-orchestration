@@ -1,0 +1,52 @@
+{
+  "counts": {
+    "conditional_solves": 2,
+    "exact_threshold_hours": 24,
+    "hours_without_alert_value": 1,
+    "positive_anchor_hours": 24,
+    "report_hours": 25
+  },
+  "files_sha256": {
+    "energy-orchestration/docs/results/2026/11-25/continuous-alert-threshold-development-retry.json": "3bc719809e0d378bc4bb3e52f2faed440593e1bbf2f9eaa160c7810f1fa9b6f0",
+    "energy-orchestration/docs/results/2026/11-25/continuous-alert-threshold-development.json": "60f8bfe8b7e79347aa366df79abd3e76e3658f0f9eb81d623dc0c1519f3036b2",
+    "energy-orchestration/docs/results/2026/11-25/continuous-alert-threshold-findings.md": "1daab045479e1994eb16dbf6a6b829dd43a8dd05972d6f09d4e1bf2685783d60",
+    "energy-orchestration/docs/results/2026/11-25/continuous-alert-threshold-first-retry.json": "fe5d545ddfaa952622e2abfc06846fe521614f863cb3aa8725228758da269868",
+    "energy-orchestration/docs/results/2026/11-25/continuous-alert-threshold-first.json": "20f0593e2702bb973e96b23a37eeb927298e9b9330e7e18b42fe5d2437e601e4",
+    "energy-orchestration/docs/results/2026/11-25/continuous-alert-threshold-native.json": "d6764163b6c5b373f3b26002a8d0031b9e6d49b334cfd486455b90c13ef15892",
+    "energy-orchestration/docs/results/2026/11-25/continuous-alert-threshold-python311.json": "1795bb7559c21deeaf2203757b27940a73fc8b80eccf940dd0b50dc5bc655022",
+    "energy-orchestration/docs/results/2026/11-25/continuous-alert-threshold-python312.json": "bc489a0939054591a550904016627f6b02990db45c60be33c2c80129e759f60e",
+    "energy-orchestration/docs/results/2026/11-25/continuous-alert-threshold-workspace.json": "ebf86faf278fcbcd3184fc5ede74d0488ca4c3d4464ed97f541922661de7914d",
+    "energy-orchestration/successors/continuous-alert-threshold-v1.0.1/README.md": "e8c8a51af1a4b080c3a1f1a808ba9325be20318a79132c3dbd158a7fcc343a02",
+    "energy-orchestration/successors/continuous-alert-threshold-v1.0.1/conditional.py": "56509518e1d1fb659b3be87b35c68aa37e2dc2cad7fc4a42862c240ebc8091eb",
+    "energy-orchestration/successors/continuous-alert-threshold-v1.0.1/freeze.json": "29ba9d5254a7eac3866f8d45c2aea426bd017bd09e4e92f0413d0e7c5007d9b8",
+    "energy-orchestration/successors/continuous-alert-threshold-v1.0.1/gain_bound.py": "8b720c32679f685c76ca37a2071bdb94837e1e36e2f5bdeacb2c3038a8d604a5",
+    "energy-orchestration/successors/continuous-alert-threshold-v1.0.1/protocol.json": "069f4b06051f700c6452b0853d5795bc0d69645d95b6a744e159b27c0d83b1ba",
+    "energy-orchestration/successors/continuous-alert-threshold-v1.0.1/results/audit.json": "c064ab052b3783180b809a1f77e95dd0461eb1a6e47efdabd8de2e2db7b40cc1",
+    "energy-orchestration/successors/continuous-alert-threshold-v1.0.1/results/first-attempt.json": "5d4f5d349979166a436e49157bf45834da18368b80f10d9e8f265095b075c565",
+    "energy-orchestration/successors/continuous-alert-threshold-v1.0.1/results/study.json": "36653d6f153d42d58484e4f6539a50225c8c42237d2bc8a692252007f76a6f49",
+    "energy-orchestration/successors/continuous-alert-threshold-v1.0.1/run.py": "543e18b4a0c3931888e4321d76b618b4c50c72c17122c70f5793590331131136",
+    "energy-orchestration/successors/continuous-alert-threshold-v1.0.1/tests/test_threshold.py": "4bc939dcdb6a92e457d528a410d77b404b2d597b433aa6eeebee5dce07fd2f34",
+    "energy-orchestration/successors/continuous-alert-threshold-v1.0.1/threshold_source.py": "1a6f6ccf9bc17d6a3caffb084ef3f5e8199fe626e54ae95d797eb21ce08dc0d9",
+    "energy-orchestration/successors/continuous-alert-threshold-v1/README.md": "e8c8a51af1a4b080c3a1f1a808ba9325be20318a79132c3dbd158a7fcc343a02",
+    "energy-orchestration/successors/continuous-alert-threshold-v1/conditional.py": "61113960df0918d7e41868bdf0a9e0352cf6b100732f7f0c30383998f39ab08c",
+    "energy-orchestration/successors/continuous-alert-threshold-v1/freeze.json": "950c3102a782e7442f26d253c25786bf6ab51137bee9fab1128234aa68ec6422",
+    "energy-orchestration/successors/continuous-alert-threshold-v1/gain_bound.py": "8b720c32679f685c76ca37a2071bdb94837e1e36e2f5bdeacb2c3038a8d604a5",
+    "energy-orchestration/successors/continuous-alert-threshold-v1/protocol.json": "85950c53f8c0558a7312b1c7f77ca35977e5bdee4fd62b9d2ad6ea3282e28750",
+    "energy-orchestration/successors/continuous-alert-threshold-v1/results/first-attempt.json": "f1acd6096a765cbeaa98d49d6ae292b98a8660d85cdddaa6edb49be3d2ad8337",
+    "energy-orchestration/successors/continuous-alert-threshold-v1/run.py": "543e18b4a0c3931888e4321d76b618b4c50c72c17122c70f5793590331131136",
+    "energy-orchestration/successors/continuous-alert-threshold-v1/tests/test_threshold.py": "6242fcf3098e0ab9e7c03cc007f77a42da8f5d525dce6ed09b475e4386782c3d",
+    "energy-orchestration/successors/continuous-alert-threshold-v1/threshold_source.py": "1a6f6ccf9bc17d6a3caffb084ef3f5e8199fe626e54ae95d797eb21ce08dc0d9"
+  },
+  "freeze_sha256": "29ba9d5254a7eac3866f8d45c2aea426bd017bd09e4e92f0413d0e7c5007d9b8",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "operating_dispatch_qualified": false,
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 1589,
+  "scientific_sha256": {
+    "audit": "c064ab052b3783180b809a1f77e95dd0461eb1a6e47efdabd8de2e2db7b40cc1",
+    "study": "36653d6f153d42d58484e4f6539a50225c8c42237d2bc8a692252007f76a6f49"
+  },
+  "status": "PASS"
+}

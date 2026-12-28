@@ -1,0 +1,11 @@
+{
+  "study": "en03/thermal-pv-total-import/1.0.0",
+  "parent_receipt_sha256": "f058614d212010a633fff98895ce4821762be8d99d460627c39622f02c8d34c1",
+  "site_paths": 675,
+  "clock_seconds": 10,
+  "caps": ["assisted_minimum", "midpoint", "surplus_minimum"],
+  "objective": "Minimize the total AC energy imported from the grid over the complete two-day path at each of the same three path-specific caps. Allow the battery to displace direct grid service while preserving the original charging and discharging limits, 90 percent efficiency each way, no exports, no unmet load, and the original opening inventory and terminal floor.",
+  "comparison": "Pair every optimum with the pinned grid-first witness at the same cap, then compare the cap changes across the three minima. Report the separately achieved AC flows into the load and battery plus renewable curtailment and ending stock. Beneficial shifts do not change the tariff, generation trace, or opening inventory.",
+  "verification": "Use exact stored-energy integers for the backward value and forward physical witness. Independently reconstruct the backward marginal value at capacity from literal producer slots. Exhaustively enumerate small dispatches, including times when cycling is permitted mathematically but dominated, and retain all source roles.",
+  "scope": "Retrospective perfect-foresight bound with measured solar projection and authored wind, thermal paths and other site loads. No claim about field operation, prospectively available decisions or tariff savings."
+}

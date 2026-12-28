@@ -1,0 +1,67 @@
+{
+  "cells_per_series_string": 2,
+  "charge_AC_W": "809290368017/798000000",
+  "charge_efficiency": "9/10",
+  "derivation": "At the fixed pack-terminal power requirement, removing parallel strings increases the required power per string. Each exclusion therefore applies to all smaller counts at the same cap.",
+  "discharge_rate_C": 2,
+  "kind": "necessary_count_comparison",
+  "pack_terminal_requirement_W": "2427871104051/2660000000",
+  "quarter_ms": 2500,
+  "rows": [
+    {
+      "discharge_settings_for_2C": 15,
+      "newly_excluded_strings": [
+        83,
+        84
+      ],
+      "per_cell_cap_V": "4.0227",
+      "previous_lower_strings": 83,
+      "quarter_exact_lower_strings": 85,
+      "quarter_exact_sufficient_strings": null
+    },
+    {
+      "discharge_settings_for_2C": 15,
+      "newly_excluded_strings": [
+        82,
+        83
+      ],
+      "per_cell_cap_V": "4.0650",
+      "previous_lower_strings": 82,
+      "quarter_exact_lower_strings": 84,
+      "quarter_exact_sufficient_strings": null
+    },
+    {
+      "discharge_settings_for_2C": 15,
+      "newly_excluded_strings": [
+        82,
+        83
+      ],
+      "per_cell_cap_V": "4.0704",
+      "previous_lower_strings": 82,
+      "quarter_exact_lower_strings": 84,
+      "quarter_exact_sufficient_strings": null
+    },
+    {
+      "discharge_settings_for_2C": 15,
+      "newly_excluded_strings": [
+        81,
+        82
+      ],
+      "per_cell_cap_V": "4.1000",
+      "previous_lower_strings": 81,
+      "quarter_exact_lower_strings": 83,
+      "quarter_exact_sufficient_strings": null
+    }
+  ],
+  "source_sha256_from_workspace": {
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-bidirectional-verification.json": "047c1df71d570569391932317a48b0fd3b16f5bc20056fb71871c40f2a3cd710",
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-quarter-window-sizing.json": "696077e1ea94d39f2f8b2ca5de90fa1aed33b4a1873cbed9722edb78dc1a8041",
+    "energy-orchestration/successors/solar-hakadi-bidirectional-v1/results/study.json": "a5c21f45f1bfb2d55c8390b3fd045b633bb790b22afa380c557e71a708d003a9",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-quarter-exact-verification.json": "e6846324e674316e2474067d3a996b49e6806dd617493d5e628582726eb3d5df",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-quarter-window-verification.json": "0ac28a19a01f8da5004f558e0f829e6293719073b9826dd231a8fa7664656293",
+    "storage-density/successors/hakadi-charge-quarter-exact-v1/freeze.json": "98253038ac52a7548b9a87cc7138273e0936cfaaf7f019f125ed78eeb327eec4",
+    "storage-density/successors/hakadi-charge-quarter-exact-v1/results/study.json": "39ec08698005908608b353baf21bc7fdf898c8598ed68551e31813889c398c52",
+    "storage-density/successors/hakadi-charge-quarter-window-v1/results/study.json": "065173fd09f6f04a48fffd34ba51a78356792c2df479f8fd6c39465d4d3f7fa6"
+  },
+  "status": "PASS"
+}

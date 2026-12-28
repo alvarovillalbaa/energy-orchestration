@@ -1,0 +1,7 @@
+{
+  "correction": "Re-read unchanged registry and apply evidence hunk before next_gap hunk",
+  "first_attempt": "apply_patch rejected a navigation-only patch because its two hunks were ordered backward in the file",
+  "first_error": "Failed to find expected lines: continuous-import-optimum-verification.json",
+  "scientific_code_or_payload_changed": false,
+  "status": "CORRECTED"
+}

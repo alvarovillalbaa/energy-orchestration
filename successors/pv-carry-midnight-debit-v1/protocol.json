@@ -1,0 +1,14 @@
+{
+  "version": "en03/pv-carry-midnight-debit/1.0.0",
+  "dataset_doi": "10.48726/6hayh-x0h25",
+  "parent_receipt_sha256": "f94d7f8491eddd1bbf3f87c8c769824fa21ce6c0e9034a38030bea783c5091dd",
+  "question": "How much fixed midnight energy debit can the inherited carry policies tolerate, and what uniform service reduction is required when the debit is larger?",
+  "cohort": "Use all 56 days, four chronological runs, both fixed converter gates and both exact summary arms from the carry study. Retain the parent's daily target schedule and all source exclusions.",
+  "debit_Wh": ["0", "0.1", "1", "5", "10"],
+  "model": "Subtract the declared absolute delivered-stock debit at each admitted midnight link. The debit must be paid in full. Apply no debit across excluded dates or after the last day of a finite replay. The any-order invariant guarantees the debit on every future link among fixed profile contracts, including repeated days.",
+  "frontier": "At each original target and each inherited zero-debit-optimal target, report the largest lattice debit sustainable in observed chronology and in any order. Record the critical pair and seam count or the binding recharge or handoff constraint. Keep a null feasible debit when even zero fails.",
+  "optimization": "At every registered debit minimize the same uniform integer basis-point reduction as the carry study. Verify the immediately smaller reduction when positive. Preserve parity at zero debit.",
+  "witnesses": "At each positive debit replay the measured PV paths with actual carrying stock. At 1 Wh also replay concentrated low-first and high-first blocks. Verify the full native stock ledger and every debit. Zero-debit ledger evidence is inherited.",
+  "primary": "Compare zero-debit headroom and additional service reductions at 1 and 5 Wh across summaries, gates and ordering assumptions.",
+  "limits": "A hypothetical fixed debit at modeled midnight, no inferred physical loss rate or field forecast. Unseen days, continuous standing loss, battery temperature and hardware validation remain open."
+}

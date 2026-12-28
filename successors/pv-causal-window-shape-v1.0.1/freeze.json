@@ -1,0 +1,10 @@
+{
+  "before_first_equal_window_comparison": true,
+  "files_sha256": {
+    "README.md": "5efe04ef6fb24b55b536666ad37807dfc64f736e433e1c7708bba43177f10248",
+    "protocol.json": "ec272e0e6bbdbfe5d909ab365eb0fa6509a54c574439b5ff0b54337d17065036",
+    "run.py": "70fde3fc368446f75cba8a25706357d4b3befafd47ba57f41e3a3ccbeeeeea47",
+    "tests/test_score.py": "6590a6fec74886d0cc3c49f927e5123d7552597d8caaaee7bd207f817c79c2df"
+  },
+  "version": "en03/pv-causal-window-shape/1.0.1"
+}

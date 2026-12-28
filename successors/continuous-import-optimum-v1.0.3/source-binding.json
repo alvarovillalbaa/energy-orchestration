@@ -1,0 +1,12 @@
+{
+  "version": "en03/continuous-import-optimum/1.0.3",
+  "source_version": "en03/continuous-import-optimum/1.0.1",
+  "source_freeze_path": "successors/continuous-import-optimum-v1.0.1/freeze.json",
+  "source_freeze_sha256": "d00a7cde67999cbcb38e5b02272f5c392e6cd846bed8d5414ec72ba7bfc28061",
+  "source_manifest_path": "successors/continuous-import-optimum-v1.0.1/results/manifest.json",
+  "source_manifest_sha256": "b943cc73e83cc797c1c3f7969e89c3e6249ccd7483d554aa6d36b76a007cc1d3",
+  "typed_audit_parent_freeze_path": "successors/continuous-import-optimum-v1.0.2/freeze.json",
+  "typed_audit_parent_freeze_sha256": "009024068b5734a55e8a7e6eafae78c35cbf180c6ecd8c357043497d9c7135e4",
+  "payload_policy": "Read all six immutable source payloads in place. This freeze additionally binds the first failures of all earlier versions.",
+  "new_conditions_or_confirmation": false
+}

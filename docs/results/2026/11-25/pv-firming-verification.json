@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "version": "en03/pv-firming/1.0.1",
+  "input_version": "en01/pv-firming-input/1.0.0",
+  "input_sha256": "f400acd62b74afeeb2b864c973a109495969b6075c04c22df30963d10f8463bb",
+  "freeze_sha256": "eb758e0d412c1e9cc271ab948209591e6b9ec6954044f5c0fa18683355c87457",
+  "first_attempt_sha256": "bb1d35fa77ac30c02c07a6d0b96bde677b71068a2201c7ef6f80935e22364c9e",
+  "study_sha256": "bc0e933c7435427a435b9e4909e8a69c8ede4f9ed4b6d3de81c96fbbf4561ea4",
+  "prior_encoding_failure_sha256": "9daa4a257a9dab0959a452807da4bcb65b0723d8d5cecb42cb55098f93b43477",
+  "scientific_checks": {
+    "source_links": 2163,
+    "source_runs": 144,
+    "scored_arm_run_cases": 1728,
+    "parent_lossless_knot_capacities_reproduced": 1728,
+    "independent_directional_power_pairs": 1728,
+    "independent_capture_and_spill_gate_pairs": 3456,
+    "independent_audit_sha256": "266f8122e8a5c6e554a6053863f9179228c4c200e2f9894f119e7677b5c3fa19",
+    "focused_checks": ["within-link extrema", "capped charge", "binding drawdown", "ramp envelopes", "exact large fractions", "input hash refusal"]
+  },
+  "byte_identical_capture_and_replay": ["Python 3.12 local", "Python 3.11 socket-and-DNS-denied export"],
+  "gitless_export": {"files": 7, "bytes": 5013782, "network_denial_checks": 2, "producer_code_required": false},
+  "native_checks": {
+    "unit_tests_passed": 13,
+    "main_study_replayed": {"runs": 270, "failed_runs": 0, "decisions": 25920},
+    "git_diff_check": "PASS"
+  },
+  "boundary": "Modeled exact continuous per-module DC delivery on frozen five-minute schedules. Measured ramp distributions, converter performance, overnight inventory and delivered AC output are separate questions."
+}

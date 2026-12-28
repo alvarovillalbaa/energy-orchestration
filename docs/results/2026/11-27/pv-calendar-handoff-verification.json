@@ -1,0 +1,73 @@
+{
+  "study": "en03/pv-calendar-handoff/1.0.1",
+  "status": "PASS",
+  "freeze_sha256": "52f206c1c676c91cf1dcd36880c16d0e27d7c1d222c55b29bcc724e4f4061837",
+  "source": {
+    "dataset": "https://data.taltech.ee/records/6hayh-x0h25",
+    "doi": "10.48726/6hayh-x0h25",
+    "producer_projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "parent_retention_receipt_sha256": "7577cfa9efc4ec354a38ab7d282c259c4296d857ef81dc9f62c2be9260fa3543",
+    "admitted_days": 56,
+    "excluded_days": 6,
+    "observed_runs": 4
+  },
+  "primary": {
+    "converter_W": 2100,
+    "deliverable_stock_Wh": 346.5,
+    "continuous_standby_W": 1,
+    "summary": "mean_and_extrema",
+    "calendar_radius_days": [0, 61],
+    "efficiencies": [0.87, 0.88, 0.90, 0.95],
+    "retention_at_90_percent_conversion": {
+      "observed": "5001886125/14342723194",
+      "radii_0_through_8": "921253090/1759368863",
+      "unrestricted": "4718355792/7171361597",
+      "first_radius_attaining_unrestricted_days": 47
+    },
+    "first_unit_retention_exclusion_radius_at_88_percent_conversion_days": 38,
+    "failure_path_at_88_percent_conversion": ["2023-07-12", "2023-08-19", "2023-08-28"],
+    "negative_self_repeat_at_87_percent_conversion": "2023-08-19",
+    "graph_threshold_count": {"exact": 95, "bounded": 67, "infeasible_at_unit_retention": 86}
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_python": 5,
+    "focused_runtimes": ["3.11.16", "3.12.14"],
+    "independent_source_blocks_per_slice": 16128,
+    "independent_daily_maps": 224,
+    "independent_chronological_references": 4,
+    "independent_graph_cases": 248,
+    "upper_invariant_edge_checks": 328824,
+    "isolated_read_only_stage": {
+      "files": 182,
+      "logical_bytes": 11131850,
+      "duplicated_accepted_payload_bytes": 0,
+      "method": "Same-volume temporary hard links under a write-denying Python audit hook",
+      "byte_identical_replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "denial_probes": 5,
+      "tamper_refusals": 4,
+      "storage_guard_free_GiB_rounded": 3.5,
+      "reserve_GiB": 30
+    },
+    "native_unit_tests": 13,
+    "native_replay": {"runs": 270, "decisions": 25920, "failed_runs": 0},
+    "git_diff_check": "PASS"
+  },
+  "first_attempt": {
+    "study": "en03/pv-calendar-handoff/1.0.0",
+    "disposition": "The chronological reference called the condition from the wrong module. The first version halted before writing an outcome. Version 1.0.1 imports the same condition from its defining module and adds an integration test.",
+    "sha256": "1ad19d571a788dd3f340b3352c0acaf6270ebf42af6892a9fa2fd95bdf04a8d1"
+  },
+  "files_sha256": {
+    "successors/pv-calendar-handoff-v1.0.1/freeze.json": "52f206c1c676c91cf1dcd36880c16d0e27d7c1d222c55b29bcc724e4f4061837",
+    "successors/pv-calendar-handoff-v1.0.1/deviation.json": "79384dd73c0babd47e3241eb9971da1fa7d12cf13d00b5fb8efd9dc953c1699c",
+    "successors/pv-calendar-handoff-v1.0.1/results/first-attempt.json": "5e1b1e0c3716706cae6901f8baad0f18e23d133a33e53d31d7aa9f98f559d72e",
+    "successors/pv-calendar-handoff-v1.0.1/results/study.json": "e8154f9c4830cf44f1eafb7e8961831ccc5b5fe5796ec5f7778f84dfc6e19d7a",
+    "successors/pv-calendar-handoff-v1.0.1/results/audit.json": "395ab7fba6e23f89292543b30bf02af882a5c6d6d7c2083af2800fc0c2eaf226",
+    "successors/pv-calendar-handoff-v1.0.1/results/export-manifest.json": "cdef7e2d1fe150d929b9cdd5efd4c412dcc01ad82b0d24ad85dba75907de4bac",
+    "successors/pv-calendar-handoff-v1/results/first-attempt-failure.json": "1ad19d571a788dd3f340b3352c0acaf6270ebf42af6892a9fa2fd95bdf04a8d1",
+    "docs/results/2026/11-27/pv-calendar-handoff-findings.md": "fdc278d83cb300e27fe15d85a76255b781baf8ee9f22bf7881d28f243b6d2709"
+  },
+  "scope": "Modeled robust delivery on a graph of reused TalTech day profiles at fixed capacity and standby. Observed weather transition distributions, real battery retention and prospective service remain unverified."
+}

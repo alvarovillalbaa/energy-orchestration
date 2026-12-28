@@ -1,0 +1,19 @@
+{
+  "study": "en03/pv-standby-capacity/1.0.0",
+  "dataset_doi": "10.48726/6hayh-x0h25",
+  "parent_receipt": "docs/results/2026/11-26/pv-distributed-standby-verification.json",
+  "parent_receipt_sha256": "7d5baf92bf47b1befae86f929c60955d4479d98080db7ca65a9588f16c47676f",
+  "parent_successor": "pv-distributed-standby-v1",
+  "gates_W": ["2100", "4620"],
+  "summaries": ["mean_only", "mean_and_extrema"],
+  "standby_mW": [0, 100, 1000, 5000],
+  "placements": ["distributed", "end_of_day"],
+  "reductions_basis_points": [0, 25, 50, 100, 250],
+  "arbitrary_order_day_limits": [1, 2, 7, 14, 56],
+  "primary": {"gate_W": "2100", "summary": "mean_and_extrema", "standby_mW": 1000},
+  "targets": "Keep the original per-date robust delivery commitments, directional power gates, 81% charge-to-deliverable factor, and exact five-minute summaries of the pinned 56 measured TalTech days. Reductions remain uniform on the existing basis-point lattice, floored at zero on each date.",
+  "capacity_and_start": "Capacity is continuous in deliverable Wh. Every observed run can choose its own opening stock. The arbitrary-order comparison must serve every allowed sequence of up to the registered number of days from one common opening, including repetitions. The indefinite comparison serves all finite prefixes with one common capacity and opening.",
+  "anchors": "Keep the registered reductions, both optimum reductions from the fixed-capacity parent, each preceding reduction when positive, and the indefinite minimum with arbitrarily large finite capacity and its predecessor. Replay the predecessor decisions at the original 346.5 Wh.",
+  "indefinite_compensation": "Minimize reduction for any finite capacity in arbitrary repetition. A day with negative worst-case net replenishment blocks every finite capacity. With all gains nonnegative and converter power sufficient, size the common invariant stock interval exactly.",
+  "limits": "Hypothetical exact ten-second stock model using retrospective summaries from one installation. Opening stock is an explicitly supplied initial condition. Positive continuous cap values do not establish pack nameplate capacity, measured standby, forecasts, operation or applicability beyond the frozen profile catalogue."
+}

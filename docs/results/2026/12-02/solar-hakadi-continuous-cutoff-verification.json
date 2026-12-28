@@ -1,0 +1,78 @@
+{
+  "AC_discharge_W": "1015",
+  "files_sha256": {
+    "energy-orchestration/docs/results/2026/12-02/solar-hakadi-string-count-verification.json": "074c2eb17594064342eeb0cb7684c4eeec0235ecd7d7d315875fbd52230dbc22",
+    "energy-orchestration/successors/solar-hakadi-continuous-cutoff-v1/request.json": "7580939f1b805621778c32dc8e5fd973197816a2a5f0fb9a1e32bf580e8bf198",
+    "energy-orchestration/successors/solar-hakadi-string-count-v1/results/study.json": "07c501de83422dd062f31c2343109a4cf7ddb92face7763f7aecaf5a3eccf88c",
+    "energy-orchestration/tools/solar_hakadi_continuous_request.py": "c01d80527cf2859a1f569fe69a116e0a96f7287fbbbbf4f5e3b89ae1915f19df",
+    "energy-orchestration/tools/verify_no_preview_export.py": "b835ab348b25aa747a692e31b6e464cdab1e7b32e76a0f473e09c4a617737d70",
+    "energy-orchestration/tools/verify_solar_hakadi_continuous.py": "128de237282767f5c1c2cd0a870633c47b3ae6416aebfa7c12fd373111dac2b3",
+    "energy-orchestration/tools/verify_solar_hakadi_count_closure.py": "84919717ca3c503f2592c52c7a88fc964175b996cf16564e1bcff683012c2ad1",
+    "solar-capture/docs/results/2026/12-02/pv-slew-hakadi-threshold-verification.json": "e649af3040c4105976e5435fd9f004071f0a646185c91e0b463895a814d4449c",
+    "solar-capture/successors/pv-slew-hakadi-threshold-v1.1/results/study.json": "d79460aee81b936343369b62f8b4ad187914815aef2bcb7ae73170c16483564f",
+    "storage-density/docs/results/2026/12-02/hakadi-continuous-cutoff-verification.json": "5b011ab75919e98a9421a267ea1615f9199a9ee108e070050d2ca263d921e96c",
+    "storage-density/docs/results/2026/12-02/hakadi-cutoff-limits-verification.json": "c8baa73b53f3740736d9b2d7772a7bb7fa9ec5cb1bd92ca42941423ebf70ab94",
+    "storage-density/successors/hakadi-continuous-cutoff-v1/results/study.json": "3274f338dac6abdc68e08899eb88e11f4c2a122017f5766a6e9b0db90c61a930",
+    "storage-density/successors/hakadi-cutoff-limits-v1/results/study.json": "1aab819a75cf47a2f36df1fbd3d86f073ff2bf1f30494e6aaab5025cfa7d7fb8"
+  },
+  "rates": {
+    "1": {
+      "AC_Wh_approaching_supremum": [
+        "29515431036/538752745",
+        "611718779/11165860"
+      ],
+      "AC_Wh_at_supremum": [
+        "117589674643/2155010980",
+        "58794837423/1077505490"
+      ],
+      "excluded_smaller_count": {
+        "maximum_AC_W": "12653667/12500",
+        "reason": "power"
+      },
+      "margin_above_dispatch_witness_AC_Wh": [
+        "18867051839/3000000000",
+        "7546820849/1200000000"
+      ],
+      "minimum_strings": 105,
+      "stock_maximizing_cutoff_V": "11678921/3156840",
+      "supported_AC_Wh": [
+        "61033017213/1000000000",
+        "24413206923/400000000"
+      ],
+      "supremum_cutoff_V": "37113/10000",
+      "unattained_common_derating_supremum": "9264823/2909264823"
+    },
+    "2": {
+      "AC_Wh_approaching_supremum": [
+        "20436144995/373228416",
+        "6244377643/114042016"
+      ],
+      "AC_Wh_at_supremum": [
+        "6238562505/114042016",
+        "224588250383/4105512576"
+      ],
+      "excluded_smaller_count": {
+        "cutoff_V": "1022157079/286283160",
+        "maximum_AC_Wh": [
+          "7426418013/200000000",
+          "23207556321/625000000"
+        ],
+        "reason": "stock"
+      },
+      "margin_above_dispatch_witness_AC_Wh": [
+        "9441537457/6000000000",
+        "4720768877/3000000000"
+      ],
+      "minimum_strings": 55,
+      "stock_maximizing_cutoff_V": "408915847/116633880",
+      "supported_AC_Wh": [
+        "112635179019/2000000000",
+        "56317589559/1000000000"
+      ],
+      "supremum_cutoff_V": "17549/5000",
+      "unattained_common_derating_supremum": "3482383/3175357383"
+    }
+  },
+  "request_sha256": "7580939f1b805621778c32dc8e5fd973197816a2a5f0fb9a1e32bf580e8bf198",
+  "status": "PASS"
+}

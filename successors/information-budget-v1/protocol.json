@@ -1,0 +1,15 @@
+{
+  "version": "en03/information-budget/1.0.0",
+  "grid_limit_kw": 4,
+  "prior_roles": ["1/10", "1/4", "second_bend", "1/2", "3/4", "9/10"],
+  "prices_kwh_per_nat": ["1/100", "3/100", "3/50", "3/25", "6/25", "12/25", "1"],
+  "budget_fractions_of_prior_entropy": ["0", "1/100", "1/20", "1/10", "1/4", "1/2", "3/4", "9/10", "1"],
+  "max_optimum_enclosure_width_kwh": "1/10000000000",
+  "units": {"import": "kWh", "information": "nat", "price": "kWh/nat", "probability": "1", "grid_limit": "kW"},
+  "limits": [
+    "Two authored futures, an hour-24 report, fixed service and stock obligations and two accepted battery domains.",
+    "Finite alphabet experiments with authored joint distributions. Shannon mutual information of the future and report.",
+    "Analytic characterization for all priors, prices and feasible information caps. Numeric enclosures at registered points only.",
+    "No observed predictions, new dispatch solves, consumer admission, physical qualification or operation."
+  ]
+}

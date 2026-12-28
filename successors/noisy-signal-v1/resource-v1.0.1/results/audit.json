@@ -1,0 +1,95 @@
+{
+  "complete_interval_covers_verified": true,
+  "counts": {
+    "channel_joint_mass_roles": 24,
+    "compressed_scientific_bytes": 12621524,
+    "cover_intervals": 59,
+    "exact_cover_intervals": 49,
+    "feasible_affine_policy_vectors": 16,
+    "new_prefix_certificates": 12,
+    "posterior_oracle_weights": 13,
+    "reused_prefix_certificates": 1,
+    "summary_roles": 24
+  },
+  "formal_proof_checker": false,
+  "freeze_sha256": "de4ad9886e965d22b28ba9433b13a5b5c4ddfbf8de08afd89005d8603bd10998",
+  "independent_discovery_and_signal_arithmetic": true,
+  "new_global_prefix_checks": [
+    {
+      "grouped_exact_applications": 125379,
+      "verified_quarter_transforms": 3592
+    },
+    {
+      "grouped_exact_applications": 198649,
+      "verified_quarter_transforms": 3592
+    },
+    {
+      "grouped_exact_applications": 192079,
+      "verified_quarter_transforms": 3592
+    },
+    {
+      "grouped_exact_applications": 192150,
+      "verified_quarter_transforms": 3592
+    },
+    {
+      "grouped_exact_applications": 192149,
+      "verified_quarter_transforms": 3592
+    },
+    {
+      "grouped_exact_applications": 192165,
+      "verified_quarter_transforms": 3592
+    },
+    {
+      "grouped_exact_applications": 192172,
+      "verified_quarter_transforms": 3592
+    },
+    {
+      "grouped_exact_applications": 191962,
+      "verified_quarter_transforms": 3592
+    },
+    {
+      "grouped_exact_applications": 192192,
+      "verified_quarter_transforms": 3592
+    },
+    {
+      "grouped_exact_applications": 192154,
+      "verified_quarter_transforms": 3592
+    },
+    {
+      "grouped_exact_applications": 192133,
+      "verified_quarter_transforms": 3592
+    },
+    {
+      "grouped_exact_applications": 192133,
+      "verified_quarter_transforms": 3592
+    }
+  ],
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "primary_optimizer_imported": false,
+  "source_suffix_and_mean_proofs_globally_recomputed": false,
+  "status": "PASS",
+  "study_sha256": "7810189777cd0687d344dd4f48f4a64ae29be5f4693faff2588a213a4adcb1a7",
+  "version": "en03/noisy-signal/1.0.1",
+  "weighted_terminal_checks": [
+    63,
+    56,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63
+  ],
+  "witness_checks": {
+    "exact_bus_quarters_checked": 6144,
+    "thermal_hours_checked": 1536,
+    "thermal_scalar_comparisons": 23104
+  }
+}

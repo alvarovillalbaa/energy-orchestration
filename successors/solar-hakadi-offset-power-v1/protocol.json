@@ -1,0 +1,6 @@
+{
+  "study": "en03/solar-hakadi-offset-power/1.0.0",
+  "storage_study": "en02/hakadi-charge-2c-offset-power/1.0.0",
+  "storage_verification_sha256": "08530b308f9cdd39fa06606d81c018bf7af7d113929bd56748b97f26846a6926",
+  "dispatch_sha256": "586ff209d000850f0d96832babb4a6aa3f6c021ca6aec502c6f3558f2eb8a78b"
+}

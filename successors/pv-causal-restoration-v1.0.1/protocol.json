@@ -1,0 +1,9 @@
+{
+  "version": "en03/pv-causal-restoration/1.0.1",
+  "parent_freeze_sha256": "2ecd5a107dcd56e9f1355de951728b3ba10f69c518848a25af3d09c29de7a324",
+  "parent_attempt_sha256": "f96e62b7d6ac0a3a0266abbaab716feb8f26d34db93cba4f13f794c66947edb3",
+  "parent_result_sha256": "1d2c8c6d4cf90698c674e64527765f42367ff20b7ed82b6a18913f7d80278686",
+  "level_multipliers": ["0", "1/4", "1/2", "3/4", "1"],
+  "correction": "Regenerate each feasible parent-level early_low policy ledger by traversing endpoint groups in ascending order inside every block. Keep the original descending and measured ledgers for independent verification. Keep every assumption, date, feasible opening interval, information-state certificate, blocking label and summary from the frozen first capture.",
+  "scope": "Witness replay correction of an exposed result. The original capture and independent failure are retained. Independently reconstruct the complete causal classification and verify all three ledgers per certified parent-level case."
+}

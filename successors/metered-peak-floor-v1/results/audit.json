@@ -1,0 +1,1 @@
+{"counts":{"compared_hour_pairs":135432,"complete_days":627,"dispatched_hours":270864,"longest_run_days":167,"positive_peak_days":623,"runs":27,"site_days":1098,"unavailable_days":471},"exact_hourly_dominance_checks":135432,"freeze_sha256":"72b3f4f5a45f184415eb02937b81d091ae76118a533e15167429640a308911bb","status":"PASS","terminal_empty_charge_omission_verified":true}

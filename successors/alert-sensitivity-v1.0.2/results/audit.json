@@ -1,0 +1,25 @@
+{
+  "continuous_intervals_rechecked": 169,
+  "continuous_polygon_checks": 3910480,
+  "counts": {
+    "continuous_interval_dispositions": {
+      "IMMEDIATE_CURVE_LOWER_BOUND": 139,
+      "THREE_AFFINE_CONTACTS": 30
+    },
+    "continuous_threshold_dispositions": {
+      "EXACT": 24,
+      "NO_GAIN": 1
+    },
+    "hours": 25,
+    "lattice_affine_intervals": 169,
+    "new_continuous_probes": 21,
+    "prior_2kw_infeasible_roles": 700,
+    "sampled_source_values_reopened": 700
+  },
+  "forward_polygon_checks": 153920,
+  "freeze_sha256": "b243fd7c51ef86ea0defd6f8194f9640ae0ca4ad082beffd07d6e32f40999567",
+  "independent_lattice_endpoint_and_midpoint_checks": 507,
+  "physical_validation": false,
+  "status": "PASS",
+  "unique_lattice_scalar_evaluations": 54
+}

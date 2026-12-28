@@ -1,0 +1,66 @@
+{
+  "cells_per_series_string": 2,
+  "charge_AC_W": "809290368017/798000000",
+  "charge_efficiency": "9/10",
+  "charge_window_ms": 10000,
+  "current_bias_bound_A": "1/100000",
+  "pack_terminal_requirement_W": "2427871104051/2660000000",
+  "quarter_ms": 2500,
+  "reserve_target_pack_W": "2430531104051/2660000000",
+  "reserve_W": 1,
+  "tolerance_A": "1/10000",
+  "voltage_bias_bound_V": "1/20000",
+  "voltage_tick_V": "1/10000",
+  "preceding_discharge_label_C": 2,
+  "dispatch_stock_AC_requirement_Wh": "814529999/15000000",
+  "kind": "post_2c_archive_widened_origin_exclusion",
+  "producer_study": "en02/hakadi-charge-2c-widened-alignment/1.0.0",
+  "support": "fixed-start post-2C archive recharge with worst static window bias corners and any allowed current-bias and phase-transition realization for the charge coordinate",
+  "status": "PASS",
+  "transition_current_sensitivity_bound_A": "4",
+  "discharge_prefixes_Ah": [
+    [
+      "-265895444591/180000000000",
+      "-29534763581/20000000000"
+    ],
+    [
+      "-256288459/175781250",
+      "-131178416347/90000000000"
+    ]
+  ],
+  "scope": {
+    "origin": "first observed 2C discharge sample on each trace",
+    "equality_coordinate": "an attainable shared net terminal charge within the charge-coordinate envelopes",
+    "phase_shift": "nominal recorded channel and start timing",
+    "coverage": "all voltage-eligible recharge-window starts at the broader cap without a power floor"
+  },
+  "cases": [
+    {
+      "cap_ticks": 40760,
+      "infeasibility_proved_at_all_counts": true,
+      "initial_quarter_surviving_boxes": 0,
+      "minimum_closed": false,
+      "minimum_count_lower_bound": null,
+      "minimum_count_upper_bound": null,
+      "remaining_boxes": 0,
+      "subdivisions": 0,
+      "uncertain_charge_overlap_boxes": 3493776,
+      "voltage_eligible_pieces": [
+        69942,
+        71338
+      ],
+      "whole_current_surviving_boxes": 282
+    },
+    {
+      "cap_ticks": 40400,
+      "infeasibility_proved_at_all_counts": true,
+      "inherited_exclusion_cap_ticks": 40760
+    }
+  ],
+  "source_sha256_from_workspace": {
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-charge-2c-aligned-count-sizing.json": "96c57998aac8a6870be6d4840a0e7b6b5f8054d78375b5c030386a5bd43a7aac",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-2c-widened-alignment-verification.json": "2988b997e799369fc0c1016fb5ad91f9dbc65fd025596b73c3e806a698d5a74e",
+    "storage-density/successors/hakadi-charge-2c-widened-alignment-v1/freeze.json": "09fb127cb21e4f65a0399553102f556c3cb30ae3d1cc1dda87cd9eb0094314e4",
+    "storage-density/successors/hakadi-charge-2c-widened-alignment-v1/results/study.json": "1b90dd795d01a65e043ec3045a4f118964f03a0edec439fdcaf84ff9af3666ea"
+  }
+}

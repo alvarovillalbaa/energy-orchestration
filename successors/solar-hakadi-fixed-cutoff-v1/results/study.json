@@ -1,0 +1,427 @@
+{
+  "AC_discharge_W": "1015",
+  "files_sha256": {
+    "energy-orchestration/docs/results/2026/12-02/solar-hakadi-persistence-verification.json": "747dacc9d335ad51d56d9f0af665d4051f64050c98c9ca2e9242e8b2e0a102c4",
+    "energy-orchestration/docs/results/2026/12-02/solar-hakadi-string-count-verification.json": "074c2eb17594064342eeb0cb7684c4eeec0235ecd7d7d315875fbd52230dbc22",
+    "energy-orchestration/successors/solar-hakadi-continuous-cutoff-v1/request.json": "7580939f1b805621778c32dc8e5fd973197816a2a5f0fb9a1e32bf580e8bf198",
+    "energy-orchestration/successors/solar-hakadi-fixed-cutoff-v1/request.json": "7e03cfb99e7d57433130d780a9564f2a250ae7ff8274a1f20bfead941afe1d53",
+    "energy-orchestration/successors/solar-hakadi-persistence-v1/protocol.json": "225a0a1025a600891c26b247162650921c03974415205ad79c6f5a4cf4237534",
+    "energy-orchestration/successors/solar-hakadi-string-count-v1/results/study.json": "07c501de83422dd062f31c2343109a4cf7ddb92face7763f7aecaf5a3eccf88c",
+    "energy-orchestration/tools/solar_hakadi_continuous_request.py": "c01d80527cf2859a1f569fe69a116e0a96f7287fbbbbf4f5e3b89ae1915f19df",
+    "energy-orchestration/tools/verify_no_preview_export.py": "b835ab348b25aa747a692e31b6e464cdab1e7b32e76a0f473e09c4a617737d70",
+    "energy-orchestration/tools/verify_solar_hakadi_count_closure.py": "84919717ca3c503f2592c52c7a88fc964175b996cf16564e1bcff683012c2ad1",
+    "energy-orchestration/tools/verify_solar_hakadi_fixed_cutoff.py": "d4027ae9d6be2e0d05e3e22606f862dedb31d165608159727652f835a8f92ee3",
+    "energy-orchestration/tools/verify_solar_hakadi_persistence.py": "72f29058b2469443d1fce51766fadadab08b4e6ff55d34bed96e72ce8cbc6a50",
+    "solar-capture/docs/results/2026/12-02/pv-slew-hakadi-threshold-verification.json": "e649af3040c4105976e5435fd9f004071f0a646185c91e0b463895a814d4449c",
+    "solar-capture/successors/pv-slew-hakadi-threshold-v1.1/results/study.json": "d79460aee81b936343369b62f8b4ad187914815aef2bcb7ae73170c16483564f",
+    "storage-density/docs/results/2026/12-02/hakadi-fixed-cutoff-band-verification.json": "0b5d6d8e45f8906e5b51335dfe6a95a3311bbd670222d8d82053d63482ed66a4",
+    "storage-density/docs/results/2026/12-02/hakadi-persistence-power-verification.json": "af9e178c0bce8c358614c4c43900b38927b3a126654f52e8234eac4590430e1f",
+    "storage-density/successors/hakadi-fixed-cutoff-band-v1/results/study.json": "183b5fdf8f8f44d99601c789495f58185df836c286bd2519ef16cb1061760e30",
+    "storage-density/successors/hakadi-persistence-power-v1/results/study.json": "7bc051a0005eed05616f44c22f9ea3493b8a5fba14b0e6376f13de11dce29e29"
+  },
+  "persistence_interval_equivalent_ms": [
+    0,
+    2000
+  ],
+  "producer_receipt_sha256": "0b5d6d8e45f8906e5b51335dfe6a95a3311bbd670222d8d82053d63482ed66a4",
+  "producer_study_sha256": "183b5fdf8f8f44d99601c789495f58185df836c286bd2519ef16cb1061760e30",
+  "rates": {
+    "1": {
+      "counts": {
+        "105": {
+          "continuous_center_witness_uV": "7412199/2",
+          "continuous_extra_halfwidth_uV": [
+            "10399/2",
+            "10401/2"
+          ],
+          "grids_mV": {
+            "1": {
+              "guaranteed_extra_halfwidth_uV": 5100,
+              "programmed_witness_uV": 3706000,
+              "strict_upper_extra_halfwidth_uV": 5101
+            },
+            "10": {
+              "guaranteed_extra_halfwidth_uV": 1299,
+              "programmed_witness_uV": 3710000,
+              "strict_upper_extra_halfwidth_uV": 1300
+            },
+            "5": {
+              "guaranteed_extra_halfwidth_uV": 4100,
+              "programmed_witness_uV": 3705000,
+              "strict_upper_extra_halfwidth_uV": 4101
+            }
+          },
+          "inner_closed_uV": [
+            3700900,
+            3711299
+          ],
+          "outer_open_uV": [
+            3700899,
+            3711300
+          ]
+        },
+        "106": {
+          "continuous_center_witness_uV": "7378899/2",
+          "continuous_extra_halfwidth_uV": [
+            "46299/2",
+            "46301/2"
+          ],
+          "grids_mV": {
+            "1": {
+              "guaranteed_extra_halfwidth_uV": 22700,
+              "programmed_witness_uV": 3689000,
+              "strict_upper_extra_halfwidth_uV": 22701
+            },
+            "10": {
+              "guaranteed_extra_halfwidth_uV": 22599,
+              "programmed_witness_uV": 3690000,
+              "strict_upper_extra_halfwidth_uV": 22600
+            },
+            "5": {
+              "guaranteed_extra_halfwidth_uV": 22599,
+              "programmed_witness_uV": 3690000,
+              "strict_upper_extra_halfwidth_uV": 22600
+            }
+          },
+          "inner_closed_uV": [
+            3666300,
+            3712599
+          ],
+          "outer_open_uV": [
+            3666299,
+            3712600
+          ]
+        }
+      },
+      "grid_requirements": {
+        "1": {
+          "0": {
+            "minimal_count_at_witness_stock": 105,
+            "smallest_certified_count": 105,
+            "status_by_count": {
+              "105": "proved",
+              "106": "proved"
+            }
+          },
+          "1000": {
+            "minimal_count_at_witness_stock": 105,
+            "smallest_certified_count": 105,
+            "status_by_count": {
+              "105": "proved",
+              "106": "proved"
+            }
+          },
+          "2500": {
+            "minimal_count_at_witness_stock": 105,
+            "smallest_certified_count": 105,
+            "status_by_count": {
+              "105": "proved",
+              "106": "proved"
+            }
+          },
+          "500": {
+            "minimal_count_at_witness_stock": 105,
+            "smallest_certified_count": 105,
+            "status_by_count": {
+              "105": "proved",
+              "106": "proved"
+            }
+          },
+          "5000": {
+            "minimal_count_at_witness_stock": 105,
+            "smallest_certified_count": 105,
+            "status_by_count": {
+              "105": "proved",
+              "106": "proved"
+            }
+          }
+        },
+        "10": {
+          "0": {
+            "minimal_count_at_witness_stock": 105,
+            "smallest_certified_count": 105,
+            "status_by_count": {
+              "105": "proved",
+              "106": "proved"
+            }
+          },
+          "1000": {
+            "minimal_count_at_witness_stock": 105,
+            "smallest_certified_count": 105,
+            "status_by_count": {
+              "105": "proved",
+              "106": "proved"
+            }
+          },
+          "2500": {
+            "minimal_count_at_witness_stock": 106,
+            "smallest_certified_count": 106,
+            "status_by_count": {
+              "105": "excluded",
+              "106": "proved"
+            }
+          },
+          "500": {
+            "minimal_count_at_witness_stock": 105,
+            "smallest_certified_count": 105,
+            "status_by_count": {
+              "105": "proved",
+              "106": "proved"
+            }
+          },
+          "5000": {
+            "minimal_count_at_witness_stock": 106,
+            "smallest_certified_count": 106,
+            "status_by_count": {
+              "105": "excluded",
+              "106": "proved"
+            }
+          }
+        },
+        "5": {
+          "0": {
+            "minimal_count_at_witness_stock": 105,
+            "smallest_certified_count": 105,
+            "status_by_count": {
+              "105": "proved",
+              "106": "proved"
+            }
+          },
+          "1000": {
+            "minimal_count_at_witness_stock": 105,
+            "smallest_certified_count": 105,
+            "status_by_count": {
+              "105": "proved",
+              "106": "proved"
+            }
+          },
+          "2500": {
+            "minimal_count_at_witness_stock": 105,
+            "smallest_certified_count": 105,
+            "status_by_count": {
+              "105": "proved",
+              "106": "proved"
+            }
+          },
+          "500": {
+            "minimal_count_at_witness_stock": 105,
+            "smallest_certified_count": 105,
+            "status_by_count": {
+              "105": "proved",
+              "106": "proved"
+            }
+          },
+          "5000": {
+            "minimal_count_at_witness_stock": 106,
+            "smallest_certified_count": 106,
+            "status_by_count": {
+              "105": "excluded",
+              "106": "proved"
+            }
+          }
+        }
+      },
+      "witnessed_stock_AC_Wh": "821159999/15000000"
+    },
+    "2": {
+      "counts": {
+        "55": {
+          "continuous_center_witness_uV": "7018201/2",
+          "continuous_extra_halfwidth_uV": [
+            "1801/2",
+            "1803/2"
+          ],
+          "grids_mV": {
+            "1": {
+              "guaranteed_extra_halfwidth_uV": 800,
+              "programmed_witness_uV": 3509000,
+              "strict_upper_extra_halfwidth_uV": 801
+            },
+            "10": {
+              "guaranteed_extra_halfwidth_uV": 1,
+              "programmed_witness_uV": 3510000,
+              "strict_upper_extra_halfwidth_uV": 2
+            },
+            "5": {
+              "guaranteed_extra_halfwidth_uV": 1,
+              "programmed_witness_uV": 3510000,
+              "strict_upper_extra_halfwidth_uV": 2
+            }
+          },
+          "inner_closed_uV": [
+            3508200,
+            3510001
+          ],
+          "outer_open_uV": [
+            3508199,
+            3510002
+          ]
+        },
+        "56": {
+          "continuous_center_witness_uV": "3479104",
+          "continuous_extra_halfwidth_uV": [
+            "33495",
+            "33496"
+          ],
+          "grids_mV": {
+            "1": {
+              "guaranteed_extra_halfwidth_uV": 33391,
+              "programmed_witness_uV": 3479000,
+              "strict_upper_extra_halfwidth_uV": 33392
+            },
+            "10": {
+              "guaranteed_extra_halfwidth_uV": 32599,
+              "programmed_witness_uV": 3480000,
+              "strict_upper_extra_halfwidth_uV": 32600
+            },
+            "5": {
+              "guaranteed_extra_halfwidth_uV": 32599,
+              "programmed_witness_uV": 3480000,
+              "strict_upper_extra_halfwidth_uV": 32600
+            }
+          },
+          "inner_closed_uV": [
+            3445609,
+            3512599
+          ],
+          "outer_open_uV": [
+            3445608,
+            3512600
+          ]
+        }
+      },
+      "grid_requirements": {
+        "1": {
+          "0": {
+            "minimal_count_at_witness_stock": 55,
+            "smallest_certified_count": 55,
+            "status_by_count": {
+              "55": "proved",
+              "56": "proved"
+            }
+          },
+          "1000": {
+            "minimal_count_at_witness_stock": 56,
+            "smallest_certified_count": 56,
+            "status_by_count": {
+              "55": "excluded",
+              "56": "proved"
+            }
+          },
+          "2500": {
+            "minimal_count_at_witness_stock": 56,
+            "smallest_certified_count": 56,
+            "status_by_count": {
+              "55": "excluded",
+              "56": "proved"
+            }
+          },
+          "500": {
+            "minimal_count_at_witness_stock": 55,
+            "smallest_certified_count": 55,
+            "status_by_count": {
+              "55": "proved",
+              "56": "proved"
+            }
+          },
+          "5000": {
+            "minimal_count_at_witness_stock": 56,
+            "smallest_certified_count": 56,
+            "status_by_count": {
+              "55": "excluded",
+              "56": "proved"
+            }
+          }
+        },
+        "10": {
+          "0": {
+            "minimal_count_at_witness_stock": 55,
+            "smallest_certified_count": 55,
+            "status_by_count": {
+              "55": "proved",
+              "56": "proved"
+            }
+          },
+          "1000": {
+            "minimal_count_at_witness_stock": 56,
+            "smallest_certified_count": 56,
+            "status_by_count": {
+              "55": "excluded",
+              "56": "proved"
+            }
+          },
+          "2500": {
+            "minimal_count_at_witness_stock": 56,
+            "smallest_certified_count": 56,
+            "status_by_count": {
+              "55": "excluded",
+              "56": "proved"
+            }
+          },
+          "500": {
+            "minimal_count_at_witness_stock": 56,
+            "smallest_certified_count": 56,
+            "status_by_count": {
+              "55": "excluded",
+              "56": "proved"
+            }
+          },
+          "5000": {
+            "minimal_count_at_witness_stock": 56,
+            "smallest_certified_count": 56,
+            "status_by_count": {
+              "55": "excluded",
+              "56": "proved"
+            }
+          }
+        },
+        "5": {
+          "0": {
+            "minimal_count_at_witness_stock": 55,
+            "smallest_certified_count": 55,
+            "status_by_count": {
+              "55": "proved",
+              "56": "proved"
+            }
+          },
+          "1000": {
+            "minimal_count_at_witness_stock": 56,
+            "smallest_certified_count": 56,
+            "status_by_count": {
+              "55": "excluded",
+              "56": "proved"
+            }
+          },
+          "2500": {
+            "minimal_count_at_witness_stock": 56,
+            "smallest_certified_count": 56,
+            "status_by_count": {
+              "55": "excluded",
+              "56": "proved"
+            }
+          },
+          "500": {
+            "minimal_count_at_witness_stock": 56,
+            "smallest_certified_count": 56,
+            "status_by_count": {
+              "55": "excluded",
+              "56": "proved"
+            }
+          },
+          "5000": {
+            "minimal_count_at_witness_stock": 56,
+            "smallest_certified_count": 56,
+            "status_by_count": {
+              "55": "excluded",
+              "56": "proved"
+            }
+          }
+        }
+      },
+      "witnessed_stock_AC_Wh": "821159999/15000000"
+    }
+  },
+  "request_sha256": "7e03cfb99e7d57433130d780a9564f2a250ae7ff8274a1f20bfead941afe1d53",
+  "status": "PASS",
+  "study": "en03/solar-hakadi-fixed-cutoff/1.0.0"
+}

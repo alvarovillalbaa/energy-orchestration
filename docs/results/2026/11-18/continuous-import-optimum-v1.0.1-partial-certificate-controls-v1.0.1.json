@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "condition": 0,
+      "status": "PASS",
+      "report": {
+        "verified_quarter_transforms": 7184,
+        "grouped_exact_applications": 365482,
+        "unique_polygon_queries": 7184,
+        "memoized_polygon_queries": 0
+      },
+      "error": null,
+      "elapsed_s": 23.07999016699614
+    },
+    {
+      "condition": 1,
+      "status": "PASS",
+      "report": {
+        "verified_quarter_transforms": 7184,
+        "grouped_exact_applications": 3030787,
+        "unique_polygon_queries": 7184,
+        "memoized_polygon_queries": 0
+      },
+      "error": null,
+      "elapsed_s": 111.45921400000225
+    }
+  ],
+  "scope": "Pre-freeze equivalent indexed proof checks; prior timeout retained, same 120 s per-condition limit and all proof obligations."
+}

@@ -1,0 +1,10 @@
+{
+  "correction": "Keep the polygon certificate and every domain/lower-bound/attainment obligation. Index canonical disjoint intervals for endpoint queries and intersecting-interval checks; group candidate domains by identical affine line for complete positive-width attainment. Isolated-point attainment still checks all available candidate branches.",
+  "fresh_six_condition_result": false,
+  "mathematics": "A finite union of closed equal-line intervals covers a positive-width claimed affine piece iff it covers the whole closed piece; nonidentical lines can attain only isolated intersections, which cannot cover an open interval. No endpoints or branches are dropped.",
+  "primary_optimizer_changed": false,
+  "prior_control": "continuous-import-optimum-v1.0.1-partial-certificate-controls.json",
+  "prior_result": "The preserved second-case independent check reached its unchanged 120 s cap; the first case passed.",
+  "resource_limits_changed": false,
+  "stage": "Before successor freeze"
+}

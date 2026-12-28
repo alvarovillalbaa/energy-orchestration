@@ -1,0 +1,59 @@
+{
+  "cells_per_series_string": 2,
+  "charge_AC_W": "809290368017/798000000",
+  "charge_efficiency": "9/10",
+  "charge_window_ms": 10000,
+  "current_bias_bound_A": "1/100000",
+  "pack_terminal_requirement_W": "2427871104051/2660000000",
+  "quarter_ms": 2500,
+  "reserve_target_pack_W": "2430531104051/2660000000",
+  "reserve_W": 1,
+  "tolerance_A": "1/10000",
+  "voltage_bias_bound_V": "1/20000",
+  "voltage_tick_V": "1/10000",
+  "preceding_discharge_label_C": 2,
+  "dispatch_stock_AC_requirement_Wh": "814529999/15000000",
+  "kind": "post_2c_archive_minimum_opening_charge_offset",
+  "status": "PASS",
+  "producer_study": "en02/hakadi-charge-2c-origin-offset/1.0.0",
+  "count": 83,
+  "coordinate": "additive cell-1-minus-cell-2 opening terminal charge in Ah at the first recorded discharge samples",
+  "scope": "fixed-start archive recharge-power screen with nominal channel timing and inherited static corner and transition sensitivities",
+  "cases": [
+    {
+      "cap_ticks": 40400,
+      "minimum_absolute_offset_Ah": [
+        "2205079583957/14544000000000",
+        "22051543283701/145440000000000"
+      ],
+      "witness_cell_1_minus_cell_2_opening_Ah": "22051543283701/145440000000000",
+      "witness_pack_power_lower_W": "597608510025906565509/652864000000000000",
+      "witness_worst_quarter_gap_A": "267110561/2747200000000",
+      "witness_worst_voltage_ticks_by_cell": [
+        "3901487/101",
+        "80705/2"
+      ]
+    },
+    {
+      "cap_ticks": 40760,
+      "minimum_absolute_offset_Ah": [
+        "214709816789/1454400000000",
+        "7157342623481/48480000000000"
+      ],
+      "witness_cell_1_minus_cell_2_opening_Ah": "7157342623481/48480000000000",
+      "witness_pack_power_lower_W": "47048528478499980403/51005000000000000",
+      "witness_worst_quarter_gap_A": "402659/4040000000",
+      "witness_worst_voltage_ticks_by_cell": [
+        "77867/2",
+        "8201187/202"
+      ]
+    }
+  ],
+  "source_sha256_from_workspace": {
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-charge-2c-widened-alignment-sizing.json": "07b2d2a7d0e2f4d9f7624cedc809bde112333972e33813ac7880b4e38aa94d57",
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-charge-2c-count-sizing.json": "e04fe891636e30bfa1b87f22075324e2806aa18b6edac82896dbbe47c7b6f436",
+    "storage-density/successors/hakadi-charge-2c-origin-offset-v1/freeze.json": "3b3ae9fa65041e57097eca0901bcf3dd6e2b01539f137b76ee443678b4934e25",
+    "storage-density/successors/hakadi-charge-2c-origin-offset-v1/results/study.json": "156027852a51947213ec617fc1be41cfbfdebd123134d81e0c61322b67d4520a",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-2c-origin-offset-verification.json": "61de071aef196eb83724134a716307af4a05a39901c83391b9849afd06bd5f97"
+  }
+}

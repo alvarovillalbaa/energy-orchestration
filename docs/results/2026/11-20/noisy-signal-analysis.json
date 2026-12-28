@@ -1,0 +1,570 @@
+{
+  "CSV": {
+    "noisy-signal-channel.csv": {
+      "bytes": 512,
+      "columns": 5,
+      "rows": 24,
+      "sha256": "170750104f06e9ee02d9aac79452415ff1a87dd7a76392efe92135dd0976e8fc"
+    },
+    "noisy-signal-cover.csv": {
+      "bytes": 65687,
+      "columns": 15,
+      "rows": 59,
+      "sha256": "cfe3dbf99c5cb970e0e54e7cc4649e129a04d9f3d6d21383feaa1bb2b27b545b"
+    },
+    "noisy-signal-endpoints.csv": {
+      "bytes": 869,
+      "columns": 8,
+      "rows": 2,
+      "sha256": "51a46b785b3b884eccaf41d6c2efbddc0c3bc5a3ab545709456ef0dfee5f0f96"
+    },
+    "noisy-signal-oracles.csv": {
+      "bytes": 5601,
+      "columns": 6,
+      "rows": 26,
+      "sha256": "be0b6d11cec326dfd7c14ea689eefb8a9962b68c01b1dcadf95fccd9a6a712bd"
+    },
+    "noisy-signal-policies.csv": {
+      "bytes": 6389,
+      "columns": 7,
+      "rows": 16,
+      "sha256": "546ed5cbf3b0c033919fb5c58a3be5b5f6a019df35ed707f5cb165b43e7f34c1"
+    },
+    "noisy-signal-source-marginals.csv": {
+      "bytes": 992,
+      "columns": 5,
+      "rows": 8,
+      "sha256": "b5f9b8357fe145b2951ff82bb4f17ade1efeeacef221581605005647b4ad13e1"
+    },
+    "noisy-signal-summary.csv": {
+      "bytes": 4980,
+      "columns": 10,
+      "rows": 24,
+      "sha256": "d63dd70fadc815c72ef83b648853ac10e55c82858b648cd30436be000fb589e9"
+    }
+  },
+  "CSV_cells": 1569,
+  "CSV_rows": 159,
+  "all_posterior_weights_globally_resolved": false,
+  "catalogue_origins": {
+    "ACCEPTED_PARENT_MEAN": 1,
+    "FIRST_ATTEMPT_REOPENED": 10,
+    "RESOURCE_SUCCESSOR_COMPUTED": 2
+  },
+  "counts": {
+    "channel_joint_mass_roles": 24,
+    "compressed_scientific_bytes": 12621524,
+    "cover_intervals": 59,
+    "exact_cover_intervals": 49,
+    "feasible_affine_policy_vectors": 16,
+    "new_prefix_certificates": 12,
+    "posterior_oracle_weights": 13,
+    "reused_prefix_certificates": 1,
+    "summary_roles": 24
+  },
+  "empirical_forecast_skill_established": false,
+  "independent_exact_bus_quarters": 6144,
+  "independent_thermal_hours": 1536,
+  "limits": [
+    "Known two-future composed synthetic support,authored probabilities and signal likelihoods;zero new measurements or empirical forecast calibration.",
+    "Global energy optimality is conditional on the finite admitted thermal graph and the declared exact rounded battery coefficients,not a continuous physical plant.",
+    "Hard service is required in every positive-probability branch;no chance-constraint relaxation,hidden warm marginal failure or zero-mass service obligation.",
+    "The literal perfect-signal endpoint changes support and is evaluated separately from the full-support limit.",
+    "All older suffix,mean and infeasibility proofs are reused bound evidence,not new confirmation or held-out data.",
+    "No actuator,native/EN05new admission,physical validation,installation,publication or recovered-laptop merge;source export/fresh installation remain storage-gated."
+  ],
+  "maximum_global_cover_gap_kwh": {
+    "continuous_inventory": {
+      "$q": "14473828684429839339063506967991162477953963803636507025/47730003904546358045996516438662203834573200724244125712384"
+    },
+    "quarter_kwh_lattice": {
+      "$q": "14473828684429839339063506967991162477953963803636507025/47730003904546358045996516438662203834573200724244125712384"
+    }
+  },
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "pins": {
+    "audit": "ff6fc0a3bfbf0614e58f2711b38f4f2dcf335f7a5f26b36e21ade0803ed80460",
+    "freeze": "de4ad9886e965d22b28ba9433b13a5b5c4ddfbf8de08afd89005d8603bd10998",
+    "study": "7810189777cd0687d344dd4f48f4a64ae29be5f4693faff2588a213a4adcb1a7"
+  },
+  "status": "PASS",
+  "summary": [
+    {
+      "arm": "continuous_inventory",
+      "benefit_vs_uninformative_high_kwh": {
+        "$q": "0"
+      },
+      "benefit_vs_uninformative_low_kwh": {
+        "$q": "0"
+      },
+      "expected_import_high_kwh": {
+        "$q": "166364480621239943035915413627579088099782167705535/2923003274661805836407369665432566039311865085952"
+      },
+      "expected_import_low_kwh": {
+        "$q": "166364480621239943035915413627579088099782167705535/2923003274661805836407369665432566039311865085952"
+      },
+      "grid_limit_kw": 4,
+      "import_high_up6_kwh": "56.915599",
+      "import_low_down6_kwh": "56.915598",
+      "reliability": {
+        "$q": "1/2"
+      },
+      "status": "EXACT_NOISY_SIGNAL_VALUE"
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "benefit_vs_uninformative_high_kwh": {
+        "$q": "0"
+      },
+      "benefit_vs_uninformative_low_kwh": {
+        "$q": "0"
+      },
+      "expected_import_high_kwh": {
+        "$q": "9411434503433779570195454133685551142302794620763/164418934199726582354396464410915924500742668288"
+      },
+      "expected_import_low_kwh": {
+        "$q": "9411434503433779570195454133685551142302794620763/164418934199726582354396464410915924500742668288"
+      },
+      "grid_limit_kw": 4,
+      "import_high_up6_kwh": "57.240577",
+      "import_low_down6_kwh": "57.240576",
+      "reliability": {
+        "$q": "1/2"
+      },
+      "status": "EXACT_NOISY_SIGNAL_VALUE"
+    },
+    {
+      "arm": "continuous_inventory",
+      "benefit_vs_uninformative_high_kwh": "",
+      "benefit_vs_uninformative_low_kwh": "",
+      "expected_import_high_kwh": "",
+      "expected_import_low_kwh": "",
+      "grid_limit_kw": 2,
+      "import_high_up6_kwh": "",
+      "import_low_down6_kwh": "",
+      "reliability": {
+        "$q": "1/2"
+      },
+      "status": "INFEASIBLE_POSITIVE_SUPPORT"
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "benefit_vs_uninformative_high_kwh": "",
+      "benefit_vs_uninformative_low_kwh": "",
+      "expected_import_high_kwh": "",
+      "expected_import_low_kwh": "",
+      "grid_limit_kw": 2,
+      "import_high_up6_kwh": "",
+      "import_low_down6_kwh": "",
+      "reliability": {
+        "$q": "1/2"
+      },
+      "status": "INFEASIBLE_POSITIVE_SUPPORT"
+    },
+    {
+      "arm": "continuous_inventory",
+      "benefit_vs_uninformative_high_kwh": {
+        "$q": "6776241730699139/144115188075855872"
+      },
+      "benefit_vs_uninformative_low_kwh": {
+        "$q": "6776241730699139/144115188075855872"
+      },
+      "expected_import_high_kwh": {
+        "$q": "166227042110884545602836568046887462257817633765311/2923003274661805836407369665432566039311865085952"
+      },
+      "expected_import_low_kwh": {
+        "$q": "166227042110884545602836568046887462257817633765311/2923003274661805836407369665432566039311865085952"
+      },
+      "grid_limit_kw": 4,
+      "import_high_up6_kwh": "56.868579",
+      "import_low_down6_kwh": "56.868578",
+      "reliability": {
+        "$q": "3/4"
+      },
+      "status": "EXACT_NOISY_SIGNAL_VALUE"
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "benefit_vs_uninformative_high_kwh": {
+        "$q": "6776241730699139/144115188075855872"
+      },
+      "benefit_vs_uninformative_low_kwh": {
+        "$q": "6776241730699139/144115188075855872"
+      },
+      "expected_import_high_kwh": {
+        "$q": "9403703587226288464394034821438215643030550454107/164418934199726582354396464410915924500742668288"
+      },
+      "expected_import_low_kwh": {
+        "$q": "9403703587226288464394034821438215643030550454107/164418934199726582354396464410915924500742668288"
+      },
+      "grid_limit_kw": 4,
+      "import_high_up6_kwh": "57.193557",
+      "import_low_down6_kwh": "57.193556",
+      "reliability": {
+        "$q": "3/4"
+      },
+      "status": "EXACT_NOISY_SIGNAL_VALUE"
+    },
+    {
+      "arm": "continuous_inventory",
+      "benefit_vs_uninformative_high_kwh": "",
+      "benefit_vs_uninformative_low_kwh": "",
+      "expected_import_high_kwh": "",
+      "expected_import_low_kwh": "",
+      "grid_limit_kw": 2,
+      "import_high_up6_kwh": "",
+      "import_low_down6_kwh": "",
+      "reliability": {
+        "$q": "3/4"
+      },
+      "status": "INFEASIBLE_POSITIVE_SUPPORT"
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "benefit_vs_uninformative_high_kwh": "",
+      "benefit_vs_uninformative_low_kwh": "",
+      "expected_import_high_kwh": "",
+      "expected_import_low_kwh": "",
+      "grid_limit_kw": 2,
+      "import_high_up6_kwh": "",
+      "import_low_down6_kwh": "",
+      "reliability": {
+        "$q": "3/4"
+      },
+      "status": "INFEASIBLE_POSITIVE_SUPPORT"
+    },
+    {
+      "arm": "continuous_inventory",
+      "benefit_vs_uninformative_high_kwh": {
+        "$q": "6649266122335459/72057594037927936"
+      },
+      "benefit_vs_uninformative_low_kwh": {
+        "$q": "6649266122335459/72057594037927936"
+      },
+      "expected_import_high_kwh": {
+        "$q": "166094754343126158202951627185179340015543952422847/2923003274661805836407369665432566039311865085952"
+      },
+      "expected_import_low_kwh": {
+        "$q": "166094754343126158202951627185179340015543952422847/2923003274661805836407369665432566039311865085952"
+      },
+      "grid_limit_kw": 4,
+      "import_high_up6_kwh": "56.823322",
+      "import_low_down6_kwh": "56.823321",
+      "reliability": {
+        "$q": "9/10"
+      },
+      "status": "EXACT_NOISY_SIGNAL_VALUE"
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "benefit_vs_uninformative_high_kwh": {
+        "$q": "6649266122335459/72057594037927936"
+      },
+      "benefit_vs_uninformative_low_kwh": {
+        "$q": "6649266122335459/72057594037927936"
+      },
+      "expected_import_high_kwh": {
+        "$q": "9396262400289879172966920740915099862282712620891/164418934199726582354396464410915924500742668288"
+      },
+      "expected_import_low_kwh": {
+        "$q": "9396262400289879172966920740915099862282712620891/164418934199726582354396464410915924500742668288"
+      },
+      "grid_limit_kw": 4,
+      "import_high_up6_kwh": "57.148299",
+      "import_low_down6_kwh": "57.148298",
+      "reliability": {
+        "$q": "9/10"
+      },
+      "status": "EXACT_NOISY_SIGNAL_VALUE"
+    },
+    {
+      "arm": "continuous_inventory",
+      "benefit_vs_uninformative_high_kwh": "",
+      "benefit_vs_uninformative_low_kwh": "",
+      "expected_import_high_kwh": "",
+      "expected_import_low_kwh": "",
+      "grid_limit_kw": 2,
+      "import_high_up6_kwh": "",
+      "import_low_down6_kwh": "",
+      "reliability": {
+        "$q": "9/10"
+      },
+      "status": "INFEASIBLE_POSITIVE_SUPPORT"
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "benefit_vs_uninformative_high_kwh": "",
+      "benefit_vs_uninformative_low_kwh": "",
+      "expected_import_high_kwh": "",
+      "expected_import_low_kwh": "",
+      "grid_limit_kw": 2,
+      "import_high_up6_kwh": "",
+      "import_low_down6_kwh": "",
+      "reliability": {
+        "$q": "9/10"
+      },
+      "status": "INFEASIBLE_POSITIVE_SUPPORT"
+    },
+    {
+      "arm": "continuous_inventory",
+      "benefit_vs_uninformative_high_kwh": {
+        "$q": "86059532765269927/720575940379279360"
+      },
+      "benefit_vs_uninformative_low_kwh": {
+        "$q": "86059532765269927/720575940379279360"
+      },
+      "expected_import_high_kwh": {
+        "$q": "830076908412355628815103313340772333350898718086843/14615016373309029182036848327162830196559325429760"
+      },
+      "expected_import_low_kwh": {
+        "$q": "830076908412355628815103313340772333350898718086843/14615016373309029182036848327162830196559325429760"
+      },
+      "grid_limit_kw": 4,
+      "import_high_up6_kwh": "56.796167",
+      "import_low_down6_kwh": "56.796166",
+      "reliability": {
+        "$q": "99/100"
+      },
+      "status": "EXACT_NOISY_SIGNAL_VALUE"
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "benefit_vs_uninformative_high_kwh": {
+        "$q": "86059532765269927/720575940379279360"
+      },
+      "benefit_vs_uninformative_low_kwh": {
+        "$q": "86059532765269927/720575940379279360"
+      },
+      "expected_import_high_kwh": {
+        "$q": "46958988440640167990553261463006151969170049604807/822094670998632911771982322054579622503713341440"
+      },
+      "expected_import_low_kwh": {
+        "$q": "46958988440640167990553261463006151969170049604807/822094670998632911771982322054579622503713341440"
+      },
+      "grid_limit_kw": 4,
+      "import_high_up6_kwh": "57.121145",
+      "import_low_down6_kwh": "57.121144",
+      "reliability": {
+        "$q": "99/100"
+      },
+      "status": "EXACT_NOISY_SIGNAL_VALUE"
+    },
+    {
+      "arm": "continuous_inventory",
+      "benefit_vs_uninformative_high_kwh": "",
+      "benefit_vs_uninformative_low_kwh": "",
+      "expected_import_high_kwh": "",
+      "expected_import_low_kwh": "",
+      "grid_limit_kw": 2,
+      "import_high_up6_kwh": "",
+      "import_low_down6_kwh": "",
+      "reliability": {
+        "$q": "99/100"
+      },
+      "status": "INFEASIBLE_POSITIVE_SUPPORT"
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "benefit_vs_uninformative_high_kwh": "",
+      "benefit_vs_uninformative_low_kwh": "",
+      "expected_import_high_kwh": "",
+      "expected_import_low_kwh": "",
+      "grid_limit_kw": 2,
+      "import_high_up6_kwh": "",
+      "import_low_down6_kwh": "",
+      "reliability": {
+        "$q": "99/100"
+      },
+      "status": "INFEASIBLE_POSITIVE_SUPPORT"
+    },
+    {
+      "arm": "continuous_inventory",
+      "benefit_vs_uninformative_high_kwh": {
+        "$q": "880162199194614607/7205759403792793600"
+      },
+      "benefit_vs_uninformative_low_kwh": {
+        "$q": "880162199194614607/7205759403792793600"
+      },
+      "expected_import_high_kwh": {
+        "$q": "4150186110410140562975689155411299483391083068420519/73075081866545145910184241635814150982796627148800"
+      },
+      "expected_import_low_kwh": {
+        "$q": "4150186110410140562975689155411299483391083068420519/73075081866545145910184241635814150982796627148800"
+      },
+      "grid_limit_kw": 4,
+      "import_high_up6_kwh": "56.793452",
+      "import_low_down6_kwh": "56.793451",
+      "reliability": {
+        "$q": "999/1000"
+      },
+      "status": "EXACT_NOISY_SIGNAL_VALUE"
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "benefit_vs_uninformative_high_kwh": {
+        "$q": "880162199194614607/7205759403792793600"
+      },
+      "benefit_vs_uninformative_low_kwh": {
+        "$q": "880162199194614607/7205759403792793600"
+      },
+      "expected_import_high_kwh": {
+        "$q": "234783780422796226015625636194246086174728491274211/4110473354993164558859911610272898112518566707200"
+      },
+      "expected_import_low_kwh": {
+        "$q": "234783780422796226015625636194246086174728491274211/4110473354993164558859911610272898112518566707200"
+      },
+      "grid_limit_kw": 4,
+      "import_high_up6_kwh": "57.118429",
+      "import_low_down6_kwh": "57.118428",
+      "reliability": {
+        "$q": "999/1000"
+      },
+      "status": "EXACT_NOISY_SIGNAL_VALUE"
+    },
+    {
+      "arm": "continuous_inventory",
+      "benefit_vs_uninformative_high_kwh": "",
+      "benefit_vs_uninformative_low_kwh": "",
+      "expected_import_high_kwh": "",
+      "expected_import_low_kwh": "",
+      "grid_limit_kw": 2,
+      "import_high_up6_kwh": "",
+      "import_low_down6_kwh": "",
+      "reliability": {
+        "$q": "999/1000"
+      },
+      "status": "INFEASIBLE_POSITIVE_SUPPORT"
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "benefit_vs_uninformative_high_kwh": "",
+      "benefit_vs_uninformative_low_kwh": "",
+      "expected_import_high_kwh": "",
+      "expected_import_low_kwh": "",
+      "grid_limit_kw": 2,
+      "import_high_up6_kwh": "",
+      "import_low_down6_kwh": "",
+      "reliability": {
+        "$q": "999/1000"
+      },
+      "status": "INFEASIBLE_POSITIVE_SUPPORT"
+    },
+    {
+      "arm": "continuous_inventory",
+      "benefit_vs_uninformative_high_kwh": {
+        "$q": "2205840740081513/18014398509481984"
+      },
+      "benefit_vs_uninformative_low_kwh": {
+        "$q": "2205840740081513/18014398509481984"
+      },
+      "expected_import_high_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "expected_import_low_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "grid_limit_kw": 4,
+      "import_high_up6_kwh": "56.793150",
+      "import_low_down6_kwh": "56.793149",
+      "reliability": {
+        "$q": "1"
+      },
+      "status": "PERFECT_SIGNAL_SUPPORT_REDUCED"
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "benefit_vs_uninformative_high_kwh": {
+        "$q": "2205840740081513/18014398509481984"
+      },
+      "benefit_vs_uninformative_low_kwh": {
+        "$q": "2205840740081513/18014398509481984"
+      },
+      "expected_import_high_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "expected_import_low_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "grid_limit_kw": 4,
+      "import_high_up6_kwh": "57.118128",
+      "import_low_down6_kwh": "57.118127",
+      "reliability": {
+        "$q": "1"
+      },
+      "status": "PERFECT_SIGNAL_SUPPORT_REDUCED"
+    },
+    {
+      "arm": "continuous_inventory",
+      "benefit_vs_uninformative_high_kwh": "",
+      "benefit_vs_uninformative_low_kwh": "",
+      "expected_import_high_kwh": "",
+      "expected_import_low_kwh": "",
+      "grid_limit_kw": 2,
+      "import_high_up6_kwh": "",
+      "import_low_down6_kwh": "",
+      "reliability": {
+        "$q": "1"
+      },
+      "status": "INFEASIBLE_POSITIVE_SUPPORT"
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "benefit_vs_uninformative_high_kwh": "",
+      "benefit_vs_uninformative_low_kwh": "",
+      "expected_import_high_kwh": "",
+      "expected_import_low_kwh": "",
+      "grid_limit_kw": 2,
+      "import_high_up6_kwh": "",
+      "import_low_down6_kwh": "",
+      "reliability": {
+        "$q": "1"
+      },
+      "status": "INFEASIBLE_POSITIVE_SUPPORT"
+    }
+  ],
+  "support_endpoint": [
+    {
+      "arm": "continuous_inventory",
+      "near_perfect_limit_high_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "near_perfect_limit_low_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "perfect_signal_import_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "support_jump_high_kwh": {
+        "$q": "0"
+      },
+      "support_jump_high_up6_kwh": "0.000000",
+      "support_jump_low_down6_kwh": "0.000000",
+      "support_jump_low_kwh": {
+        "$q": "0"
+      }
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "near_perfect_limit_high_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "near_perfect_limit_low_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "perfect_signal_import_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "support_jump_high_kwh": {
+        "$q": "0"
+      },
+      "support_jump_high_up6_kwh": "0.000000",
+      "support_jump_low_down6_kwh": "0.000000",
+      "support_jump_low_kwh": {
+        "$q": "0"
+      }
+    }
+  ],
+  "version": "en03/noisy-signal/1.0.1"
+}

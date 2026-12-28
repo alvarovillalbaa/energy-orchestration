@@ -1,0 +1,30 @@
+{
+  "deliverable_stock_interval_Wh": [
+    "450299911342271326589/8938080000000000000",
+    "821159999/15000000"
+  ],
+  "files_sha256": {
+    "energy-orchestration/docs/results/2026/12-02/solar-hakadi-string-count-verification.json": "074c2eb17594064342eeb0cb7684c4eeec0235ecd7d7d315875fbd52230dbc22",
+    "energy-orchestration/successors/solar-hakadi-string-count-v1/results/study.json": "07c501de83422dd062f31c2343109a4cf7ddb92face7763f7aecaf5a3eccf88c",
+    "energy-orchestration/tools/verify_solar_hakadi_count_closure.py": "84919717ca3c503f2592c52c7a88fc964175b996cf16564e1bcff683012c2ad1",
+    "solar-capture/docs/results/2026/12-02/pv-slew-hakadi-threshold-verification.json": "e649af3040c4105976e5435fd9f004071f0a646185c91e0b463895a814d4449c",
+    "solar-capture/successors/pv-slew-hakadi-threshold-v1.1/results/study.json": "d79460aee81b936343369b62f8b4ad187914815aef2bcb7ae73170c16483564f"
+  },
+  "rates": {
+    "1": {
+      "certified_work_margin_Wh": "36895487431/6000000000",
+      "minimum_strings": 105,
+      "next_smaller_maximum_possible_stock_Wh": null,
+      "next_smaller_string_count_excluded_by": "power",
+      "witness_cutoff_mV": 3700
+    },
+    "2": {
+      "certified_work_margin_Wh": "1074667/6000000000",
+      "minimum_strings": 55,
+      "next_smaller_maximum_possible_stock_Wh": "179691338061/5000000000",
+      "next_smaller_string_count_excluded_by": "stock",
+      "witness_cutoff_mV": 3510
+    }
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,10 @@
+{
+  "failing_path_days_verified": 4161,
+  "finite_failure": 798,
+  "graph_cases": 1488,
+  "indefinite": 690,
+  "invariant_edge_checks": 1418214,
+  "planning_horizons": 168,
+  "status": "PASS",
+  "study_sha256": "2a2ea1d0dc899c255f306115fd6d89b1638a99fd1dcbfc23ceeb9f3419acfeff"
+}

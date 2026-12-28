@@ -1,0 +1,61 @@
+{
+  "schema_version": "en03/pv-cyclic-commitment-verification/v1",
+  "study": "en03/pv-cyclic-commitment/1.0.0",
+  "status": "PASS",
+  "primary_criterion_met": false,
+  "source": {
+    "producer_version": "en01/pv-ten-second-ramps/1.0.0",
+    "dataset_doi": "10.48726/6hayh-x0h25",
+    "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "parent_receipt_sha256": "1d209d35a33174410b9ba4e5f118059c4e20fa9ec72d3355b24c49bae3563124",
+    "june_complete_days": 25,
+    "june_missing_dates_in_scope": 4,
+    "evaluation_complete_days": 56,
+    "evaluation_excluded_dates": 6
+  },
+  "primary": {
+    "directional_cap_W": 2100,
+    "fixed_june_full_and_replenished": 48,
+    "rolling_full_and_replenished": 51,
+    "rolling_minus_june_delivered_kWh_display": "-48.865",
+    "fixed_june_opening_penalty_points_display": "22.04",
+    "fixed_june_days_with_opening_penalty": 50,
+    "of_which_opening_exceeds_upper_periodic_bound": 49
+  },
+  "independent_backward_and_dispatch_audit": {
+    "status": "PASS",
+    "backward_stock_bounds": 2703,
+    "verified_policy_day_brackets": 224,
+    "independent_dispatch_bins": 1935360,
+    "continuous_day_links_across_power_cases": 104
+  },
+  "isolated_replay": {
+    "capture_python": "3.12.14",
+    "replay_python": "3.11.16",
+    "source_files": 24,
+    "source_bytes": 3639342,
+    "exact_result_and_first_attempt": true,
+    "focused_tests_per_runtime": 4,
+    "network_denial_probes": 2,
+    "rejected": [
+      "wrong freeze pin",
+      "repeat capture",
+      "changed EN-01 projection"
+    ]
+  },
+  "native": {
+    "owner_unit_tests": 13,
+    "workspace_unit_tests": 18,
+    "owner_native_runs_replayed": 270,
+    "native_decisions_replayed": 25920,
+    "native_failed_runs": 0,
+    "git_diff_check": "PASS"
+  },
+  "artifacts_sha256": {
+    "successors/pv-cyclic-commitment-v1/freeze.json": "a03d1d5b3295875b6943e86aab50196e49ab22c4eecc5e731bd1ff72f822031e",
+    "successors/pv-cyclic-commitment-v1/results/first-attempt.json": "14ac5552707abe8df7ea6968d0510a0c4e8133f4c5514b03a22dbab38640905a",
+    "successors/pv-cyclic-commitment-v1/results/study.json": "1bc7669f5fb1cbd8ef32cd6a66e422cc50ea22ca1ffa94652420725b693dc442",
+    "docs/results/2026/11-25/pv-cyclic-commitment-findings.md": "18faaec449be29ec3d8e58636465a2047b2c24f5608bc4167d42281d50f31f45"
+  },
+  "scope": "Day-ahead fraction selection based on completed history and carried modeled stock. Conditional within-bin feedback on one inverter archive. No field control or cross-site extrapolation."
+}

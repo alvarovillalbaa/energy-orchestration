@@ -1,0 +1,12 @@
+{
+  "study": "en03/thermal-pv-surplus-charging/1.0.0",
+  "parent_receipt_sha256": "59adcf385934ae20893e44108d857868404be435d1a46281008e1281a218ffb1",
+  "charge_rule": "Charge only from simultaneous local PV and wind surplus after site load. At positive net load, grid service is prioritized up to the cap and discharge covers any remaining deficit. Idle operation and curtailing unused surplus are allowed.",
+  "fixed_battery": {"capacity_kWh": 2, "opening_and_terminal_floor_kWh": 1, "one_way_efficiency": "9/10", "bidirectional_limit_kW": 3},
+  "clock_seconds": 10,
+  "date_pairs": 75,
+  "heating_scenarios": 3,
+  "thermal_paths": ["original", "absolute_peak", "same_hour_headroom"],
+  "primary": "Compute the exact minimum constant grid import cap for the fixed battery on all paths. Compare with the parent's grid-assisted result and test whether either reshaped recovery schedule changes the surplus-only optimum.",
+  "secondary": "At the two inherited baseline-derived caps, distinguish finite capacity requirements from instantaneous discharge failures and negative full-window energy balances. For each scenario cap report the shared battery requirement over all dates when it exists."
+}

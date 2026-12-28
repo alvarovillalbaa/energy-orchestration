@@ -1,0 +1,19 @@
+{
+  "archive_extractions": 0,
+  "command": [
+    "python3",
+    "LocalStorageGuard/storage_guard.py",
+    "preflight",
+    "--need-gib",
+    "0.002"
+  ],
+  "exit_code": 2,
+  "new_environments": 0,
+  "overrides": 0,
+  "purpose": "Copied source/fresh-environment gate only; no copy, install, worktree, build or database attempted. Small standard-library numerical source and bounded result records remain in the owning repository.",
+  "recorded_at": "2026-11-17T00:25:39.360721+00:00",
+  "source_copies": 0,
+  "stderr": "",
+  "stdout": "Free: 6.5 GiB; required including reserve: 30.0 GiB\n",
+  "storage_policy_sha256": "20615bc03a101dc2e980497bc7db67d14eb1f250447bfb51a0ab7a092e5bca9c"
+}

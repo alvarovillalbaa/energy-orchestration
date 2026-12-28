@@ -1,0 +1,10 @@
+{
+  "study": "en03/thermal-pv-grid-charge-energy/1.0.0",
+  "surplus_receipt_sha256": "9cb310acad5e6fb10271397cd7c5590959653a371d2dbf8e52a8db04391f72fc",
+  "site_paths": 675,
+  "clock_seconds": 10,
+  "cap_interpolation": {"assisted_minimum": "0", "midpoint": "1/2", "surplus_minimum": "1"},
+  "physics": "Preserve the measured PV order, authored wind and site loads, all three thermal paths, the 2 kWh store with 1 kWh opening and terminal floor, 3 kW converter, and 90 percent efficiency each way. Serve load first with local generation then direct grid import up to the cap. At unmet positive load the battery must discharge exactly the deficit. At other slots local surplus charges first up to the remaining converter limit, and optional grid charging uses only the remaining converter and import headroom. Allow curtailment, with no battery export or simultaneous battery charge and discharge.",
+  "objective": "Minimize cumulative AC energy from the grid into battery charging over each complete two-day window. Compare the previous assisted minimum, the exact arithmetic midpoint of the two caps and the previous surplus-only minimum for each path. Total grid import includes both direct import and this minimum charging energy. Keep exact stock feasibility and minimum-energy evidence and compare the two reshaped thermal paths with the original within each date pair and scenario at the corresponding cap family.",
+  "limits": "Each cap interpolates within that path's own bounds. The study is retrospective with full foresight and external opening stock. Grid-charging energy is an AC energy budget, with constant price per stored unit in the optimization. It is not a tariff result, physical dispatch permission, evidence of aggregate feeder limits in an actual site, or a claim about unseen days."
+}

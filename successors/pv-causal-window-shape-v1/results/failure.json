@@ -1,0 +1,19 @@
+{
+  "version": "en03/pv-causal-window-shape/1.0.0",
+  "status": "FAILED",
+  "exit_code": 1,
+  "freeze_sha256": "9bc2b6d3a68ef5de9239bef59d8ba9b1ef4a4505032509511157d64f3e3670a7",
+  "first_attempt_sha256": "d3b4068ed4cf28a17e8ea1662d9a39804869b823376d59cfaa97ae110613d617",
+  "failure": {
+    "phase": "June calibration, first candidate",
+    "frame": "run.py:88",
+    "type": "KeyError",
+    "key": "served_Wh",
+    "cause": "Aggregate iterated characters of a date instead of metric keys of that date's ledger."
+  },
+  "retained_outcomes": {
+    "calibration_selection": false,
+    "holdout_results": false
+  },
+  "correction": "../../pv-causal-window-shape-v1.0.1/README.md"
+}

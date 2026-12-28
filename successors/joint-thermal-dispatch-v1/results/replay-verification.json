@@ -1,0 +1,49 @@
+{
+  "FND01_schema_record": {
+    "path": "docs/results/2026/11-17/joint-thermal-interchange-verification.json",
+    "sha256": "361e041c02258fd54eef183f3972c925e7e1756aad4d497c3291b7474e9b0bfb"
+  },
+  "first_envelope_sha256": "1137add15f9919b02a0cb41f5456ca3ec6f07d7bbdddaebb8c1efc448676be90",
+  "first_study_sha256": "280171031213d53cccff2e4e8bb1c01d8835dfd614dbc66628a7e89d5917edd5",
+  "frozen_files_unchanged": 9,
+  "independent_capture_record": {
+    "path": "docs/results/2026/11-17/joint-thermal-capture-v1-verification.json",
+    "sha256": "0f56118934a14c1dea9cdd5c1edddf790d1f7938d491a98a34e43c4f558a4b43"
+  },
+  "isolated_intake": {
+    "copied_source": false,
+    "fresh_environment": false,
+    "harness": "docs/results/2026/11-17/check_joint_thermal_intake_isolated.py",
+    "harness_sha256": "015957a460c4e71b5bc98d255418ebebc9aa00f27483eddc7bc24923a929cf94",
+    "isolated_python_flags": [
+      "-I",
+      "-B"
+    ],
+    "kernel_sandbox": false,
+    "native_src_and_consumer_path_only": true,
+    "optimization_rerun": false,
+    "sibling_model_imports": false,
+    "socket_DNS_API_denial": true,
+    "status": "PASS_IN_PLACE_INTAKE_ONLY",
+    "working_directory": "temporary directory"
+  },
+  "recorded_at": "2026-11-17T00:02:59.462538+00:00",
+  "replays": [
+    {
+      "exact_first_JSON_bytes": true,
+      "exit_code": 0,
+      "python": "3.12.14",
+      "tool_session_id": 4381
+    },
+    {
+      "exact_first_JSON_bytes": true,
+      "exit_code": 0,
+      "python": "3.11.16",
+      "tool_session_id": 62235
+    }
+  ],
+  "run_id": "87f8083486aabb1496bb0130ff80761bc3211a3b412b35d7479f337f19404db4",
+  "scope": "Read-only complete first scientific JSON byte replay and explicit domain/source/payload envelope checks; not fresh installation or source export.",
+  "temporary_resources": "Firstcapture temporary stderr fileclosed/removed; allmain/replayexecsessions terminal; no installs/copies.",
+  "upstream_generator_boundary": "EN04 regeneration/reference replay verified only onPython3.12.14; no crossinterpreter generator claim."
+}

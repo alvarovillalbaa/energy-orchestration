@@ -1,0 +1,101 @@
+{
+  "CSV": {
+    "shared-prefix-summary.csv": {
+      "data_rows": 4,
+      "sha256": "bfa3ca079135cf5d1f7f517f7fd44bedfe02b9092c237c42e47d664c00fc0d92"
+    },
+    "shared-prefix-trajectories.csv": {
+      "data_rows": 16,
+      "sha256": "cf9765588de7ab0513cd41d6910b382189392cfa7b7eecfff31ac5cb3943f820"
+    }
+  },
+  "authored_branch_weights_exact": [
+    "1/2",
+    "1/2"
+  ],
+  "compressed_scientific_bytes": 3250320,
+  "counts": {
+    "attaining_trajectories": 9,
+    "exact_bus_quarters_checked": 1728,
+    "infeasible_trajectory_rows": 7,
+    "maximum_thermal_discrepancy": 3.217839005503149e-14,
+    "nonanticipating_prefix_pairs": 2,
+    "thermal_hours_checked": 432,
+    "thermal_scalar_comparisons": 6498
+  },
+  "decimal_columns_are_rounded_presentation_only": true,
+  "grouped_exact_prefix_applications": 894486,
+  "mean_terminal_checks": 70,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "pins": {
+    "freeze.json": "f877a03be4481791cacfc44f086ba2250178e646e25c6a077b066ae7255134b8",
+    "results/independent.json": "ca62ced7f6694c8fc4763a83adf4933eeee19fe18a1c20e632970d5533b297a4",
+    "results/study.json": "8e388e7ab1fbebe1c133f21bc483a2b2cef4d682bfac7f028793f3b923d39a46",
+    "source-binding.json": "cc67bbd515e69a3e85bbe21e586ca240f44395a630be7f7a099deeedba2bbe46"
+  },
+  "prefix_certificates": 6,
+  "source_tails_globally_recomputed": false,
+  "status": "PASS",
+  "summary": [
+    {
+      "arm": "continuous_inventory",
+      "causal_expected_import_kwh": {
+        "$q": "166364480621239943035915413627579088099782167705535/2923003274661805836407369665432566039311865085952"
+      },
+      "causal_expected_import_kwh_rounded6": "56.915598",
+      "grid_limit_kw": 4,
+      "oracle_expected_import_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "oracle_expected_import_kwh_rounded6": "56.793150",
+      "perfect_information_value_kwh": {
+        "$q": "2205840740081513/18014398509481984"
+      },
+      "perfect_information_value_kwh_rounded6": "0.122449",
+      "status": "PAIRED_OPTIMA"
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "causal_expected_import_kwh": {
+        "$q": "9411434503433779570195454133685551142302794620763/164418934199726582354396464410915924500742668288"
+      },
+      "causal_expected_import_kwh_rounded6": "57.240576",
+      "grid_limit_kw": 4,
+      "oracle_expected_import_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "oracle_expected_import_kwh_rounded6": "57.118127",
+      "perfect_information_value_kwh": {
+        "$q": "2205840740081513/18014398509481984"
+      },
+      "perfect_information_value_kwh_rounded6": "0.122449",
+      "status": "PAIRED_OPTIMA"
+    },
+    {
+      "arm": "continuous_inventory",
+      "causal_expected_import_kwh": null,
+      "causal_expected_import_kwh_rounded6": null,
+      "grid_limit_kw": 2,
+      "oracle_expected_import_kwh": null,
+      "oracle_expected_import_kwh_rounded6": null,
+      "perfect_information_value_kwh": null,
+      "perfect_information_value_kwh_rounded6": null,
+      "status": "INFEASIBLE_SUPPORT"
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "causal_expected_import_kwh": null,
+      "causal_expected_import_kwh_rounded6": null,
+      "grid_limit_kw": 2,
+      "oracle_expected_import_kwh": null,
+      "oracle_expected_import_kwh_rounded6": null,
+      "perfect_information_value_kwh": null,
+      "perfect_information_value_kwh_rounded6": null,
+      "status": "INFEASIBLE_SUPPORT"
+    }
+  ],
+  "verified_prefix_quarter_transforms": 21552,
+  "version": "en03/shared-prefix-dispatch/1.0.0"
+}

@@ -1,0 +1,12 @@
+{
+  "version": "en03/continuous-import-optimum/1.0.3",
+  "stage": "Verification resource successor over the unchanged six v1.0.1 condition certificates; no new confirmation",
+  "question": "The unchanged complete-graph imported-energy optimum question",
+  "source_binding": "source-binding.json",
+  "deviation": "v1.0.2 passed the complete first condition, then the second independent certificate verification reached its 120 s wall allowance. Preserve that failure. The new verification function is AST-equivalent to the old function except for the declared timeout constant and error text.",
+  "changed_resource_limit": {"independent_condition_wall_s": 240, "parent_wall_s": 120},
+  "unchanged": ["primary optimizer and all scientific payload bytes", "all six conditions and both arms", "every polygon, coverage, lower-bound, attainment, lattice and witness obligation", "numeric thresholds and typed exact witness objective", "primary condition 120s, complete phase 900s, compressed science 16MiB and expanded condition 64MiB"],
+  "verification": "Check equivalence of the complete condition proof function before freezing. Audit all six full certificates, then replay the unchanged source study and corrected audit sequentially on existing Python 3.11 and 3.12 runtimes.",
+  "resource_scope": "No dependency installation, source tree copy, duplicated condition certificate or changed Storage Guard. Only the independent verifier receives more wall time; the total audit phase remains bounded at 900s.",
+  "limits": "Only the registered finite thermal graph, quarter-hour real-coefficient battery and perfect invented forcing. No physical validation, continuous thermal optimum, forecast skill, empirical saving, new observations, untouched confirmation or operating authority. Source export and fresh installation remain storage-gated."
+}

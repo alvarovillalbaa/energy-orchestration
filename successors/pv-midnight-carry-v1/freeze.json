@@ -1,0 +1,12 @@
+{
+  "before_first_midnight_comparison": true,
+  "files_sha256": {
+    "README.md": "add3118dacee25ac8ed37066e4c12b314aa85777327f56bf7f01e554438a30a7",
+    "chronology.py": "0aac4651b61233fde4ea6680c7d17c23cf749b9339aa54ae7ca12578610af2e9",
+    "protocol.json": "e2da0b1061545d5e0cc27d8faea72aaf276d4fd4d50d3cbc7a09c6d6aed93007",
+    "run.py": "f402aea9f185c0c156726f1f48e40c72aafb2be94cbcaea083e9c893e4aa62f4",
+    "sweep.py": "ee50e1a23ce518a7fd19adf62b2ce83df39187bbe4c0f5844e66a00c4cd776ce",
+    "tests/test_midnight.py": "366525b96466c3d0da21aa3ca34c3652053b44f45b722cbaa3f39aaa1c68f3c7"
+  },
+  "version": "en03/pv-midnight-carry/1.0.0"
+}

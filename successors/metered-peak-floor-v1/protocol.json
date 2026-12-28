@@ -1,0 +1,17 @@
+{
+  "version": "en03/metered-peak-floor/1.0.0",
+  "question": "How much does preserving stored energy when a daily peak is already incurred improve causal peak attainment on the same measured household runs?",
+  "registration": "Freeze the threshold rules and peak feedback before their comparison on previously exposed household data. Preserve the exact earlier input and eligibility boundary.",
+  "parent_files_sha256": {
+    "freeze.json": "d5bde5c57be7d1bc86e57c75a9be521a5d2008d7b64a0162dd2c01ed0b093e11",
+    "results/study.json": "0099c6bd1476b2455cb34efa6c44e98bb3036cc8a1aab4566b015038e4f1aeff",
+    "results/audit.json": "42ad0cd196c6a0481ea309b1c539916a8fcbbf335a5099d9832c41a051ae8573"
+  },
+  "parent_owner_receipt_sha256": "7d8f3be9ca694320b2ce331315955e919208549bdc5af133be840bf506102c6e",
+  "thresholds": ["self_consumption", "previous_day_threshold", "same_day_running_threshold"],
+  "threshold_information": "Self-consumption requests zero net import. The previous-day target uses 80 percent of the preceding complete day's uncontrolled peak, with the inherited initial threshold on the first day of each run. The same-day running target is 80 percent of the largest uncontrolled import observed so far that day, including the current hour. All retain the parent's ideal current-hour average available to actuation. None receives a future reading or today's eventual peak.",
+  "peak_feedback": "For a matched threshold rule, set the effective target to the maximum of the ordinary threshold and the largest controlled import already incurred since midnight. Charge from actual surplus exactly as before. Discharge only toward this effective target, with identical stored-energy, power and no-export constraints. Reset the peak at each UTC midnight and carry stock across complete consecutive days.",
+  "configuration": "Use the parent's 1, 2 and 5 kWh capacities, 1 kW limit, 90 percent one-way efficiencies, consecutive complete runs, initial empty stock and exact 20 percent final realized daily peak target. Keep zero-baseline days for stock carry. Retrospectively certify terminal-empty comparability by omitting part of prior accepted charging without changing any discharge. Report raw terminal stock.",
+  "scoring": "Reproduce the two inherited rule traces and exact overnight bound. At each interval verify that peak feedback preserves at least as much stock and that its realized daily peak so far is no higher than under the paired rule. Report daily improvements, exact target hits, signed power reductions and charge, discharge and conversion losses. Compare pooled and per residence. The primary capacity is 2 kWh.",
+  "limits": "Mathematical guarantee for this continuous, hourly, independent net-profile model and shared uncontrolled threshold tape. Input profiles are measured. Counterfactual dispatch, hourly observation, fixed battery efficiency, power, capacity and independent net load are modeled. Subhour demand, other objectives, meter latency and field control remain open."
+}

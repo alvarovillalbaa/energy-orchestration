@@ -1,0 +1,29 @@
+{
+  "version": "en03/posterior-closure/1.0.0",
+  "question": "Can all ten remaining interval gaps of the accepted full-support posterior value be closed exactly over the whole[0,1] in both unchanged battery domains?",
+  "registration": "Local source/code/theory/authored controls freeze before the first additional-oracle matrix. All source outcomes exposed;no external preregistration,independent empirical confirmation or novelty claim.",
+  "source_protocol": "successors/noisy-signal-v1/resource-v1.0.1/protocol.json",
+  "source_oracle_weights": 13,
+  "source_policy_vectors": 16,
+  "source_cover_intervals": 59,
+  "source_exact_intervals": 49,
+  "discovery": "Start with all13accepted oracles and16source policy vectors;do not re-solve or copy their complete pools. Continue the same largest-positive-gap endpoint rule over both domains;ties smaller posterior,then earlier domain. Each additional oracle solves both full-support battery domains. Stop at exact zero gaps everywhere,16additional queries or insufficient room to reserve one complete2MiBcompressed pool. All calls,partial outcomes and remaining gaps retained.",
+  "maximum_additional_oracles": 16,
+  "new_compressed_pool_cap": 16777216,
+  "single_compressed_pool_cap": 2097152,
+  "single_pool_bytes_cap": 16777216,
+  "refinement_seconds_cap": 3600,
+  "maximum_new_evidence_bytes": 25165824,
+  "primary": "Same pinned exact weighted-terminal intersection,24hprefix planner and attaining48hbranch reconstruction;source frontier constructs lower chords and the feasible-policy upper envelope. No source planner,model or tolerance change.",
+  "audit": "Separate inherited polygon/lattice Bellman audit of every new complete prefix;direct weighted support intersections,full carried-state path/bus checks and private Decimal thermal replay. Independent source audit enumerates affine breakpoints and adaptive choices. Old13global prefix proofs are reopened by complete hashes and reused as accepted evidence,not globally regenerated or counted as new solves.",
+  "support": "Unchanged full-support feasible set even at posterior p=0or1. Literal perfect-signal support reduction stays separately evaluated. Preserve all24registered summary roles,24joint masses,8oracle marginals,2kWcold-support negatives and warm continuous-only marginal.",
+  "interpretation": "Exactly closed means lower and feasible upper affine functions coincide throughout every covering interval for both domains;positive gaps remain bounded and unresolved. Equality of two battery-domain value functions is claimed only if the complete certified functions agree. No complete enumeration of all optimal policies or empirical forecasting claim.",
+  "failure_policy": "Exclusive first capture,complete pool bytes and refusals preserved. No overwrite,resume from a guessed handle or outcome-based change to the frozen algorithm/caps. Scientific changes need a successor/deviation. No installation,source-tree copy or reserve exception.",
+  "limits": [
+    "Reused invented two-future support,authored priors/channel reliability and exact rounded battery coefficients;zero new physical measurements or empirical forecast calibration.",
+    "Global optimum is conditional on the finite admitted thermal graph and each declared battery domain,not continuous physical equipment or an arbitrary forecast distribution.",
+    "A full-support zero objective weight does not remove that branch's service constraints. Perfect-signal endpoint and support limits stay distinct.",
+    "Native integer simulator,EN05whole-site feedback admission,hardware,electrical operating authority,source export/fresh installation and recovered-laptop reconciliation remain separate gates.",
+    "Source thirteen prefix proofs and suffixes remain bound accepted evidence. New complete proofs verify numerical/model statements,not source authenticity,physical adequacy or independent empirical confirmation."
+  ]
+}

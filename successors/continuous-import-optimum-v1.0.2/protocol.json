@@ -1,0 +1,11 @@
+{
+  "version": "en03/continuous-import-optimum/1.0.2",
+  "stage": "Audit arithmetic correction; reuse all six immutable v1.0.1 condition certificates, not new confirmation",
+  "question": "The unchanged six-condition complete-graph imported-energy optimum question",
+  "source_binding": "source-binding.json",
+  "deviation": "v1.0.1 captured all six certificates but its independent witness objective sum used imported_kw / 4. An integer zero became float 0.0 and contaminated the exact lattice-arm sum. Preserve its failed audit; convert each already exact integer or Fraction to Fraction before dividing, and reject floating witness coefficients.",
+  "unchanged": ["all frozen primary optimizer and value-function bytes", "every captured scientific value, complete condition and both arms", "all source protocols, resources, numeric thresholds and complete polygon proof obligations", "the 16 MiB successor compressed allocation and 120s-per-condition checker limit"],
+  "verification": "Freeze source, source binding, retained first failures and type controls before the corrected full audit. Recheck the complete six-condition Bellman certificates, exact lattice recurrence and every attaining witness. Replay the source study and corrected audit on existing Python 3.11 and 3.12 runtimes, sequentially.",
+  "resources": "No dependency, installation, source tree copy, new scientific certificate copy or revised optimization. Read retained payloads in place; bounded audit and descriptive outputs only.",
+  "limits": "Exact optimum only of the finite thermal graph with quarter-hour real-coefficient battery and perfect invented forcing. No continuous thermal or physical plant optimum, empirical validation, current operating authority, new observation or untouched confirmation. First source export and fresh installation remain storage-gated."
+}

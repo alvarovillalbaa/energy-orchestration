@@ -1,0 +1,28 @@
+{
+  "command": [
+    "python3.12",
+    "-B",
+    "successors/joint-thermal-dispatch-v1/study.py",
+    "run",
+    "--admission",
+    "../demand-flexibility/successors/thermal-transition-admission-v1/results/admission.json",
+    "--seal",
+    "successors/joint-thermal-dispatch-v1/input-seal.json",
+    "--seal-sha256",
+    "3355880868f03baed70cca2d52287540080bd32f7e20eea4d783f3fc85b32898",
+    "--decision-time",
+    "2026-01-01T00:00:00Z",
+    "--out",
+    "successors/joint-thermal-dispatch-v1/results/study.json"
+  ],
+  "completed_at_utc": "2026-11-16T23:52:59.819542+00:00",
+  "elapsed_seconds_metadata_only": 31.39259241698892,
+  "exit_code": 0,
+  "first_study_written": true,
+  "scope": "First registered6condition/12row capture; raw stdout/errors retained. Timing is verification metadata, not a model/controller input.",
+  "source_freeze_sha256": "44110ad78fe79cdfb466379d5e52c0eb487df09db7a1ced06dee5d635cd43979",
+  "source_or_protocol_mutated": false,
+  "started_at_utc": "2026-11-16T23:52:28.430001+00:00",
+  "stderr": "",
+  "stdout": "{\"progress\": {\"grid_limit_kw\": 4.0, \"scenario_id\": \"heating-mild\", \"state\": \"processing\"}}\n{\"progress\": {\"grid_limit_kw\": 4.0, \"scenario_id\": \"heating-mild\", \"state\": \"selected_paths_executed\"}}\n{\"progress\": {\"grid_limit_kw\": 2.0, \"scenario_id\": \"heating-mild\", \"state\": \"processing\"}}\n{\"progress\": {\"grid_limit_kw\": 2.0, \"scenario_id\": \"heating-mild\", \"state\": \"complete_finite_graph_infeasible\"}}\n{\"progress\": {\"grid_limit_kw\": 4.0, \"scenario_id\": \"heating-cold\", \"state\": \"processing\"}}\n{\"progress\": {\"grid_limit_kw\": 4.0, \"scenario_id\": \"heating-cold\", \"state\": \"selected_paths_executed\"}}\n{\"progress\": {\"grid_limit_kw\": 2.0, \"scenario_id\": \"heating-cold\", \"state\": \"processing\"}}\n{\"progress\": {\"grid_limit_kw\": 2.0, \"scenario_id\": \"heating-cold\", \"state\": \"complete_finite_graph_infeasible\"}}\n{\"progress\": {\"grid_limit_kw\": 4.0, \"scenario_id\": \"heating-warm\", \"state\": \"processing\"}}\n{\"progress\": {\"grid_limit_kw\": 4.0, \"scenario_id\": \"heating-warm\", \"state\": \"selected_paths_executed\"}}\n{\"progress\": {\"grid_limit_kw\": 2.0, \"scenario_id\": \"heating-warm\", \"state\": \"processing\"}}\n{\"progress\": {\"grid_limit_kw\": 2.0, \"scenario_id\": \"heating-warm\", \"state\": \"selected_paths_executed\"}}\n{\"error_conditions\": 0, \"finite_graph_infeasible_rows\": 4, \"full_service_rows\": 8, \"processed_rows\": 12, \"run_id\": \"87f8083486aabb1496bb0130ff80761bc3211a3b412b35d7479f337f19404db4\"}\n"
+}

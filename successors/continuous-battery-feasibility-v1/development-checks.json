@@ -1,0 +1,61 @@
+{
+  "development_evidence": {
+    "docs/results/2026/11-17/continuous-battery-checker-development.json": "bddbb28175b6b9d7110df8cd64f4f1e3f8fd977e06c6b693b3c56b321302c8fa",
+    "docs/results/2026/11-17/continuous-battery-initial-development-checks.json": "2c3104fb073e09e4dc7dd5ca4a24450ba38d326bc314f89e5634224c99dcba8d",
+    "docs/results/2026/11-17/continuous-battery-storage-gate.json": "f3d068336631a27a5c55757919ed2392768a956fe4020dccd9bd896488ab467a"
+  },
+  "focused_tests": {
+    "Python3.11.16": "PASS at final candidate",
+    "Python3.12.14": "PASS at final candidate",
+    "methods": 16
+  },
+  "independent_review": {
+    "checked_time_thermal_layers": 84,
+    "complete_suffix_paths": 50,
+    "exact_witness_quarters": 24,
+    "forward_membership_probes": 850,
+    "forward_prefix_oracle": "PASS both runtimes",
+    "path": "docs/results/2026/11-17/continuous-battery-feasibility-v1-independent-review.json",
+    "sha256": "861b34530f80951f21ea77e2d2146b344d5f1448c490270635e23f49064994b1"
+  },
+  "native_original_unit_tests": {
+    "methods": 13,
+    "source_unchanged": true,
+    "status": "PASS"
+  },
+  "pending": [
+    "Exclusive source freeze and first six-condition diagnostic",
+    "Independent captured-witness/certificate and actual FND payload checks",
+    "Complete first-byte replay on both runtimes",
+    "Copied source export/fresh install remains storage-gated; no source copies, extraction, install or new environment"
+  ],
+  "prefreeze_findings_and_corrections": [
+    "Initial test fixture attempted 1kWh discharge in one quarter, exceeding3kW before reaching curtailment check. Both failed outputs retained; fixture changed to .25kWh discharge. No algorithm change for this test error.",
+    "Independent review found full thermal replay of an already failed partial witness overwrote its original cause. Full replay now runs only for successful reconstruction; public manufactured regression preserves original cause and partial quarters.",
+    "Exactly four loaded frames now required per thermal edge; malformed empty blocks are errors rather than free transitions.",
+    "Public evaluation rechecks loaded implementation, predecessor and native/source contract bindings rather than relying only on cached imports."
+  ],
+  "recorded_at": "2026-11-17T00:33:27.151254+00:00",
+  "registered_first_result_present": false,
+  "scope": "Final pre-freeze development checkpoint; no full registered continuous-battery condition has been solved. Frozen v1 worlds and outcomes are already exposed; no independent confirmation claim.",
+  "site_input_generation": {
+    "conditions": 6,
+    "frames": 1152,
+    "reference": "Python3.12.14 pinned predecessor default_base_frames before full diagnostic",
+    "sha256": "fee0399cc3f40c087185816d17de0d397c1445e69ca048df536dedd57f07568a"
+  },
+  "source_dependency_probe": {
+    "bindings": 9,
+    "main_analysis_called": false,
+    "status": "PASS"
+  },
+  "source_sha256": {
+    "README.md": "55b2129f782449dc011ddde04306124cfddcb6e0e302c4374a4f08970ff0a077",
+    "protocol.json": "5b6fee848645aa46a7f64fc85978c4d997b840ef3452a209f4dac7e7c0efb847",
+    "reachability.py": "2f6ec5d0206530d332e8d07a34bdb28570f0272ae9fcdc7c78d607859dacd837",
+    "site-inputs.json": "fee0399cc3f40c087185816d17de0d397c1445e69ca048df536dedd57f07568a",
+    "study.py": "2665a90a99505325f3d4d53d7a98ac43b55deb6944d5d839e6c088db87768726",
+    "tests/test_reachability.py": "f3e4c7c87d619992b3f24715607bb4a1b6ef069b3fcc3dbd45f22b2e73526a6b",
+    "tests/test_study.py": "d8e98fa63be4ec07322c2674a2f29e843c71180ba0cf6cbe9f76b28aef14f22d"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "artifact_id": "EN-03:finite-support-causal:1.0.0:audit",
+  "artifact_type": "FiniteSupportCausalAudit",
+  "evidence_class": "derived",
+  "limitations": [
+    "Same exposed finite support with complete prior policy library. No new unknown future,measurement,untouched holdout or forecast-skill result.",
+    "Current-only execution replays inherited optima;global Bellman and full thermal equation certificates are bound prior evidence rather than newly recomputed.",
+    "Thermal-blind first-command obstruction applies to this finite graph and information contract,not general continuous thermal control or a physical plant.",
+    "Standalone exact-coefficient research runtime is not native continuous Simulator execution or actuation. No safety,operating,physical or empirical authority.",
+    "FND checks metadata and raw-byte integrity only,not source authenticity,physical validity or generalization.",
+    "No source-copy export,fresh installation,dependency or infrastructure change,publication or recovered-laptop integration."
+  ],
+  "payload_path": "successors/finite-support-causal-v1/results/independent.json",
+  "payload_schema": "en03/finite-support-causal-audit/1.0.0",
+  "payload_sha256": "28223204eb3c9472d701fdf076208258e8e49f7618677c5e430d0e445c7b215d",
+  "producer_version": "en03/finite-support-causal/1.0.0",
+  "project_id": "EN-03",
+  "provenance": {
+    "created_at": "2026-11-18T22:35:26.968007+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "sha256:bc919300136048b175271542fe6677344bc7a17d69aebdd03e2ea338f9478de1",
+    "source_refs": [
+      "urn:sha256:98ad55849502fcfdc5f8519edb57be3885f8d3b3d49bd9d8110683eea795cc1e"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy": "kWh",
+    "power": "kW",
+    "temperature": "degC"
+  }
+}

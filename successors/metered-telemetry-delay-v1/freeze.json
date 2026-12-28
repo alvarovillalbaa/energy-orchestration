@@ -1,0 +1,13 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "37db79b5daf1cd55e971559684023e52207aad404cad86e604ffdb52e321c627",
+    "local_audit.py": "dde205f06f0d4e96265c051428a378e078cb0a1ce06d6acc9987dd21f2b68719",
+    "protocol.json": "9f637cc0770b1e35f15da461339bd53cb1f8d64860eb7281020a8c3ec3486968",
+    "run.py": "36bb96acf9d07ebd07b86d3102afec0607e7447c1836b61528ef5ced927f5ffb",
+    "telemetry.py": "00651377504d05f76881b4f0f81013a4ded062ba4f5281299b8d103a1ab170f1",
+    "tests/test_latency.py": "38a4c2334e45e182564da8f87a0ca8485880bedbb0bad6c536ef802f88ee345d"
+  },
+  "recorded_at": "2026-11-25T05:59:34.498419+00:00",
+  "version": "en03/metered-telemetry-delay/1.0.0"
+}

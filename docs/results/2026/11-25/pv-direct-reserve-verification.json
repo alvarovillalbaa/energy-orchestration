@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "version": "en03/pv-direct-reserve/1.0.0",
+  "producer_version": "en01/pv-causal-bands/1.0.0",
+  "producer_result_sha256": "7432c706879510acbe63daf2ab058009f9890b9024bee782610e1b70cb204039",
+  "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+  "freeze_sha256": "4e447b80d064bb6864b0ac42076ccb9ebf3521747f254656a259be8c8e6733e4",
+  "first_attempt_sha256": "c698f2f744fdeaa712b6699890acebfe1ae8e4d495126de5c04c0e1af1c0e1d0",
+  "study_sha256": "ec91a7c76efa0939d3f6eea9a27447c6bbba4c0dba8f2899d0817469ab1276a0",
+  "scientific_checks": {
+    "reconciled_producer_calendar_days": 92,
+    "calibration_windows": 4303,
+    "out_of_scope_calibration_windows": 0,
+    "heldout_requirement_witnesses": 17781,
+    "active_holdout_windows": 9515,
+    "heldout_model_window_checks": 53343,
+    "primary_conditioned_meets_both_criteria": false,
+    "focused_checks": ["same terminal stock change with different required opening inventory", "physical caps", "path propagation", "exact median"]
+  },
+  "independent_audit": {
+    "script_sha256": "48875447734ae785568e15edf14a4e9866a9f5f6b7fa8d7ef867c076c03ae085",
+    "result_sha256": "d74f15736fc6c0a67a42f2a083c04ab034e7a1cc153bd5a4ebb329fe60188bf2",
+    "method": "Backward feasible inventory interval with free terminal stock",
+    "heldout_days": 62,
+    "heldout_model_windows": 53343
+  },
+  "byte_identical_capture_and_replay": ["Python 3.12 local", "Python 3.11 socket-and-DNS-denied cross-repository export"],
+  "gitless_export": {"files": 9, "bytes": 3451044, "network_denial_checks": 2, "producer_code_required": false},
+  "native_checks": {
+    "unit_tests_passed": 13,
+    "main_study_replayed": {"runs": 270, "failed_runs": 0, "decisions": 25920},
+    "git_diff_check": "PASS"
+  },
+  "boundary": "Modeled no-spill reserve requirements given archived per-bin AC means, finite power, fixed losses, a free terminal state and a separately chosen initial stock per five-minute window. Real converter dynamics, overnight stock and independent sites remain unverified."
+}

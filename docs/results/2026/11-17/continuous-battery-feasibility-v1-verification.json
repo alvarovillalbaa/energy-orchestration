@@ -1,0 +1,232 @@
+{
+  "FND01": {
+    "status": "PASS existing read-only validator structure/semantics/raw payload and both parents",
+    "tamper_rejections": 4
+  },
+  "binary64_support": {
+    "checker_sha256": "93989faaf4040b165a6c7b9ac5ec00555244be215e6c3c724d6f92a831beecf5",
+    "lattice_rounding": false,
+    "maximum_residuals": {
+      "battery_balance_kwh": 1.249000902703301e-16,
+      "full_delivery_kw": 0.0,
+      "site_balance_kw": 4.440892098500626e-16
+    },
+    "native_integer_validator_called": false,
+    "quarters": 960,
+    "result_sha256": "6e1334bf5024004815a627594fd276ab7049aae70be74454a0cf47ff23f965ee",
+    "scope": "Floating evaluation of retained rational continuous witnesses only; no native Simulator execution, new trajectory or physical validation.",
+    "status": "PASS_BINARY64_CONTINUOUS_EQUATION_SUPPORT",
+    "support_tolerance": 1e-09
+  },
+  "conditions": [
+    {
+      "grid_limit_kw": 4.0,
+      "non_lattice_boundary_states": 3,
+      "prior_lattice_feasible": true,
+      "scenario_id": "heating-mild",
+      "status": "continuous_battery_feasible"
+    },
+    {
+      "grid_limit_kw": 2.0,
+      "non_lattice_boundary_states": 85,
+      "prior_lattice_feasible": false,
+      "scenario_id": "heating-mild",
+      "status": "continuous_battery_feasible"
+    },
+    {
+      "grid_limit_kw": 4.0,
+      "non_lattice_boundary_states": 5,
+      "prior_lattice_feasible": true,
+      "scenario_id": "heating-cold",
+      "status": "continuous_battery_feasible"
+    },
+    {
+      "grid_limit_kw": 2.0,
+      "non_lattice_boundary_states": null,
+      "prior_lattice_feasible": false,
+      "scenario_id": "heating-cold",
+      "status": "continuous_battery_infeasible"
+    },
+    {
+      "grid_limit_kw": 4.0,
+      "non_lattice_boundary_states": 2,
+      "prior_lattice_feasible": true,
+      "scenario_id": "heating-warm",
+      "status": "continuous_battery_feasible"
+    },
+    {
+      "grid_limit_kw": 2.0,
+      "non_lattice_boundary_states": 10,
+      "prior_lattice_feasible": true,
+      "scenario_id": "heating-warm",
+      "status": "continuous_battery_feasible"
+    }
+  ],
+  "evidence": [
+    {
+      "bytes": 2127,
+      "path": "successors/continuous-battery-feasibility-v1/freeze.json",
+      "sha256": "a993b6bade313de408c3fcf81eb512c6297fb1c430629cd5555db84ff93f572d"
+    },
+    {
+      "bytes": 898543,
+      "path": "successors/continuous-battery-feasibility-v1/results/study.json",
+      "sha256": "6e1334bf5024004815a627594fd276ab7049aae70be74454a0cf47ff23f965ee"
+    },
+    {
+      "bytes": 1221,
+      "path": "successors/continuous-battery-feasibility-v1/results/study.json.artifact.json",
+      "sha256": "def11a73d542e6abc79af093cd01b8cbfadc46774fb8b9e549823619cbcece1a"
+    },
+    {
+      "bytes": 1302,
+      "path": "successors/continuous-battery-feasibility-v1/results/first-capture.json",
+      "sha256": "da80dafcb9a00935a9b22e81fcf118d1bf729ae5ac2e0eda1a068bb44d82d602"
+    },
+    {
+      "bytes": 1952,
+      "path": "successors/continuous-battery-feasibility-v1/results/replay-verification.json",
+      "sha256": "7fd8d3c2cee5b40cce01a366ba45d7fc6357124a126043a2214def1a29f490b2"
+    },
+    {
+      "bytes": 5338,
+      "path": "docs/results/2026/11-17/continuous-battery-feasibility-v1.md",
+      "sha256": "d0bf052946084489c0f4630d81974346f197c323b486d152c7db40a5b2bd3997"
+    },
+    {
+      "bytes": 8515,
+      "path": "docs/results/2026/11-17/continuous-battery-feasibility-v1-independent-review.json",
+      "sha256": "861b34530f80951f21ea77e2d2146b344d5f1448c490270635e23f49064994b1"
+    },
+    {
+      "bytes": 13303,
+      "path": "docs/results/2026/11-17/check_continuous_battery_reachability_v1.py",
+      "sha256": "8e1c5f0869f7269c260888675cb2897e45142521dbdf742c34ca4936a5f96a48"
+    },
+    {
+      "bytes": 32347,
+      "path": "docs/results/2026/11-17/check_continuous_battery_feasibility_v1.py",
+      "sha256": "e5f31928f0d2a9efd33685a4638ae3b2b42655be478ca0ec77e9511ce11ab33a"
+    },
+    {
+      "bytes": 3444,
+      "path": "docs/results/2026/11-17/continuous-battery-feasibility-v1-independent-check.json",
+      "sha256": "7d7a99a5cd23733ea2b58cea70b84e1339a3978b776bc749e6a4165ae2b7dc3f"
+    },
+    {
+      "bytes": 4807,
+      "path": "docs/results/2026/11-17/continuous-battery-feasibility-v1-check-capture.json",
+      "sha256": "130f5bc47e80184950c04c29bdee5feb40fd797cbb66ce6879ef2cc20e5d296c"
+    },
+    {
+      "bytes": 3270,
+      "path": "docs/results/2026/11-17/continuous-battery-checker-development.json",
+      "sha256": "bddbb28175b6b9d7110df8cd64f4f1e3f8fd977e06c6b693b3c56b321302c8fa"
+    },
+    {
+      "bytes": 4273,
+      "path": "docs/results/2026/11-17/check_continuous_battery_float_support_v1.py",
+      "sha256": "93989faaf4040b165a6c7b9ac5ec00555244be215e6c3c724d6f92a831beecf5"
+    },
+    {
+      "bytes": 663,
+      "path": "docs/results/2026/11-17/continuous-battery-float-support-verification.json",
+      "sha256": "e591d459a7374b6917db5ccaeb1512c1c6b1a3ca2490bbce5026a9c31b3f35cc"
+    },
+    {
+      "bytes": 2237,
+      "path": "docs/results/2026/11-17/continuous-battery-interchange-verification.json",
+      "sha256": "d2485dd309c46844b053de978e144ae282446d9bb2bed94ef35a3f5d8e81b900"
+    },
+    {
+      "bytes": 6114,
+      "path": "docs/results/2026/11-17/continuous-battery-initial-development-checks.json",
+      "sha256": "2c3104fb073e09e4dc7dd5ca4a24450ba38d326bc314f89e5634224c99dcba8d"
+    },
+    {
+      "bytes": 687,
+      "path": "docs/results/2026/11-17/continuous-battery-storage-gate.json",
+      "sha256": "f3d068336631a27a5c55757919ed2392768a956fe4020dccd9bd896488ab467a"
+    }
+  ],
+  "first_outcome": {
+    "control_authority": "none",
+    "empirical_validation": false,
+    "error_conditions": 0,
+    "feasible_conditions": 5,
+    "infeasible_conditions": 1,
+    "new_independent_confirmatory_units": 0,
+    "new_measurements": 0,
+    "processed_conditions": 6,
+    "run_id": "59aa80c481800b214cf8db9ede1566b2488f0203e6be9008710df58894262446",
+    "scheduled_conditions": 6
+  },
+  "goal_status": "active",
+  "independent_capture": {
+    "error_prefix_quarters_checked": 0,
+    "exact_bus_quarters_checked": 960,
+    "layer_state_equalities": 2016,
+    "maximum_thermal_discrepancy": 3.800625856119907e-14,
+    "quarter_preimages_checked": 43168,
+    "thermal_hours_checked": 240,
+    "thermal_scalar_comparisons": 3610
+  },
+  "paths_relative_to": "energy-orchestration owning repository",
+  "pre_capture_validation": {
+    "Python3.11.16": "PASS",
+    "Python3.12.14": "PASS",
+    "focused_test_methods": 16,
+    "independent_forward_oracle": {
+      "complete_suffix_paths": 50,
+      "exact_witness_quarters": 24,
+      "layer_state_sets": 84,
+      "membership_probes": 850,
+      "status": "PASS both runtimes"
+    },
+    "native_original_units": 13
+  },
+  "preservation": "Original finite failure and prior negative studies retained; no frozen scientific source or first result overwritten. Initial development fixture failure and partial-error-cause correction retained.",
+  "proof_limits": [
+    "Mild2kW has an exact continuous-inventory witness under the same finite thermal graph and coefficient values; exact rational extension is not identical native floating-point action operation order.",
+    "Cold2kW complete certificate excludes the required initial state only in this versioned model; physical and continuous-thermal feasibility remain unresolved.",
+    "Witness selection is deterministic feasibility, not energy/cost/peak optimization. No improved performance estimate or comparison against prior optimized objectives.",
+    "Continuous witness records never enter the integer-state native Simulator; float checks evaluate continuous equations within inherited support without lattice rounding.",
+    "Three reused invented worlds, zero new empirical observations or independent confirmatory units. Hashes do not authenticate underlying provenance.",
+    "Copied source-export/fresh-install execution remains storage-gated; no source copy, extraction, installation, new environment, hardware operation, commit, branch, push, PR or recovered laptop merge."
+  ],
+  "recorded_at": "2026-11-17T00:39:53.395834+00:00",
+  "replay": {
+    "complete_first_scientific_bytes": "PASS Python3.12.14 and3.11.16",
+    "run_ids_match": true,
+    "site_input_generation": "Python3.12.14 reference only; both replays consume pinned data"
+  },
+  "schema_version": "continuous-battery-owner-verification/1.0.0",
+  "scope": "One numerical battery-inventory refinement consuming unchanged EN04/EN05 artifacts; full research objective remains unfinished.",
+  "source_freeze": {
+    "dependencies": {
+      "docs/research/2026/2026-11-17/continuous-battery-domain-v1.md": "0df4f8f8203fa876599ff0d1ec58b986d82aebf9652d93fc72f73fd02e58238a",
+      "src/energy_orchestration/__init__.py": "e87084260481543ebca7732b7dd73ff43a15138838677c6e843897aa6f025385",
+      "src/energy_orchestration/model.py": "4e7edadea0cbaefff18b01c7a97e8bce7cdba6ede8f45aaf620222ca2a060eac",
+      "src/energy_orchestration/physics.py": "749a7a87df9afcbb527e3acfe78c2004c0dd4169e60c91d609a9ac5bccd1b0be",
+      "src/energy_orchestration/simulator.py": "a95ecf229d65941da1baf3e1b03813367a809977a034f470f4dd04ae4151e0a0",
+      "successors/joint-thermal-dispatch-v1/freeze.json": "44110ad78fe79cdfb466379d5e52c0eb487df09db7a1ced06dee5d635cd43979",
+      "successors/joint-thermal-dispatch-v1/input-contract.json": "2d83744cb548557defbb26908a1e5d3f126db6e99364c088f4364a42fd16466e",
+      "successors/joint-thermal-dispatch-v1/input-seal.json": "fa11b5616b4b38fc0e9a172caf3bb9d7126778df60e23fc2b998448fed9c465c",
+      "successors/joint-thermal-dispatch-v1/optimizer.py": "567a325d9f558781795fa1d33488adad2b4d5d7f6d2702e8a63b65aca7923e7a"
+    },
+    "frozen_dependencies_unchanged": 9,
+    "frozen_stage_files_unchanged": 8,
+    "sha256": "a993b6bade313de408c3fcf81eb512c6297fb1c430629cd5555db84ff93f572d",
+    "stage_files": {
+      "README.md": "55b2129f782449dc011ddde04306124cfddcb6e0e302c4374a4f08970ff0a077",
+      "development-checks.json": "bb7bb61ecd2325a80b0b5d7165c33e4a1c782d431e5db4516d5cec1fc7baf794",
+      "protocol.json": "5b6fee848645aa46a7f64fc85978c4d997b840ef3452a209f4dac7e7c0efb847",
+      "reachability.py": "2f6ec5d0206530d332e8d07a34bdb28570f0272ae9fcdc7c78d607859dacd837",
+      "site-inputs.json": "fee0399cc3f40c087185816d17de0d397c1445e69ca048df536dedd57f07568a",
+      "study.py": "2665a90a99505325f3d4d53d7a98ac43b55deb6944d5d839e6c088db87768726",
+      "tests/test_reachability.py": "f3e4c7c87d619992b3f24715607bb4a1b6ef069b3fcc3dbd45f22b2e73526a6b",
+      "tests/test_study.py": "d8e98fa63be4ec07322c2674a2f29e843c71180ba0cf6cbe9f76b28aef14f22d"
+    }
+  },
+  "status": "PASS_AT_RECORDED_SOURCE_FIRST_RESULT_AND_CERTIFICATE_HASHES"
+}

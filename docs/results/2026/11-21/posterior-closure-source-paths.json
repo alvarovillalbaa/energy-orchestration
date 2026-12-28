@@ -1,0 +1,19 @@
+{
+  "branch_paths_rechecked": 32,
+  "checks": {
+    "exact_bus_quarters_checked": 6144,
+    "thermal_hours_checked": 1536,
+    "thermal_scalar_comparisons": 23104
+  },
+  "literal_readback": {
+    "accepted": "8382213f2618c977bbd34f2b4e47b063e30b4c4eb87e5fd0de59f678e10eba41",
+    "missing_characters": 12,
+    "rejected": "8382213f2618c977bbd34f2b4c4eb87e5fd0de59f678e10eba41"
+  },
+  "new_policies_rechecked": 0,
+  "old_policies_rechecked": 16,
+  "physical_validation": false,
+  "policies_rechecked": 16,
+  "reused_not_new_observations": true,
+  "status": "PASS"
+}

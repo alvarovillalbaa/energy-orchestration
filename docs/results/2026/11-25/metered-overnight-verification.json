@@ -1,0 +1,51 @@
+{
+  "counts": {
+    "complete_days": 627,
+    "longest_run_days": 167,
+    "positive_peak_days": 623,
+    "runs": 27,
+    "site_days": 1098,
+    "unavailable_days": 471
+  },
+  "files_sha256": {
+    "energy-orchestration/docs/results/2026/11-25/metered-overnight-development-corrected.json": "56514534e74f7c98364737212d2941b7d1d9decb5e9f2f999714964960aeaa06",
+    "energy-orchestration/docs/results/2026/11-25/metered-overnight-development.json": "00cec4345cbf6225436503aa0bc265dc516b9d6d3d33885f3e4da134cffb1253",
+    "energy-orchestration/docs/results/2026/11-25/metered-overnight-findings.md": "86946d09531ad15892d7416c85e2edfb143e68dbe051750881d3895eb16bccb1",
+    "energy-orchestration/docs/results/2026/11-25/metered-overnight-first-corrected.json": "592e0394deb7fd8ae44f611c43602dd2387f7dd38b7993f494b33f0bfa06fa68",
+    "energy-orchestration/docs/results/2026/11-25/metered-overnight-first.json": "f90d218bb0059c6f896fd04d08b3cef1b3825fac21976db47c90bfb1cfb26df9",
+    "energy-orchestration/docs/results/2026/11-25/metered-overnight-native.json": "c47e1d1f6fcc874353c544091107b3347452cc550c803b1a97049a1f00444d21",
+    "energy-orchestration/docs/results/2026/11-25/metered-overnight-python311.json": "074f0ec06d641cab24afae2137cbbdd9625e3c4439882549a21dfe7bf280846c",
+    "energy-orchestration/docs/results/2026/11-25/metered-overnight-python312.json": "66a1e2f9c5d16e62bafe83f1fafda17f499beb83ce6c77f673d9917b90303219",
+    "energy-orchestration/docs/results/2026/11-25/metered-overnight-workspace.json": "bf9a6353ad30f0090548dbd1c4391163a16218989db26555345b8069877ea03c",
+    "energy-orchestration/successors/metered-overnight-v1.0.1/README.md": "b0556482547e8c10244d0957e4bc3cc603ea23e0ba2e2b3792552623106d9daf",
+    "energy-orchestration/successors/metered-overnight-v1.0.1/deviation.md": "9979ca033da06e98e71a6ce4affddfef2cbd4d7e15c3c210e8674a9b74c8d7be",
+    "energy-orchestration/successors/metered-overnight-v1.0.1/freeze.json": "d5bde5c57be7d1bc86e57c75a9be521a5d2008d7b64a0162dd2c01ed0b093e11",
+    "energy-orchestration/successors/metered-overnight-v1.0.1/protocol.json": "2782bd551f5b68a0513da365b27503886c83e77011b78074613ad8a0ef6b21be",
+    "energy-orchestration/successors/metered-overnight-v1.0.1/results/audit.json": "42ad0cd196c6a0481ea309b1c539916a8fcbbf335a5099d9832c41a051ae8573",
+    "energy-orchestration/successors/metered-overnight-v1.0.1/results/first-attempt.json": "70c9928a015958238bc9f9c75114673d71a37c1682175138bbce2272ca17ede0",
+    "energy-orchestration/successors/metered-overnight-v1.0.1/results/study.json": "0099c6bd1476b2455cb34efa6c44e98bb3036cc8a1aab4566b015038e4f1aeff",
+    "energy-orchestration/successors/metered-overnight-v1.0.1/run.py": "0ddab7d93b6f1477ee62140dca3b93e31a9d795395fd07e5452b607e4148d729",
+    "energy-orchestration/successors/metered-overnight-v1/README.md": "176b243703eaac3028832438d929ff5caa418c02832f2ad50e2557b2d156cde8",
+    "energy-orchestration/successors/metered-overnight-v1/dispatch.py": "bc4fcdf4e74c034efbc2b68b1add6d22dfcf3892f3414e0646cfbbcce5da76e6",
+    "energy-orchestration/successors/metered-overnight-v1/freeze.json": "f2be159eba31492be3c7eea49589d18fd14052cf406c801e87beb07e95fe7afb",
+    "energy-orchestration/successors/metered-overnight-v1/overnight_audit.py": "d830d13bcf145c3565d9b90884ef39c0d4c3c99de05f9e68fa7e50af295bf8cd",
+    "energy-orchestration/successors/metered-overnight-v1/protocol.json": "fcc5882037ef2921239f0602f8d5a6b5b0dbf8752e735447ef98bd214f648ad0",
+    "energy-orchestration/successors/metered-overnight-v1/results/first-attempt.json": "2ae477c5db9a5c462d65913d7cd418e40d8bcbe194cbcf22ae1b15843151b272",
+    "energy-orchestration/successors/metered-overnight-v1/run.py": "284ba2100e6cb4e73464c122c5858bd57c9a602e50400279e40046ea197efced",
+    "energy-orchestration/successors/metered-overnight-v1/source.py": "024ba036a660a10d0cb37b46ac77b7c4b47c7f0bc717de4f3212ae9d71649185",
+    "energy-orchestration/successors/metered-overnight-v1/tests/test_overnight.py": "a5bb38a01804802eb4ac316b1155a7e547dd1cc9ea0f1d99eee869192c46b67b"
+  },
+  "freeze_sha256": "d5bde5c57be7d1bc86e57c75a9be521a5d2008d7b64a0162dd2c01ed0b093e11",
+  "fresh_installation": false,
+  "metered_profiles": true,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "operating_dispatch_qualified": false,
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 1644,
+  "scientific_sha256": {
+    "audit": "42ad0cd196c6a0481ea309b1c539916a8fcbbf335a5099d9832c41a051ae8573",
+    "study": "0099c6bd1476b2455cb34efa6c44e98bb3036cc8a1aab4566b015038e4f1aeff"
+  },
+  "status": "PASS"
+}

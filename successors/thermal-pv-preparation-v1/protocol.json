@@ -1,0 +1,8 @@
+{
+  "study": "en03/thermal-pv-preparation/1.0.0",
+  "parent_receipt_sha256": "4d50d771ace97e664731d4e9dab45575bf9974b9a976c314cea35c4fa156b531",
+  "preparation": "Use the preceding calendar date only if that complete solar profile is already admitted by EN-01 in a pair with the treatment's first date. The modeled baseline load and wind from the first 96 quarters repeat on the preparation day. Start with 1 kWh at the chosen quarter boundary and serve every remaining preparation quarter. Align by relative clock and carry only the battery stock between the preparation day and the original two treatment days.",
+  "primary": "For all 97 possible start boundaries on each eligible preparation day, determine whether the inherited treatment opening stock is reachable at the exact same grid cap. Return the least joint capacity, preserving the inherited minimum treatment capacity. Compare the matched baseline cap and design with each scenario's fixed cap and common design. Report latest starts both with the inherited capacity and allowing larger capacity, full-day feasibility, and a common start under each scenario cap over the eligible dates.",
+  "audit": "Reconstruct all preparation suffixes by forward exact prefix, drawdown and terminal inequalities, check both phases of the last feasible inherited design, and keep date pairs without a complete predecessor visible.",
+  "evidence": "Retrospective quarter-average battery-stock transfer. Measured solar days and authored load and wind use separate source clocks. The baseline repeat is a modeled preparation day and carries no thermal state into the inherited treatment. Sub-quarter operation, field readiness, forecasts, actual preparation schedules and co-located heating remain unverified."
+}

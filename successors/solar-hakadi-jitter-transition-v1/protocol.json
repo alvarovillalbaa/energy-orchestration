@@ -1,0 +1,9 @@
+{
+  "study": "en03/solar-hakadi-jitter-transition/1.0.0",
+  "storage_study": "en02/hakadi-charge-2c-jitter-transition/1.0.0",
+  "storage_verification_sha256": "969083cabaabeba1af10425f5e614e2cc14fd254db14426c2e591498385c3a8a",
+  "dispatch_sha256": "586ff209d000850f0d96832babb4a6aa3f6c021ca6aec502c6f3558f2eb8a78b",
+  "helper_sha256": "11535214b8e6f387bd3a523b91618c441d825b7dbdecaa78d1623223a0eeef0d",
+  "cap_ticks": 40760,
+  "allowance_corners_mAh": [149, 150]
+}

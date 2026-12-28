@@ -1,0 +1,13 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "001ac204f0730f1b471ea6170915cb3883e79831e57f2402228d4be2a4eb272f",
+    "audit.py": "00c04f3001ad37d7897e18ceaaefff2b3d51227b5a89b61219083d3290dba220",
+    "inputs.py": "86deafea9148ef50f5385f191c0e5192decb9d3d01bd319f05c0a7b4e2a3df79",
+    "model.py": "8a15808c29a7438f2840547d5aece5502bd670ae2035d6513ef69594ecbbc7b7",
+    "protocol.json": "d63cd2a30646508ef3c427cc3b3aa7966f64f7f60f88762f2aeab44c5531adb0",
+    "run.py": "821a83131bb91bc6b8669c78b0b45044d9c59e3d68591ad86fda9b562dfda54d",
+    "tests/test_model.py": "d5d6ffb885f71e0627fac7f5658e0bfc0b96ac68355c6a0775a47fd932d967df"
+  },
+  "version": "en03/metered-ev-battery/1.0.0"
+}

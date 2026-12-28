@@ -1,0 +1,14 @@
+{
+  "version": "en03/pv-common-opening/1.0.0",
+  "question": "Does one preselected daily opening stock preserve the prior cyclic PV guarantees across all generation profiles and dates?",
+  "registration": "Reuse the exposed EN-01 powers and previous daily per-profile opening optima. Freeze the common opening proof, fixed stock fractions, cross-date comparison and audit before calculating the new results.",
+  "summary_receipt_sha256": "40f3ffa4449b5fded183b9572a0ab296a54b1b8775acb684d87a38a6564f5da0",
+  "dataset_doi": "10.48726/6hayh-x0h25",
+  "fixed_opening_capacity_fractions": ["0", "1/4", "1/2", "3/4", "1"],
+  "primary_opening_capacity_fraction": "1/2",
+  "plant": "Use the previous exact absolute-generation or per-block extrema support, 56 complete calendar days, six documented exclusions, one-basis-point daily targets, 346.5 Wh deliverable capacity, 81 percent efficiency, and 2100 or 4620 W directional limit. Keep the opening stock equal to the terminal stock and allow curtailment. The comparison constrains opening inventory before the choice of a compatible substep profile; dispatch can still depend on the entire compatible trace.",
+  "proof": "A fixed opening is feasible for a trace when the potential daily stock change is nonnegative, worst ordinary drawdown does not exceed capacity, opening covers the worst prefix loss, headroom covers the worst suffix loss, and every discharge respects the power limit. For a generation set, maximize each loss and discharge and minimize potential daily stock change using the same extreme block multiset as the summary study. A common day band exists when the two worst boundary losses sum to at most capacity and the remaining gates pass. Save feasible and blocked next one-basis-point endpoints for that band and each fixed stock.",
+  "cohort_comparison": "For each power gate and summary, intersect the daily common bands at that day's inherited per-profile opening optimum. If the intersection is empty, minimize the worst loss in basis points relative to the inherited daily optima over one fixed opening for all dates. For a trial loss, intersect day-specific bands at the inherited optimum minus that loss, floored at zero. Retain binding dates and the first infeasible smaller loss.",
+  "primary": "Report the fixed 50 percent and best day-specific common-stock guarantees against the per-profile opening guarantee, and whether one opening preserves the latter on all 56 dates. Include fixed empty and full starts as boundary controls and retain all 25, 50 and 75 percent comparisons.",
+  "limits": "These are retrospective stock and service bounds from a single measured PV site with complete block summaries and recourse over each trace. A common stock is a universal initial condition under that envelope. No single causal dispatch, future forecasts, measured battery controller, field performance or finer than ten-second behavior is established."
+}

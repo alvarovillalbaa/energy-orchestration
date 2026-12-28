@@ -1,0 +1,56 @@
+{
+  "study": "en03/pv-causal-maximum/1.0.0",
+  "status": "PASS",
+  "source": {
+    "parent_receipt_sha256": "069d82c3fc1a48408e164bcdf0653935816bd3bcac5ee5fb30ef99c0806c8714",
+    "dataset_doi": "10.48726/6hayh-x0h25",
+    "producer": "en01/pv-ten-second-ramps/1.0.0",
+    "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "complete_days": 56,
+    "excluded_days": 6,
+    "deliverable_capacity_Wh": 346.5,
+    "round_trip_efficiency": "81/100"
+  },
+  "primary": {
+    "mean_only": {"positive_maximum_days_per_gate": 0, "maximum_basis_points_on_each_day": 0},
+    "mean_and_extrema": {
+      "2100_W": {"positive_maximum_days": 56, "retained_parent_days": 53, "mean_maximum_basis_points": "16137/2", "worst_loss_basis_points": 816},
+      "4620_W": {"positive_maximum_days": 56, "retained_parent_days": 40, "mean_maximum_basis_points": "19131/2", "worst_loss_basis_points": 1655}
+    }
+  },
+  "verification": {
+    "first_capture_python": "3.12.14",
+    "owner_unit_tests": 13,
+    "focused_method_tests": 4,
+    "git_diff_check": "PASS",
+    "independent_audit": {
+      "day_gate_arm_maxima": 224,
+      "full_history_level_checks": 224,
+      "independent_witness_ledgers": 672,
+      "continuation_intervals": 4860,
+      "band_singletons": 0,
+      "covered_infeasible_levels": 775090
+    },
+    "paired_gate_order_check": "PASS on all 112 matched dates and summary arms",
+    "isolated_source_export": {
+      "python": "3.11.16",
+      "copied_source_files": 66,
+      "copied_source_bytes": 6915941,
+      "source_manifest_sha256": "272adaa153376e0dc34dccd62d0f5d2ae183f4448c60786cb65092005fa512ec",
+      "source_hash_readback": "PASS",
+      "exact_replay": "PASS",
+      "independent_audit": "PASS",
+      "focused_method_tests": "4 PASS",
+      "network_controls": ["socket creation denied", "DNS lookup denied"],
+      "negative_controls_rejected": ["incorrect external pin", "changed interval method", "changed inherited PV projection", "changed capture marker", "gap in exclusion evidence"],
+      "fresh_installation": false
+    }
+  },
+  "files_sha256": {
+    "successors/pv-causal-maximum-v1/freeze.json": "d0c4c3324e1633477426e11ed21a01487e9096f9f2d7b201bc57fa3d79f6cd6e",
+    "successors/pv-causal-maximum-v1/results/first-attempt.json": "83b0184dffaaac76376c3f3875d679ff1b64adb7ae6a9f83b371ee8604360155",
+    "successors/pv-causal-maximum-v1/results/study.json": "142b0de672c292c234c491427233d9f3e9b4d74a5793c5ba3fc8563804dfb8ca",
+    "docs/results/2026/11-26/pv-causal-maximum-findings.md": "0a034dc254f4c1a66dd7ee3b166a42c756a7d8fe481a3516e931f67cebd1db01"
+  },
+  "scope": "Exact daily causal delivery on the declared lattice conditional on retrospective summaries, contemporaneous PV observations, and the modeled battery. Uncertain or delayed summaries, carryover, and field behavior remain open."
+}

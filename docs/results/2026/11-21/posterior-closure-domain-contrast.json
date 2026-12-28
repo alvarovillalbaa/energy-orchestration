@@ -1,0 +1,181 @@
+{
+  "complete_information_value_functions_equal": true,
+  "complete_posterior_values_equal": false,
+  "expected_difference_outward9_kwh": [
+    "0.324977586",
+    "0.324977587"
+  ],
+  "grid_limit_kw": 4,
+  "information_value_definition": "E(1/2)-E(rho),for the same full-support signal problem;literal perfect endpoint included because both source jumps are zero",
+  "limits": "Posthoc algebraic consequence of the same frozen exposed benchmark. No generic equality of battery information value,physical energy-saving prediction,feasible-set equality or all-policy enumeration.",
+  "native_admission": false,
+  "new_observations": 0,
+  "new_oracle_queries": 0,
+  "parent_analysis_sha256": "06f6a1a18e3bfeb5f35d4fe8e32c7ca74eb40f3df0a006e1a7d823fc6aabf0ce",
+  "physical_validation": false,
+  "posterior_difference_intercept_kwh": {
+    "$q": "3442320657462499902740972031167791750981392272912321336115280467/11847632812712683795816105580593507276612664775818378947296493568"
+  },
+  "posterior_difference_max_outward9_kwh": [
+    "0.359405938",
+    "0.359405939"
+  ],
+  "posterior_difference_min_outward9_kwh": [
+    "0.290549235",
+    "0.290549236"
+  ],
+  "posterior_difference_slope_kwh": {
+    "$q": "100634183792206531290621891278128437703795179779/1461501637330902918203684832716283019655932542976"
+  },
+  "posterior_segment_checks": [
+    {
+      "affine_difference_verified": true,
+      "left": {
+        "$q": "0"
+      },
+      "right": {
+        "$q": "594906984074965/1695657273369664"
+      }
+    },
+    {
+      "affine_difference_verified": true,
+      "left": {
+        "$q": "594906984074965/1695657273369664"
+      },
+      "right": {
+        "$q": "315077231310059/861992275758637"
+      }
+    },
+    {
+      "affine_difference_verified": true,
+      "left": {
+        "$q": "315077231310059/861992275758637"
+      },
+      "right": {
+        "$q": "679665957060479/1767287854237143"
+      }
+    },
+    {
+      "affine_difference_verified": true,
+      "left": {
+        "$q": "679665957060479/1767287854237143"
+      },
+      "right": {
+        "$q": "749623137658633/1826077943894251"
+      }
+    },
+    {
+      "affine_difference_verified": true,
+      "left": {
+        "$q": "749623137658633/1826077943894251"
+      },
+      "right": {
+        "$q": "415439798465889/949769715004259"
+      }
+    },
+    {
+      "affine_difference_verified": true,
+      "left": {
+        "$q": "415439798465889/949769715004259"
+      },
+      "right": {
+        "$q": "926451341817053/1957937136926115"
+      }
+    },
+    {
+      "affine_difference_verified": true,
+      "left": {
+        "$q": "926451341817053/1957937136926115"
+      },
+      "right": {
+        "$q": "1"
+      }
+    }
+  ],
+  "posthoc_identity_readback": true,
+  "scientific_pins": {
+    "freeze.json": "b789c0f1c0902b6199e1536343164aa5a54edf54afddb7303a0898585201d6a2",
+    "results/audit.json": "7738a9436577520b760f8818ab8ec4695084539b3b92683d0125115d18258535",
+    "results/study.json": "cc7dbb8ed6b414b2a72b3c24a895e14948341d14c7ac8cd1355644432ed52942"
+  },
+  "signal_segment_checks": [
+    {
+      "constant_difference_verified": true,
+      "left_reliability": {
+        "$q": "1/2"
+      },
+      "right_reliability": {
+        "$q": "1031485795109062/1957937136926115"
+      }
+    },
+    {
+      "constant_difference_verified": true,
+      "left_reliability": {
+        "$q": "1031485795109062/1957937136926115"
+      },
+      "right_reliability": {
+        "$q": "534329916538370/949769715004259"
+      }
+    },
+    {
+      "constant_difference_verified": true,
+      "left_reliability": {
+        "$q": "534329916538370/949769715004259"
+      },
+      "right_reliability": {
+        "$q": "1076454806235618/1826077943894251"
+      }
+    },
+    {
+      "constant_difference_verified": true,
+      "left_reliability": {
+        "$q": "1076454806235618/1826077943894251"
+      },
+      "right_reliability": {
+        "$q": "1087621897176664/1767287854237143"
+      }
+    },
+    {
+      "constant_difference_verified": true,
+      "left_reliability": {
+        "$q": "1087621897176664/1767287854237143"
+      },
+      "right_reliability": {
+        "$q": "546915044448578/861992275758637"
+      }
+    },
+    {
+      "constant_difference_verified": true,
+      "left_reliability": {
+        "$q": "546915044448578/861992275758637"
+      },
+      "right_reliability": {
+        "$q": "1100750289294699/1695657273369664"
+      }
+    },
+    {
+      "constant_difference_verified": true,
+      "left_reliability": {
+        "$q": "1100750289294699/1695657273369664"
+      },
+      "right_reliability": {
+        "$q": "1"
+      }
+    }
+  ],
+  "status": "PASS",
+  "symmetric_signal_expected_import_difference_kwh": {
+    "$q": "7700430245654167441903015493292365020444557928677023967438317581/23695265625425367591632211161187014553225329551636757894592987136"
+  },
+  "table_bindings": {
+    "posterior-closure-active-pieces.csv": "21996da845e719cd5d57e478894b20155516f24b124b09014c69e2183b84b4f2",
+    "posterior-closure-domain-difference.csv": "d10f4102072a505feeecef5f3d94c9157e44e07d47524f52cdd8e441abc3fdc2",
+    "posterior-closure-reliability.csv": "7fe55a907bf9ecea225168119fca1220ffd134d8e031cef6b4284e6c49d0372d"
+  },
+  "units": {
+    "energy": "kWh",
+    "posterior": "1",
+    "signal_reliability": "1"
+  },
+  "version": "en03/posterior-domain-contrast/1.0.0"
+}

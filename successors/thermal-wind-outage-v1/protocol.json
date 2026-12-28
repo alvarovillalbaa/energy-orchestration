@@ -1,0 +1,11 @@
+{
+  "study": "en03/thermal-wind-outage/1.0.0",
+  "wind_floor_receipt_sha256": "3c9bd7d3e6c62ae0ca088802424e4d575d3bd3d3fb75b6448dc0dc73c6cda1d5",
+  "site_paths": 675,
+  "quarters_per_path": 192,
+  "outage_quarter_checkpoints": [0, 4, 8, 16, 24, 32, 48, 96, 192],
+  "primary": "At each inherited path-specific grid cap and zero solar, find the largest number of quarters that can lose all wind while guaranteeing electricity service and minimum terminal stock. Compare one contiguous outage at an unknown start with any placement of at most the same number of failed quarters. Retain all 675 paths and three cap roles.",
+  "certificate": "Use the same current-wind maximum-stock update at every quarter. Bind contiguous windows with nominal forward stock and backward suffix reserves. Bound any placement by propagating the least maximum stock across both possibilities for each quarter and cumulative budget. Retain a failing contiguous window and a failing arbitrary mask at the first infeasible budgets.",
+  "controls": "Check both zero-outage and all-outage parity with the previous wind fraction study. An inherited cap that already fails with nominal wind is explicitly infeasible at budget zero. Independent backward reserve calculations check every attained boundary and every failing mask.",
+  "scope": "Complete binary wind outages on a fixed authored wind trace; unknown temporal placement. Budgets count quarters, so equivalent budgets need not remove equal wind energy. Keep solar at zero and the existing demand, converter, opening and terminal stock, weather-trace support and grid charging permissions."
+}

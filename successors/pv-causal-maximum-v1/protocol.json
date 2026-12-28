@@ -1,0 +1,14 @@
+{
+  "version": "en03/pv-causal-maximum/1.0.0",
+  "dataset_doi": "10.48726/6hayh-x0h25",
+  "parent_receipt_sha256": "069d82c3fc1a48408e164bcdf0653935816bd3bcac5ee5fb30ef99c0806c8714",
+  "primary_endpoint": "Largest feasible integer service basis point per date, converter gate and summary arm, with a per-date opening inventory and exact restoration under every compatible ten-second continuation",
+  "cohort": "Every archived complete date in the parent compare, in the same order and with the same midnight history and exclusions",
+  "power_gates_W": [2100, 4620],
+  "summary_arms": ["mean_only", "mean_and_extrema"],
+  "basis_point_domain": "Zero through the matching frozen noncausal common-opening optimum, inclusive",
+  "information": "Retrospective exact whole-day block summaries at opening and exact current-slot PV before charge or curtailment",
+  "maximality": "Cover every lattice point above the causal maximum with a negative fixed-history continuation-slack interval or a singleton empty opening band",
+  "reported_metrics": ["positive_maximum_days", "retained_parent_days", "mean_maximum_basis_points", "mean_parent_basis_points", "worst_loss_basis_points", "independently_checked_witness_ledgers"],
+  "limits": ["No field forecasts, field control, battery validation, carried inventory or cross-day optimality", "Bounds apply to the declared lattice and information model on the archived day roster"]
+}

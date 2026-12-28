@@ -1,0 +1,75 @@
+{
+  "schema_version": "en03/metered-causal-joint-verification/v1",
+  "study": "en03/metered-causal-joint/1.0.0",
+  "status": "PASS",
+  "primary_criterion_met": false,
+  "source": {
+    "release": "Open Power System Data Household Data 2020-04-15, CC BY 4.0",
+    "en05_schedule_version": "en05/causal-ev-shift/1.0.0",
+    "en05_result_sha256": "e2cba03ec9b81da2b469ad66505b61427d925d826592f8330040de874b19bbcc",
+    "reconstructed_hour_tape_sha256": "5a1e8748e611d575acdf3b9ddd988804ae953eed0b0274fb040a7ece2fc0062e",
+    "joint_parent_receipt_sha256": "6a7de247bce3defcb20bdfe4361e08f41411b00f323002383c408cb97b55f6e7"
+  },
+  "capture": {
+    "python": "3.12.14",
+    "freeze_sha256": "302f5437265aedcc954bf9d0a6ee076ef96f1e6dcf14f1dd3cd201c3fe481081",
+    "frozen_files": 6
+  },
+  "calendar": {
+    "analyzed": 73,
+    "unavailable": 271,
+    "no_charge": 14,
+    "boundary_censored": 8,
+    "sessions": 103,
+    "modeled_hourly_actions": 8352
+  },
+  "verification": {
+    "independent_meter_forecast_and_dispatch_check": {
+      "completed_profile_days": 87,
+      "forecast_cells": 26100,
+      "hourly_balances": 8352,
+      "session_cards": 103,
+      "status": "PASS"
+    },
+    "optimal_grid_caps_with_reverse_feasibility": 8352,
+    "diagnostic_conditional_optima_with_binding_and_attainment_check": 292,
+    "diagnostic_byte_identical_replay_on_python": "3.11.16",
+    "git_diff_check": "PASS",
+    "workspace_tests": 18
+  },
+  "isolated_replay": {
+    "python": "3.11.16",
+    "gitless_files": 45,
+    "gitless_bytes": 18048998,
+    "refused_socket_and_dns_probes": 2,
+    "byte_identical_result": true,
+    "focused_tests_per_interpreter": 5,
+    "rejections": [
+      "wrong freeze pin",
+      "repeat capture",
+      "changed EN-05 result bytes"
+    ]
+  },
+  "native": {
+    "unit_tests": 13,
+    "full_verifier": {
+      "decision_exchanges": 25920,
+      "fallbacks": 193,
+      "registered_fault_fallbacks": 180,
+      "replayed_decisions": 25920,
+      "replayed_runs": 270,
+      "result_envelopes": 9,
+      "status": "PASS",
+      "trace_events": 77953
+    }
+  },
+  "artifacts_sha256": {
+    "successors/metered-causal-joint-v1/freeze.json": "302f5437265aedcc954bf9d0a6ee076ef96f1e6dcf14f1dd3cd201c3fe481081",
+    "successors/metered-causal-joint-v1/results/first-attempt.json": "749151a7d90f71f551ed26a138f30d70de080c20ba16b05bdda3e13d893b674d",
+    "successors/metered-causal-joint-v1/results/study.json": "985d8aaa4abb9b41cb867e5d92c9478f97e22340ed98d8c7d86d6eb829e9cd87",
+    "successors/metered-causal-joint-v1/audit_hindsight.py": "dc36fb935e63c88d885aac18ea3f0dafc8f571209300242cbd3e8a056dfbe6ea",
+    "successors/metered-causal-joint-v1/results/hindsight-audit.json": "6c15a31f0bcff5bdde35fbd5529b372a477d5509c05d5c2eb80d26d8b85539fd",
+    "docs/results/2026/11-25/metered-causal-joint-findings.md": "3586c47ada001495525fa3de8ecb316d544faef516614c6791f9d4e996e46620"
+  },
+  "scope": "Hourly archival replay at one residence with modeled session releases and two battery actuation information sets. Independent sites, authenticated connection telemetry, subhour dynamics and hardware performance remain open."
+}

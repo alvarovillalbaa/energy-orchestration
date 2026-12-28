@@ -1,0 +1,592 @@
+{
+  "counts": {
+    "attaining_trajectories": 100,
+    "exact_bus_quarters_checked": 19200,
+    "infeasible_support_role_rows": 100,
+    "nonanticipating_pairs": 50,
+    "thermal_hours_checked": 4800,
+    "thermal_scalar_comparisons": 72200
+  },
+  "formal_proof_checker": false,
+  "freeze_sha256": "54d9fd43a5ae3dc132a245bde07b02224c87ec7e2443224d356f2a9001482b0f",
+  "mean_terminal_checks": [
+    {
+      "checks": 35,
+      "reveal_hour": 1
+    },
+    {
+      "checks": 35,
+      "reveal_hour": 2
+    },
+    {
+      "checks": 35,
+      "reveal_hour": 3
+    },
+    {
+      "checks": 35,
+      "reveal_hour": 4
+    },
+    {
+      "checks": 35,
+      "reveal_hour": 5
+    },
+    {
+      "checks": 35,
+      "reveal_hour": 6
+    },
+    {
+      "checks": 65,
+      "reveal_hour": 7
+    },
+    {
+      "checks": 65,
+      "reveal_hour": 8
+    },
+    {
+      "checks": 59,
+      "reveal_hour": 9
+    },
+    {
+      "checks": 59,
+      "reveal_hour": 10
+    },
+    {
+      "checks": 73,
+      "reveal_hour": 11
+    },
+    {
+      "checks": 275,
+      "reveal_hour": 12
+    },
+    {
+      "checks": 397,
+      "reveal_hour": 13
+    },
+    {
+      "checks": 209,
+      "reveal_hour": 14
+    },
+    {
+      "checks": 117,
+      "reveal_hour": 15
+    },
+    {
+      "checks": 63,
+      "reveal_hour": 16
+    },
+    {
+      "checks": 63,
+      "reveal_hour": 17
+    },
+    {
+      "checks": 63,
+      "reveal_hour": 18
+    },
+    {
+      "checks": 63,
+      "reveal_hour": 19
+    },
+    {
+      "checks": 63,
+      "reveal_hour": 20
+    },
+    {
+      "checks": 63,
+      "reveal_hour": 21
+    },
+    {
+      "checks": 63,
+      "reveal_hour": 22
+    },
+    {
+      "checks": 63,
+      "reveal_hour": 23
+    },
+    {
+      "checks": 63,
+      "reveal_hour": 24
+    }
+  ],
+  "new_global_prefixes": 23,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "prefix_checks": [
+    {
+      "grouped_exact_applications": 3971,
+      "reveal_hour": 1,
+      "verified_quarter_transforms": 168
+    },
+    {
+      "grouped_exact_applications": 7942,
+      "reveal_hour": 2,
+      "verified_quarter_transforms": 336
+    },
+    {
+      "grouped_exact_applications": 11880,
+      "reveal_hour": 3,
+      "verified_quarter_transforms": 504
+    },
+    {
+      "grouped_exact_applications": 15740,
+      "reveal_hour": 4,
+      "verified_quarter_transforms": 672
+    },
+    {
+      "grouped_exact_applications": 19684,
+      "reveal_hour": 5,
+      "verified_quarter_transforms": 840
+    },
+    {
+      "grouped_exact_applications": 23631,
+      "reveal_hour": 6,
+      "verified_quarter_transforms": 1008
+    },
+    {
+      "grouped_exact_applications": 27849,
+      "reveal_hour": 7,
+      "verified_quarter_transforms": 1164
+    },
+    {
+      "grouped_exact_applications": 34786,
+      "reveal_hour": 8,
+      "verified_quarter_transforms": 1316
+    },
+    {
+      "grouped_exact_applications": 41888,
+      "reveal_hour": 9,
+      "verified_quarter_transforms": 1468
+    },
+    {
+      "grouped_exact_applications": 48222,
+      "reveal_hour": 10,
+      "verified_quarter_transforms": 1604
+    },
+    {
+      "grouped_exact_applications": 54371,
+      "reveal_hour": 11,
+      "verified_quarter_transforms": 1736
+    },
+    {
+      "grouped_exact_applications": 66542,
+      "reveal_hour": 12,
+      "verified_quarter_transforms": 1868
+    },
+    {
+      "grouped_exact_applications": 102234,
+      "reveal_hour": 13,
+      "verified_quarter_transforms": 2000
+    },
+    {
+      "grouped_exact_applications": 111553,
+      "reveal_hour": 14,
+      "verified_quarter_transforms": 2132
+    },
+    {
+      "grouped_exact_applications": 120627,
+      "reveal_hour": 15,
+      "verified_quarter_transforms": 2264
+    },
+    {
+      "grouped_exact_applications": 125855,
+      "reveal_hour": 16,
+      "verified_quarter_transforms": 2396
+    },
+    {
+      "grouped_exact_applications": 132728,
+      "reveal_hour": 17,
+      "verified_quarter_transforms": 2528
+    },
+    {
+      "grouped_exact_applications": 139433,
+      "reveal_hour": 18,
+      "verified_quarter_transforms": 2660
+    },
+    {
+      "grouped_exact_applications": 144553,
+      "reveal_hour": 19,
+      "verified_quarter_transforms": 2812
+    },
+    {
+      "grouped_exact_applications": 145223,
+      "reveal_hour": 20,
+      "verified_quarter_transforms": 2964
+    },
+    {
+      "grouped_exact_applications": 148427,
+      "reveal_hour": 21,
+      "verified_quarter_transforms": 3116
+    },
+    {
+      "grouped_exact_applications": 155895,
+      "reveal_hour": 22,
+      "verified_quarter_transforms": 3268
+    },
+    {
+      "grouped_exact_applications": 178180,
+      "reveal_hour": 23,
+      "verified_quarter_transforms": 3424
+    }
+  ],
+  "primary_optimizer_imported": false,
+  "reused_global_endpoints": [
+    0,
+    24
+  ],
+  "roots": [
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 0
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 0
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 1
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 1
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 2
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 2
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 3
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 3
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 4
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 4
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 5
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 5
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 6
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 6
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 7
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 7
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 8
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 8
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 9
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 9
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 10
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 10
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 11
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 11
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 12
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 12
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 13
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 13
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 14
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 14
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 15
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 15
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 16
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 16
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166006562497953899936361666610707258520694831527871/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 17
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391301608998939645348844687233022675117487398747/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 17
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166007107121985821811941791007146665750309159122879/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 18
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391332244100735250850982502207744147425724964699/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 18
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166007107121985821811941791007146665750309159122879/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 19
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391332244100735250850982502207744147425724964699/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 19
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166007151421181072291942291735147464916611055564735/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 20
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391334735930468090351072145640963410874273865563/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 20
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166008235909307613823774453544334728164086692001727/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 21
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391395738387586051518136277017770729766796107611/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 21
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166010393501770417342468858937036782748336192042943/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 22
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9391517102963618749447690841394714003983872532315/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 22
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166147421203060761089883242567135946509609165993919/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 23
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9399224911161200585429914056817789341723931418459/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 23
+    },
+    {
+      "arm": "continuous_inventory",
+      "expected_import_kwh": {
+        "$q": "166364480621239943035915413627579088099782167705535/2923003274661805836407369665432566039311865085952"
+      },
+      "reveal_hour": 24
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "expected_import_kwh": {
+        "$q": "9411434503433779570195454133685551142302794620763/164418934199726582354396464410915924500742668288"
+      },
+      "reveal_hour": 24
+    }
+  ],
+  "source_global_proofs_recomputed": false,
+  "status": "PASS",
+  "study_sha256": "ba03264e4961c9515aed0cc687d3ad99daae6037fd100c4fe3787c85384cbc4e",
+  "version": "en03/perfect-signal-lead-time/1.0.0"
+}

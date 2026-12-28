@@ -1,0 +1,111 @@
+{
+  "artifacts_sha256": {
+    "docs/references/causal-time-v1.md": "91fe6a71c61ebb27372e243a8ce76010e9b7a637e2d78af21bbcce1497fb7621",
+    "successors/causal-time-v1/README.md": "4551b75a1306deb0aa59e39eceea933c119a03931ec2404b0e55bc0987d727e6",
+    "successors/causal-time-v1/history/1.0.0/manifest.json": "af6a590caf40a676adbbcd4d4571dc00218f08e10d6440c863a80a7cce1d2f3c",
+    "successors/causal-time-v1/protocol-v1.0.1.json": "cfa87af2a458c45d2cd7542967f4566a4185f44351431528b652606db7da3c82",
+    "successors/causal-time-v1/results/v1.0.1/demo.json": "8cadfce7b094f4be94a713c784dc36cfb6352a44a71aebde15b230ba2993047e",
+    "successors/causal-time-v1/results/v1.0.1/equivalence.json": "c5283baedd0f8c1ca60daccfe6fc52b3d48399266fbd614168f7f23d7c549318",
+    "successors/causal-time-v1/results/v1.0.1/offset-range-checks.json": "e80bda4789e95b471e57ee727135111ea2c7ada87de1d4fd65c24a248a160bc8",
+    "successors/causal-time-v1/src/causal_energy_v1.py": "b20ef1fe17217c2b86ab17310ed02e3877224ee58ff64437a25ad77c1e50f243",
+    "successors/causal-time-v1/tests/test_causal_time.py": "3894600f89decc9aa7bb562a526007744ce9eb06c17ce30dd4459e45c2fa0379"
+  },
+  "checks": [
+    {
+      "check": "Focused successor regressions",
+      "exit_code": 0,
+      "stderr": "...........\n----------------------------------------------------------------------\nRan 11 tests in 0.034s\n\nOK\n",
+      "stdout": "",
+      "tests": 11
+    },
+    {
+      "check": "Version1.0.1 source-bound CLI replay",
+      "decisions": 8,
+      "exit_code": 0,
+      "stdout": "{\n  \"decisions\": 8,\n  \"failed\": false,\n  \"information_regime\": \"causal\",\n  \"normalization_verified\": true,\n  \"schema_version\": \"en03-causal-time/1.0.1\"\n}\n"
+    },
+    {
+      "actions_and_score_vectors_equal": true,
+      "check": "Repeated synthetic equivalence",
+      "comparisons": 18,
+      "decisions": 216
+    },
+    {
+      "all_member_hashes_verified": true,
+      "archive_sha256": "4305ec1930d8bcb3fb414aaf56ba072b629d12b14eb43b35e27557d8000be06e",
+      "bytes": 19997,
+      "check": "Preserved1.0.0 source/evidence archive",
+      "members": 12
+    },
+    {
+      "check": "Ordinary first-version outputs/protocol/binding/receipt/rootREADME",
+      "result": "PASS",
+      "unchanged_files": [
+        "successors/causal-time-v1/results/demo.json",
+        "successors/causal-time-v1/results/counterexample.json",
+        "successors/causal-time-v1/results/equivalence.json",
+        "successors/causal-time-v1/results/initial-binding-refusal.json",
+        "successors/causal-time-v1/protocol.json",
+        "successors/causal-time-v1/baseline-binding.json",
+        "docs/results/2026/11-16/causal-time-v1-verification.json",
+        "README.md"
+      ]
+    },
+    {
+      "check": "Current original baseline-release files and freeze/archive identities",
+      "files": 16,
+      "result": "PASS; unchanged"
+    },
+    {
+      "check": "Old artifact refusal by active replay",
+      "result": "successor version or source binding mismatch"
+    },
+    {
+      "check": "Authored whitespace/local links",
+      "files": 9,
+      "links": 14,
+      "result": "PASS"
+    }
+  ],
+  "correction": "Validate offset hours00..23/minutes00..59 before datetime parsing; preserve valid59/negative/unknown-local-offset forms",
+  "inherited_checks_not_rerun": {
+    "original_study_decisions": 25920,
+    "original_study_runs": 270,
+    "original_unit_tests": 13,
+    "reason": "Original source/configuration bytes unchanged; preserved prior receipt remains byte-identical. Only successor tests/equivalence/replay and source/history integrity rerun.",
+    "receipt": "docs/results/2026/11-16/causal-time-v1-verification.json"
+  },
+  "limits": [
+    "No measured forecast-vintage proof or independent scientific sample.",
+    "Original controller/physics/source/configuration and study outcomes remain unchanged.",
+    "First1.0.0 evidence is historical and retained; active replay requires current1.0.1 bindings.",
+    "No installs, commits, pushes, PRs or regenerated original freezes."
+  ],
+  "primary_source": "https://www.rfc-editor.org/rfc/rfc3339.html#section-5.6",
+  "recorded_at_utc": "2026-11-16T19:29:32.159268+00:00",
+  "schema_version": "en03-causal-time/1.0.1",
+  "source_binding": {
+    "baseline_binding_sha256": "54925adab6d804eb10f63bc5e5b223da659b6ee3aa48e38901035e0ebc113212",
+    "files": {
+      "docs/system-boundary.md": "0c4aa44d3a21323d9dd7d7bbfad8655bffeeb8599077cf080cd1cf31ad116b2e",
+      "experiments/README.md": "5e701d72b1b1c2da165424ea4bf23548eddf09935874cb66f32a993c9d5763d6",
+      "experiments/export_contracts.py": "6f674432c23c014c1917145d901c8dc2c049e54824a7c40e44a38846ad191db0",
+      "experiments/protocol.json": "1aed4f06adc06122e31bafd081f98f088c4fb2b253fd09e0d3fdc08d3030b714",
+      "experiments/study.py": "bc8df30487719b3de447c2b8792d8cd9bbe07f541a4d831ad2b03308631eae61",
+      "experiments/verify.py": "21589039322ebf63469b71fd8c47725926953c529c2a276a898c66f847419781",
+      "pyproject.toml": "cb97b5f77b405afb401fca5ac968dc1fe9001f9f0f0f63500297b44eb839e126",
+      "src/energy_orchestration/__init__.py": "e87084260481543ebca7732b7dd73ff43a15138838677c6e843897aa6f025385",
+      "src/energy_orchestration/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "src/energy_orchestration/cli.py": "11c3a71d71dc00e21316d6a8f230c133a1d0b47ed8584301296e64451cbbae91",
+      "src/energy_orchestration/controllers.py": "5cadb9be855af832529cd00ff8e635c583a0ae5f3db5e63cc37db4553da67044",
+      "src/energy_orchestration/model.py": "4e7edadea0cbaefff18b01c7a97e8bce7cdba6ede8f45aaf620222ca2a060eac",
+      "src/energy_orchestration/physics.py": "749a7a87df9afcbb527e3acfe78c2004c0dd4169e60c91d609a9ac5bccd1b0be",
+      "src/energy_orchestration/runner.py": "9c94fb59d070447fceea340eeafcebc08a87b51efc9144211777ddb8dc200df5",
+      "src/energy_orchestration/simulator.py": "a95ecf229d65941da1baf3e1b03813367a809977a034f470f4dd04ae4151e0a0",
+      "tests/unit/test_dispatch.py": "402492940dc48fb8d5800737d9f6c1dd7c318e9ae6885fd2e3651f403b18adde"
+    },
+    "freeze_sha256": "e9b9f46b0600bbab5479dab17d6862a1e03378e24afe4c368e0160549731a772",
+    "original_archive_sha256": "1f9bbc9070b595ef17f320ad551771943349884139debfe89878334a77a506fc",
+    "successor_sha256": "b20ef1fe17217c2b86ab17310ed02e3877224ee58ff64437a25ad77c1e50f243"
+  }
+}

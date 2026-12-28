@@ -1,0 +1,11 @@
+{
+  "study": "en03/pv-calendar-handoff/1.0.0",
+  "status": "FAIL",
+  "python": "3.12.14",
+  "exit_code": 1,
+  "freeze_sha256": "87a5228f1fafbd0366c72bfd1a8ff233b17c76bc4e6951bc0fecd9eb1fb3e77d",
+  "first_attempt_sha256": "60d3e0fba1f85dbf89d96949ea9699f786e06468cd6df3d2c295dbac26ae6dc7",
+  "failure": "AttributeError: module 'run_retention' has no attribute 'condition'",
+  "location": "run_calendar.py:79, first evaluation of the observed chronological reference",
+  "outcome_written": false
+}

@@ -1,0 +1,9 @@
+{
+  "study": "en03/solar-hakadi-retimed-clock/1.0.0",
+  "action": "seal",
+  "error": "ValueError: same fixed recharge scope",
+  "producer_reserve_W": "1",
+  "consumer_reserve_W": 1,
+  "capture": false,
+  "successor": "1.0.1"
+}

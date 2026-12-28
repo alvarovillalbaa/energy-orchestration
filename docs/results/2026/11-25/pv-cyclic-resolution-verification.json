@@ -1,0 +1,67 @@
+{
+  "schema_version": "en03/pv-cyclic-resolution-verification/v1",
+  "study": "en03/pv-cyclic-resolution/1.0.0",
+  "status": "PASS",
+  "input": {
+    "producer_version": "en01/pv-ten-second-ramps/1.0.0",
+    "dataset_doi": "10.48726/6hayh-x0h25",
+    "license": "CC BY 4.0",
+    "producer_receipt_sha256": "da1e2e10c971ec4420f467e78cf49dcbf5683f54554b174af3a9bc279bdce296",
+    "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "complete_days": 56,
+    "excluded_days": 6,
+    "native_period_s": 10,
+    "coarse_period_s": 300,
+    "generation_unit": "mW"
+  },
+  "primary": {
+    "directional_limit_W": 2100,
+    "coarse_overstates_days": 56,
+    "mean_gap_basis_points": "62071/56",
+    "max_gap_basis_points": 4317
+  },
+  "secondary": {
+    "directional_limit_W": 4620,
+    "coarse_overstates_days": 56,
+    "mean_gap_basis_points": "351/8",
+    "max_gap_basis_points": 150
+  },
+  "independent_backward_audit": {
+    "complete_days": 56,
+    "excluded_days": 6,
+    "brackets_and_full_service_checks": 672,
+    "periodic_witnesses": 224,
+    "periodic_witness_bins": 999936,
+    "status": "PASS"
+  },
+  "gitless_replay": {
+    "capture_python": "3.12.14",
+    "replay_python": "3.11.16",
+    "files": 13,
+    "bytes": 3420773,
+    "socket_and_dns_denial_checks": 2,
+    "exact_byte_replay": true,
+    "focused_tests_each_runtime": 4,
+    "rejected": [
+      "wrong freeze pin",
+      "repeat capture",
+      "changed EN-01 projection"
+    ]
+  },
+  "native": {
+    "consumer_unit_tests": 13,
+    "producer_unit_tests": 20,
+    "workspace_tests": 18,
+    "consumer_native_runs_replayed": 270,
+    "consumer_native_decisions_replayed": 25920,
+    "consumer_native_failed_runs": 0,
+    "git_diff_check": "PASS"
+  },
+  "artifacts_sha256": {
+    "successors/pv-cyclic-resolution-v1/freeze.json": "5a1a61981a38f06692e3657b9c40d93e74c636283908f4654cd2990645a46a5c",
+    "successors/pv-cyclic-resolution-v1/results/first-attempt.json": "03f9a301e095f2f97133f26bbf2d33d346f7dc9898be887854fde1f4ded6940a",
+    "successors/pv-cyclic-resolution-v1/results/study.json": "19786f260c1d254629a4df07b6d0a84709847e450f85fd61fb52a0571f0c2383",
+    "docs/results/2026/11-25/pv-cyclic-resolution-findings.md": "807d1fa6e9107fdca4f7a3d579661c561ac845c4b724c745397c14b2aa2ee48a"
+  },
+  "scope": "Conditional cyclic feasibility at ten-second mean or energy-preserving five-minute accounting resolution. Opening inventory and daily scaling are hindsight selections. Calibration, converter transients and actual battery or field dispatch validation remain open."
+}

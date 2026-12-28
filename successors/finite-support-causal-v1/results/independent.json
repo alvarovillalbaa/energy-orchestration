@@ -1,0 +1,25 @@
+{
+  "admitted_thermal_commands_reconstructed": 432,
+  "attaining_traces_reconstructed": 9,
+  "blind_information_cases_reconstructed": 4,
+  "distinct_initial_support_signatures_per_arm": 6,
+  "exact_quarter_balance_checks": 1728,
+  "freeze_sha256": "bc919300136048b175271542fe6677344bc7a17d69aebdd03e2ea338f9478de1",
+  "global_certificate_and_full_thermal_equations_recomputed": false,
+  "imports_primary_controller_or_experiment": false,
+  "individual_source_negatives_retained": 3,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "runtime_rows_reconstructed": 12,
+  "shared_dependencies": [
+    "source admission and bounded witness decoding",
+    "accepted prior global/thermal certificates",
+    "written information and exact-coefficient definitions",
+    "canonical JSON hashing"
+  ],
+  "status": "PASS",
+  "study_sha256": "da721c437b7d45909f842c3f4bc51a2859b5623e49fbcbc3451e3bbcc7590fa8",
+  "thermal_command_fields_matched": 3024,
+  "version": "en03/finite-support-causal/1.0.0"
+}

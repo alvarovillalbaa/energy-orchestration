@@ -1,0 +1,15 @@
+{
+  "version": "en03/pv-terminal-reserve/1.0.0",
+  "question": "Can a fixed closing reserve increase causal photovoltaic delivery without losing days of full service and reserve compliance?",
+  "parent_receipt_sha256": "e44b4ad2420287f2dbc45d3450ccaa993d7fcf4af8f840b9694a8b8610eebf0a",
+  "producer_version": "en01/pv-ten-second-ramps/1.0.0",
+  "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+  "reserve_fractions": ["1/4", "1/2", "3/4"],
+  "primary_reserve_fraction": "1/2",
+  "primary_directional_cap_W": 2100,
+  "cohort": "Reopen the same 25 complete June dates, 56 test dates and excluded dates from the parent. Keep its one-percent commitment grid, 14 most recent complete training days, 90 percent historical support target, recorded ten-second inverter AC means and preceding five-minute target. Both arms use 346.5 Wh of deliverable stock, 81 percent round-trip efficiency and the same 2100 and 4620 W directional limits. Start empty after each archive gap and carry physical closing stock only across adjacent observed days.",
+  "arms": "For both arms the success condition is full delivery in every bin and closing stock at or above the same registered reserve fraction of capacity. The restore-opening selector additionally requires that each supporting training day could return today's actual opening stock, when above the fixed reserve. The reserve-only selector allows the historical day to spend opening stock above the reserve. No forecast sees the current day's generation before issue. Retain the zero-commitment fallback when historical support is insufficient even at zero. The original trailing policy is reopened at zero reserve as a parity control.",
+  "proof": "Certify full service and terminal reserve at a fixed opening from the minimum uncapped net-stock prefix, worst drawdown, and stock left from a full opening. Compare the same-opening retrospective maximum for both terminal obligations at one-percent resolution, evaluated after issue. Independently reconstruct bounds using a backward required-stock scan and verify both the selected and next commitment levels and all dispatch bins.",
+  "primary": "At 2100 W with a 50 percent reserve, require higher total delivered Wh and at least as many days with full service and the fixed closing reserve for reserve-only compared with restore-opening. Preserve unmet Wh, reserve shortfalls, opening restoration, endpoint stock at each reset, and both other reserve levels. A pass is a plant-model result on the same observed generation tape.",
+  "limits": "Closure applies at the end of each admitted day, without a minimum stock constraint during the day. Actual meters supply interval means. The replay assumes the current ten-second mean can be used in the same bin. Battery response, hold-up through gaps, measured conversion or standing losses, and different sites remain open."
+}

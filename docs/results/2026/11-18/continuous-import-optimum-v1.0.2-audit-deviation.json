@@ -1,0 +1,69 @@
+{
+  "status": "PASS_OBJECTIVE_READBACK_ONLY",
+  "source_audit_status": "FAIL",
+  "source_failure": {
+    "phase": "audit",
+    "reason": "global lower bound not attained",
+    "type": "AssertionError"
+  },
+  "cause": "In v1.0.1 the lattice witness contains exact integer zeros; int zero / int four yields float zero, contaminating a rational sum. All retained exact totals agree with the kernel when integrated with rational arithmetic.",
+  "primary_or_scientific_data_changed": false,
+  "new_confirmation": false,
+  "all_nine_witness_exact_totals": [
+    {
+      "condition": 0,
+      "arm": "continuous_inventory",
+      "integer_imported_powers": 0,
+      "exact_total_matches": true
+    },
+    {
+      "condition": 0,
+      "arm": "quarter_kwh_lattice",
+      "integer_imported_powers": 15,
+      "exact_total_matches": true
+    },
+    {
+      "condition": 1,
+      "arm": "continuous_inventory",
+      "integer_imported_powers": 0,
+      "exact_total_matches": true
+    },
+    {
+      "condition": 2,
+      "arm": "continuous_inventory",
+      "integer_imported_powers": 0,
+      "exact_total_matches": true
+    },
+    {
+      "condition": 2,
+      "arm": "quarter_kwh_lattice",
+      "integer_imported_powers": 6,
+      "exact_total_matches": true
+    },
+    {
+      "condition": 4,
+      "arm": "continuous_inventory",
+      "integer_imported_powers": 27,
+      "exact_total_matches": true
+    },
+    {
+      "condition": 4,
+      "arm": "quarter_kwh_lattice",
+      "integer_imported_powers": 59,
+      "exact_total_matches": true
+    },
+    {
+      "condition": 5,
+      "arm": "continuous_inventory",
+      "integer_imported_powers": 27,
+      "exact_total_matches": true
+    },
+    {
+      "condition": 5,
+      "arm": "quarter_kwh_lattice",
+      "integer_imported_powers": 59,
+      "exact_total_matches": true
+    }
+  ],
+  "full_corrected_audit_pending": true
+}

@@ -1,0 +1,607 @@
+{
+  "blind_cases": [
+    {
+      "arm": "continuous_inventory",
+      "common_first_heat_kw": [],
+      "first_heat_sets": [
+        {
+          "first_heat_kw": [
+            {
+              "$q": "3399784519973109/1125899906842624"
+            },
+            {
+              "$q": "4584942316649555/1125899906842624"
+            },
+            {
+              "$q": "2885050056663001/562949953421312"
+            },
+            {
+              "$q": "434703619375153/70368744177664"
+            },
+            {
+              "$q": "4070207853339447/562949953421312"
+            },
+            {
+              "$q": "2331393375838835/281474976710656"
+            }
+          ],
+          "scenario_id": "heating-mild"
+        },
+        {
+          "first_heat_kw": [
+            {
+              "$q": "5651584333658361/1125899906842624"
+            },
+            {
+              "$q": "6836742130334807/1125899906842624"
+            },
+            {
+              "$q": "4010949963505627/562949953421312"
+            },
+            {
+              "$q": "2301764430921925/281474976710656"
+            },
+            {
+              "$q": "5196107760182073/562949953421312"
+            },
+            {
+              "$q": "723585832315037/70368744177664"
+            }
+          ],
+          "scenario_id": "heating-cold"
+        },
+        {
+          "first_heat_kw": [
+            {
+              "$q": "1823524650393437/1125899906842624"
+            },
+            {
+              "$q": "3008682447069883/1125899906842624"
+            },
+            {
+              "$q": "8387680487492659/2251799813685248"
+            },
+            {
+              "$q": "672374755052847/140737488355328"
+            },
+            {
+              "$q": "3282077918549611/562949953421312"
+            },
+            {
+              "$q": "7749313633775669/1125899906842624"
+            }
+          ],
+          "scenario_id": "heating-warm"
+        }
+      ],
+      "grid_limit_kw": 4.0,
+      "individually_infeasible_cases": [],
+      "initial_electric_observations_identical": true,
+      "minimum_pairwise_heat_gap_kw": {
+        "$q": "14814472458455/140737488355328"
+      },
+      "scope": "Necessary first-action condition of the same finite thermal graph;not a continuous-plant impossibility.",
+      "status": "NO_COMMON_FIRST_GRAPH_HEAT_COMMAND",
+      "support_cases": [
+        "heating-mild",
+        "heating-cold",
+        "heating-warm"
+      ]
+    },
+    {
+      "arm": "continuous_inventory",
+      "common_first_heat_kw": [],
+      "first_heat_sets": [
+        {
+          "first_heat_kw": [
+            {
+              "$q": "3399784519973109/1125899906842624"
+            },
+            {
+              "$q": "4584942316649555/1125899906842624"
+            },
+            {
+              "$q": "2885050056663001/562949953421312"
+            },
+            {
+              "$q": "434703619375153/70368744177664"
+            },
+            {
+              "$q": "4070207853339447/562949953421312"
+            },
+            {
+              "$q": "2331393375838835/281474976710656"
+            }
+          ],
+          "scenario_id": "heating-mild"
+        },
+        {
+          "first_heat_kw": [
+            {
+              "$q": "5651584333658361/1125899906842624"
+            },
+            {
+              "$q": "6836742130334807/1125899906842624"
+            },
+            {
+              "$q": "4010949963505627/562949953421312"
+            },
+            {
+              "$q": "2301764430921925/281474976710656"
+            },
+            {
+              "$q": "5196107760182073/562949953421312"
+            },
+            {
+              "$q": "723585832315037/70368744177664"
+            }
+          ],
+          "scenario_id": "heating-cold"
+        },
+        {
+          "first_heat_kw": [
+            {
+              "$q": "1823524650393437/1125899906842624"
+            },
+            {
+              "$q": "3008682447069883/1125899906842624"
+            },
+            {
+              "$q": "8387680487492659/2251799813685248"
+            },
+            {
+              "$q": "672374755052847/140737488355328"
+            },
+            {
+              "$q": "3282077918549611/562949953421312"
+            },
+            {
+              "$q": "7749313633775669/1125899906842624"
+            }
+          ],
+          "scenario_id": "heating-warm"
+        }
+      ],
+      "grid_limit_kw": 2.0,
+      "individually_infeasible_cases": [
+        "heating-cold"
+      ],
+      "initial_electric_observations_identical": true,
+      "minimum_pairwise_heat_gap_kw": {
+        "$q": "14814472458455/140737488355328"
+      },
+      "scope": "Necessary first-action condition of the same finite thermal graph;not a continuous-plant impossibility.",
+      "status": "SOURCE_SUPPORT_HAS_INFEASIBLE_CASE",
+      "support_cases": [
+        "heating-mild",
+        "heating-cold",
+        "heating-warm"
+      ]
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "common_first_heat_kw": [],
+      "first_heat_sets": [
+        {
+          "first_heat_kw": [
+            {
+              "$q": "3399784519973109/1125899906842624"
+            },
+            {
+              "$q": "4584942316649555/1125899906842624"
+            },
+            {
+              "$q": "2885050056663001/562949953421312"
+            },
+            {
+              "$q": "434703619375153/70368744177664"
+            },
+            {
+              "$q": "4070207853339447/562949953421312"
+            },
+            {
+              "$q": "2331393375838835/281474976710656"
+            }
+          ],
+          "scenario_id": "heating-mild"
+        },
+        {
+          "first_heat_kw": [
+            {
+              "$q": "5651584333658361/1125899906842624"
+            },
+            {
+              "$q": "6836742130334807/1125899906842624"
+            },
+            {
+              "$q": "4010949963505627/562949953421312"
+            },
+            {
+              "$q": "2301764430921925/281474976710656"
+            },
+            {
+              "$q": "5196107760182073/562949953421312"
+            },
+            {
+              "$q": "723585832315037/70368744177664"
+            }
+          ],
+          "scenario_id": "heating-cold"
+        },
+        {
+          "first_heat_kw": [
+            {
+              "$q": "1823524650393437/1125899906842624"
+            },
+            {
+              "$q": "3008682447069883/1125899906842624"
+            },
+            {
+              "$q": "8387680487492659/2251799813685248"
+            },
+            {
+              "$q": "672374755052847/140737488355328"
+            },
+            {
+              "$q": "3282077918549611/562949953421312"
+            },
+            {
+              "$q": "7749313633775669/1125899906842624"
+            }
+          ],
+          "scenario_id": "heating-warm"
+        }
+      ],
+      "grid_limit_kw": 4.0,
+      "individually_infeasible_cases": [],
+      "initial_electric_observations_identical": true,
+      "minimum_pairwise_heat_gap_kw": {
+        "$q": "14814472458455/140737488355328"
+      },
+      "scope": "Necessary first-action condition of the same finite thermal graph;not a continuous-plant impossibility.",
+      "status": "NO_COMMON_FIRST_GRAPH_HEAT_COMMAND",
+      "support_cases": [
+        "heating-mild",
+        "heating-cold",
+        "heating-warm"
+      ]
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "common_first_heat_kw": [],
+      "first_heat_sets": [
+        {
+          "first_heat_kw": [
+            {
+              "$q": "3399784519973109/1125899906842624"
+            },
+            {
+              "$q": "4584942316649555/1125899906842624"
+            },
+            {
+              "$q": "2885050056663001/562949953421312"
+            },
+            {
+              "$q": "434703619375153/70368744177664"
+            },
+            {
+              "$q": "4070207853339447/562949953421312"
+            },
+            {
+              "$q": "2331393375838835/281474976710656"
+            }
+          ],
+          "scenario_id": "heating-mild"
+        },
+        {
+          "first_heat_kw": [
+            {
+              "$q": "5651584333658361/1125899906842624"
+            },
+            {
+              "$q": "6836742130334807/1125899906842624"
+            },
+            {
+              "$q": "4010949963505627/562949953421312"
+            },
+            {
+              "$q": "2301764430921925/281474976710656"
+            },
+            {
+              "$q": "5196107760182073/562949953421312"
+            },
+            {
+              "$q": "723585832315037/70368744177664"
+            }
+          ],
+          "scenario_id": "heating-cold"
+        },
+        {
+          "first_heat_kw": [
+            {
+              "$q": "1823524650393437/1125899906842624"
+            },
+            {
+              "$q": "3008682447069883/1125899906842624"
+            },
+            {
+              "$q": "8387680487492659/2251799813685248"
+            },
+            {
+              "$q": "672374755052847/140737488355328"
+            },
+            {
+              "$q": "3282077918549611/562949953421312"
+            },
+            {
+              "$q": "7749313633775669/1125899906842624"
+            }
+          ],
+          "scenario_id": "heating-warm"
+        }
+      ],
+      "grid_limit_kw": 2.0,
+      "individually_infeasible_cases": [
+        "heating-mild",
+        "heating-cold"
+      ],
+      "initial_electric_observations_identical": true,
+      "minimum_pairwise_heat_gap_kw": {
+        "$q": "14814472458455/140737488355328"
+      },
+      "scope": "Necessary first-action condition of the same finite thermal graph;not a continuous-plant impossibility.",
+      "status": "SOURCE_SUPPORT_HAS_INFEASIBLE_CASE",
+      "support_cases": [
+        "heating-mild",
+        "heating-cold",
+        "heating-warm"
+      ]
+    }
+  ],
+  "compiled_bank_sha256": {
+    "continuous_inventory": "2a53abf41dbb9a4491effbe64efaeac9419a6dccbb38f6ac4da63f5b42b42a5e",
+    "quarter_kwh_lattice": "9c722457dc8867afcb60427f294047b7c02a7d5783870cf99f72f0b17e766c04"
+  },
+  "counts": {
+    "attained_optima": 9,
+    "blind_cases": 4,
+    "executed_quarters": 1728,
+    "held_thermal_commands": 432,
+    "new_first_command_information_obstructions": 2,
+    "scheduled_runtime_rows": 12,
+    "source_infeasible_rows": 3
+  },
+  "freeze_sha256": "bc919300136048b175271542fe6677344bc7a17d69aebdd03e2ea338f9478de1",
+  "known_complete_finite_support_is_predeployment_information": true,
+  "new_measurements": 0,
+  "new_unknown_future_branch": false,
+  "new_untouched_holdout": false,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "rows": [
+    {
+      "arm": "continuous_inventory",
+      "forecast_or_future_actual_fields_received": false,
+      "grid_limit_kw": 4.0,
+      "identification_slot": 0,
+      "imported_energy_kwh": {
+        "$q": "148585657119894063060852998595357528037153602341067/2923003274661805836407369665432566039311865085952"
+      },
+      "inherited_oracle_optimum_kwh": {
+        "$q": "148585657119894063060852998595357528037153602341067/2923003274661805836407369665432566039311865085952"
+      },
+      "online_scenario_identifiers": false,
+      "quarters": 192,
+      "scenario_id": "heating-mild",
+      "status": "ATTAINED_FINITE_SUPPORT_OPTIMUM",
+      "terminal_battery_energy_kwh": {
+        "$q": "1"
+      },
+      "terminal_thermal_state": 0,
+      "thermal_commands": 48,
+      "trace_sha256": "ad8c715147de0c8b41b9f5514dde7fb6d2c97d3a35f88f06e370119946dfd6c4"
+    },
+    {
+      "arm": "continuous_inventory",
+      "forecast_or_future_actual_fields_received": false,
+      "grid_limit_kw": 2.0,
+      "identification_slot": 0,
+      "imported_energy_kwh": {
+        "$q": "148585657119894063060852998595357528037153602341067/2923003274661805836407369665432566039311865085952"
+      },
+      "inherited_oracle_optimum_kwh": {
+        "$q": "148585657119894063060852998595357528037153602341067/2923003274661805836407369665432566039311865085952"
+      },
+      "online_scenario_identifiers": false,
+      "quarters": 192,
+      "scenario_id": "heating-mild",
+      "status": "ATTAINED_FINITE_SUPPORT_OPTIMUM",
+      "terminal_battery_energy_kwh": {
+        "$q": "1"
+      },
+      "terminal_thermal_state": 0,
+      "thermal_commands": 48,
+      "trace_sha256": "3cd953b291fadd17016f6c4b224e18e0cc776fe57e4819403bf9f76856f8e2d0"
+    },
+    {
+      "arm": "continuous_inventory",
+      "forecast_or_future_actual_fields_received": false,
+      "grid_limit_kw": 4.0,
+      "identification_slot": 0,
+      "imported_energy_kwh": {
+        "$q": "271565043026847890238602710076862236457871104856005/2923003274661805836407369665432566039311865085952"
+      },
+      "inherited_oracle_optimum_kwh": {
+        "$q": "271565043026847890238602710076862236457871104856005/2923003274661805836407369665432566039311865085952"
+      },
+      "online_scenario_identifiers": false,
+      "quarters": 192,
+      "scenario_id": "heating-cold",
+      "status": "ATTAINED_FINITE_SUPPORT_OPTIMUM",
+      "terminal_battery_energy_kwh": {
+        "$q": "1"
+      },
+      "terminal_thermal_state": 0,
+      "thermal_commands": 48,
+      "trace_sha256": "cb7a93ecb006727249baa27651c8a78cffe1b478a11c367db61c1dbec0e1357d"
+    },
+    {
+      "arm": "continuous_inventory",
+      "grid_limit_kw": 2.0,
+      "quarters": 0,
+      "reason": "source condition individually infeasible",
+      "scenario_id": "heating-cold",
+      "status": "SOURCE_INFEASIBLE"
+    },
+    {
+      "arm": "continuous_inventory",
+      "forecast_or_future_actual_fields_received": false,
+      "grid_limit_kw": 4.0,
+      "identification_slot": 0,
+      "imported_energy_kwh": {
+        "$q": "678110049344334204794101598395591/20282409603651670423947251286016"
+      },
+      "inherited_oracle_optimum_kwh": {
+        "$q": "678110049344334204794101598395591/20282409603651670423947251286016"
+      },
+      "online_scenario_identifiers": false,
+      "quarters": 192,
+      "scenario_id": "heating-warm",
+      "status": "ATTAINED_FINITE_SUPPORT_OPTIMUM",
+      "terminal_battery_energy_kwh": {
+        "$q": "1"
+      },
+      "terminal_thermal_state": 0,
+      "thermal_commands": 48,
+      "trace_sha256": "f7ad3814135db8ad78c97cca2b121e29c6d712886b46478489a1ab4b130e0e2b"
+    },
+    {
+      "arm": "continuous_inventory",
+      "forecast_or_future_actual_fields_received": false,
+      "grid_limit_kw": 2.0,
+      "identification_slot": 0,
+      "imported_energy_kwh": {
+        "$q": "678110049344334204794101598395591/20282409603651670423947251286016"
+      },
+      "inherited_oracle_optimum_kwh": {
+        "$q": "678110049344334204794101598395591/20282409603651670423947251286016"
+      },
+      "online_scenario_identifiers": false,
+      "quarters": 192,
+      "scenario_id": "heating-warm",
+      "status": "ATTAINED_FINITE_SUPPORT_OPTIMUM",
+      "terminal_battery_energy_kwh": {
+        "$q": "1"
+      },
+      "terminal_thermal_state": 0,
+      "thermal_commands": 48,
+      "trace_sha256": "84f18c436e934068c7550800f110a7e9dd472beb7ad64bda1bd99dfe973825ed"
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "forecast_or_future_actual_fields_received": false,
+      "grid_limit_kw": 4.0,
+      "identification_slot": 0,
+      "imported_energy_kwh": {
+        "$q": "8462058698809692639651635567946465747794155511643/164418934199726582354396464410915924500742668288"
+      },
+      "inherited_oracle_optimum_kwh": {
+        "$q": "8462058698809692639651635567946465747794155511643/164418934199726582354396464410915924500742668288"
+      },
+      "online_scenario_identifiers": false,
+      "quarters": 192,
+      "scenario_id": "heating-mild",
+      "status": "ATTAINED_FINITE_SUPPORT_OPTIMUM",
+      "terminal_battery_energy_kwh": {
+        "$q": "1"
+      },
+      "terminal_thermal_state": 0,
+      "thermal_commands": 48,
+      "trace_sha256": "e41cba20aa4987ae01e995053270e341ee240485d746a6aed94f00a98d0c60b8"
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "grid_limit_kw": 2.0,
+      "quarters": 0,
+      "reason": "source condition individually infeasible",
+      "scenario_id": "heating-mild",
+      "status": "SOURCE_INFEASIBLE"
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "forecast_or_future_actual_fields_received": false,
+      "grid_limit_kw": 4.0,
+      "identification_slot": 0,
+      "imported_energy_kwh": {
+        "$q": "1886496752279423166747732516150471/20282409603651670423947251286016"
+      },
+      "inherited_oracle_optimum_kwh": {
+        "$q": "1886496752279423166747732516150471/20282409603651670423947251286016"
+      },
+      "online_scenario_identifiers": false,
+      "quarters": 192,
+      "scenario_id": "heating-cold",
+      "status": "ATTAINED_FINITE_SUPPORT_OPTIMUM",
+      "terminal_battery_energy_kwh": {
+        "$q": "1"
+      },
+      "terminal_thermal_state": 0,
+      "thermal_commands": 48,
+      "trace_sha256": "306160fd29ff99b3089ed1a492321e5d5f57878e29fad62a4d05e5e0002a1781"
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "grid_limit_kw": 2.0,
+      "quarters": 0,
+      "reason": "source condition individually infeasible",
+      "scenario_id": "heating-cold",
+      "status": "SOURCE_INFEASIBLE"
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "forecast_or_future_actual_fields_received": false,
+      "grid_limit_kw": 4.0,
+      "identification_slot": 0,
+      "imported_energy_kwh": {
+        "$q": "5498503458328446544480772378188360519190807289691/164418934199726582354396464410915924500742668288"
+      },
+      "inherited_oracle_optimum_kwh": {
+        "$q": "5498503458328446544480772378188360519190807289691/164418934199726582354396464410915924500742668288"
+      },
+      "online_scenario_identifiers": false,
+      "quarters": 192,
+      "scenario_id": "heating-warm",
+      "status": "ATTAINED_FINITE_SUPPORT_OPTIMUM",
+      "terminal_battery_energy_kwh": {
+        "$q": "1"
+      },
+      "terminal_thermal_state": 0,
+      "thermal_commands": 48,
+      "trace_sha256": "4f6b16c245d95976cd700fb2db70021ffa635b08ae4bab6dbe050a7b4de5ad06"
+    },
+    {
+      "arm": "quarter_kwh_lattice",
+      "forecast_or_future_actual_fields_received": false,
+      "grid_limit_kw": 2.0,
+      "identification_slot": 0,
+      "imported_energy_kwh": {
+        "$q": "5498503458328446544480772378188360519190807289691/164418934199726582354396464410915924500742668288"
+      },
+      "inherited_oracle_optimum_kwh": {
+        "$q": "5498503458328446544480772378188360519190807289691/164418934199726582354396464410915924500742668288"
+      },
+      "online_scenario_identifiers": false,
+      "quarters": 192,
+      "scenario_id": "heating-warm",
+      "status": "ATTAINED_FINITE_SUPPORT_OPTIMUM",
+      "terminal_battery_energy_kwh": {
+        "$q": "1"
+      },
+      "terminal_thermal_state": 0,
+      "thermal_commands": 48,
+      "trace_sha256": "f7504ca71167798748b0eeae65db9e72c6f37b62512943135afc46fa9da260be"
+    }
+  ],
+  "status": "PASS",
+  "version": "en03/finite-support-causal/1.0.0"
+}

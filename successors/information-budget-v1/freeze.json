@@ -1,0 +1,21 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "c93d61ac8d9152b58a9bbdf40f03b6a043e05558346a6d91474017b5f6235916",
+    "audit.py": "6e47ef634587781f3c155997135d72800565782609ffe53b5cfac182dfec151b",
+    "directed.py": "3c12d86d5643062fb4bb92c46c11f2c73b44293e0bccd3ee9f76cd85ebea8151",
+    "independent.py": "088285d58244dd67039fd3ebf360f5382cd9505d1669f9692323ac712203921f",
+    "propose.py": "26898056852121bb54e2a2305179eab7b9f62e07646e2076f0f1e8b8d5020d04",
+    "protocol.json": "40cd9d8d69fc37a48f5804852da573246db50ff8cb112694a0b0bf77f57410d8",
+    "record.py": "83f1a01a5fa5b0cac7f401dcadbfbffefba9497648d4868b4cfaff1058e692e0",
+    "reference.md": "370cebc091e9ceca9b16464d471629b67c10f3d9de1953ff2c896d2f953e660f",
+    "run.py": "51ed8bf0ded173cd28c18dc9a9be998333a5efb32f97ffb2cf0d63f46e027256",
+    "source-binding.json": "23b5ec2162bded75faec2eeb50e3d79fc9c1249c869e61859021c30d16b2f097",
+    "study.py": "1a7cc8e7a7f6d6121e05da79adb3dad07935a4199eaf1964f14a96b3bc6cb319",
+    "tests/unit/test_information.py": "9efa25cc449a31a6d8247593c3846d07103626b87d7b31329926a8bb3326f2aa"
+  },
+  "recorded_at": "2026-11-24T21:24:23.531486+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "en03/information-budget/1.0.0"
+}

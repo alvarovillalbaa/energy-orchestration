@@ -1,0 +1,138 @@
+{
+  "cells_per_series_string": 2,
+  "charge_AC_W": "809290368017/798000000",
+  "charge_efficiency": "9/10",
+  "charge_window_ms": 10000,
+  "current_bias_bound_A": "1/100000",
+  "pack_terminal_requirement_W": "2427871104051/2660000000",
+  "quarter_ms": 2500,
+  "reserve_target_pack_W": "2430531104051/2660000000",
+  "reserve_W": 1,
+  "tolerance_A": "1/10000",
+  "voltage_bias_bound_V": "1/20000",
+  "voltage_tick_V": "1/10000",
+  "preceding_discharge_label_C": 2,
+  "kind": "post_2c_archive_channel_lag_and_dispatch_sizing",
+  "producer_study": "en02/hakadi-charge-2c-channel-lag/1.0.0",
+  "support": "fixed TalTech dispatch and post-2C archive recharge with independent start shifts, independent voltage-to-current lag, inherited static sensor biases, and even-sharing discharge bounds",
+  "status": "PASS",
+  "minimum_parallel_strings": 83,
+  "excluded_smaller_through_count": 82,
+  "radius_tick_ms": "1/10",
+  "attained_start_radius_ms_per_trace": "129/5",
+  "first_excluded_start_radius_ms": "259/10",
+  "worst_quarter_gap_A": "51703851631/517120000000000",
+  "rows": [
+    {
+      "voltage_to_current_lag_radius_ms": 0,
+      "certified_cell_cap_interval_V": [
+        "80709/20000",
+        "1019/250"
+      ],
+      "pack_mean_power_loss_enclosure_W": [
+        "0",
+        "0"
+      ],
+      "pack_terminal_reserve_lower_W": "175981561209392124687569387/66686140416000000000000000",
+      "worst_pack_mean_power_enclosure_W": [
+        "458967336507182190844267439/501399552000000000000000",
+        "91793486979992028016034659/100279910400000000000000"
+      ]
+    },
+    {
+      "voltage_to_current_lag_radius_ms": 20,
+      "certified_cell_cap_interval_V": [
+        "80709/20000",
+        "1019/250"
+      ],
+      "pack_mean_power_loss_enclosure_W": [
+        "15790200874034215445807/6792397056000000000000000",
+        "12236273330874992564224394694271/2425121961392019456000000000000000"
+      ],
+      "pack_terminal_reserve_lower_W": "51104171525506992710516374973258287/19400975691136155648000000000000000",
+      "worst_pack_mean_power_enclosure_W": [
+        "17759024574121503604617861987773258287/19400975691136155648000000000000000",
+        "79584734035774204254438267593/86942682316800000000000000"
+      ]
+    },
+    {
+      "voltage_to_current_lag_radius_ms": 40,
+      "certified_cell_cap_interval_V": [
+        "80709/20000",
+        "1019/250"
+      ],
+      "pack_mean_power_loss_enclosure_W": [
+        "33099772715545992933757/6792397056000000000000000",
+        "181500742414942697208430991845399/19400975691136155648000000000000000"
+      ],
+      "pack_terminal_reserve_lower_W": "3188785060608690622113858696185441/1212560980696009728000000000000000",
+      "worst_pack_mean_power_enclosure_W": [
+        "1109933810222858478866322959496185441/1212560980696009728000000000000000",
+        "79584512473254632903686421833/86942682316800000000000000"
+      ]
+    },
+    {
+      "voltage_to_current_lag_radius_ms": 100,
+      "certified_cell_cap_interval_V": [
+        "80709/20000",
+        "1019/250"
+      ],
+      "pack_mean_power_loss_enclosure_W": [
+        "1372429732007876992506913/108678352896000000000000000",
+        "2583042971278371443801207173/127957892699750400000000000000"
+      ],
+      "pack_terminal_reserve_lower_W": "25468882574861536828431594535961/9724799845181030400000000000000",
+      "worst_pack_mean_power_enclosure_W": [
+        "468506287385116617276878159712419/511831570799001600000000000000",
+        "397919191032798927954009841961/434713411584000000000000000"
+      ]
+    },
+    {
+      "voltage_to_current_lag_radius_ms": 250,
+      "certified_cell_cap_interval_V": [
+        "80709/20000",
+        "1019/250"
+      ],
+      "pack_mean_power_loss_enclosure_W": [
+        "135739754958404077836109/4261896192000000000000000",
+        "609827753497630331473547/15342826291200000000000000"
+      ],
+      "pack_terminal_reserve_lower_W": "33152057004499449885270589/12753724354560000000000000",
+      "worst_pack_mean_power_enclosure_W": [
+        "87773710501158016600761433/95892664320000000000000",
+        "1560434648222436087239374849/1704758476800000000000000"
+      ]
+    },
+    {
+      "voltage_to_current_lag_radius_ms": 500,
+      "certified_cell_cap_interval_V": [
+        "80713/20000",
+        "1019/250"
+      ],
+      "pack_mean_power_loss_enclosure_W": [
+        "18208930097076078067281/284126412800000000000000",
+        "16479121769361203366386853/230142394368000000000000000"
+      ],
+      "pack_terminal_reserve_lower_W": "2455931874490669130881552763/956529326592000000000000000",
+      "worst_pack_mean_power_enclosure_W": [
+        "6582799171791010721669786111/7191949824000000000000000",
+        "7801898452719184962010528033/8523792384000000000000000"
+      ]
+    }
+  ],
+  "inherited_discharge": {
+    "discharge_AC_requirement_W": "1015",
+    "stock_AC_requirement_Wh": "814529999/15000000",
+    "minimum_discharge_AC_lower_W_over_15_settings": "47016972567/31250000",
+    "minimum_discharge_work_AC_lower_Wh_over_15_settings": "271181069649/2500000000",
+    "archived_profile_count": 56,
+    "discharge_settings": 15,
+    "reference_join_charge_cap_ticks_for_discharge_rows": 41000
+  },
+  "source_sha256_from_workspace": {
+    "energy-orchestration/docs/results/2026/12-03/solar-hakadi-charge-2c-jitter-sizing.json": "c7b88b560c4c648e800f59ad8423a980e7703c2bc45b557bbff7aeaabb5b3ca9",
+    "storage-density/docs/results/2026/12-03/hakadi-charge-2c-channel-lag-verification.json": "e50a156739e8542b30bf76fd4e94f75f5f88b99d8d886cf14395d58f4016d016",
+    "storage-density/successors/hakadi-charge-2c-channel-lag-v1/freeze.json": "150ea4b6ba4b656ca9c2545c50d0d33006f16c4d593a6a22e4e0a42fb6a5c482",
+    "storage-density/successors/hakadi-charge-2c-channel-lag-v1/results/study.json": "44c7681bbbf6155c19e0d568be495add4633473e5d9c2a22c04c51a2fbdacf52"
+  }
+}

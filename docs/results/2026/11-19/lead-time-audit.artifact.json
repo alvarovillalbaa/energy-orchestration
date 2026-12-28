@@ -1,0 +1,31 @@
+{
+  "artifact_id": "EN-03:lead-time-dispatch:1.0.0:audit",
+  "artifact_type": "SignalLeadTimeAudit",
+  "evidence_class": "derived",
+  "limitations": [
+    "Perfect branch announcement at all integer hours0..24 on the same exposed authored half/half support;not empirical forecasts or probabilities.",
+    "New prefix global certificates and full composed witnesses checked;old suffix global proofs are bound accepted evidence rather than newly recomputed.",
+    "Finite thermal graph with exact source rounded coefficients;no continuous thermal plant optimum,physical validation or operating authority.",
+    "FND checks metadata and raw bytes only;not source authenticity,physics or scientific conclusions.",
+    "No new measurements,untouched holdout,source-copy export,fresh installation,publication,infrastructure or recovered-laptop integration."
+  ],
+  "payload_path": "successors/lead-time-v1/results/audit.json",
+  "payload_schema": "en03/lead-time-audit/1.0.0",
+  "payload_sha256": "dbadb925d2af92700e26c56e2d13587280688950a77277279aa4b494470aa295",
+  "producer_version": "en03/perfect-signal-lead-time/1.0.0",
+  "project_id": "EN-03",
+  "provenance": {
+    "created_at": "2026-11-19T17:21:22.571823+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "sha256:54d9fd43a5ae3dc132a245bde07b02224c87ec7e2443224d356f2a9001482b0f",
+    "source_refs": [
+      "urn:sha256:2db4638dcc6fc5e0725eab7b0c18105d4ddd8e9343705b9ea135e23051f62ff5"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy": "kWh",
+    "power": "kW",
+    "time": "hour"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "study": "en03/solar-hakadi-offset-jitter/1.0.0",
+  "storage_study": "en02/hakadi-charge-2c-offset-jitter/1.0.0",
+  "storage_verification_sha256": "fecec512d80e0c469040205683c660f538174c900a523e7f96c9efbd54cec714",
+  "dispatch_sha256": "586ff209d000850f0d96832babb4a6aa3f6c021ca6aec502c6f3558f2eb8a78b",
+  "helper_sha256": "11535214b8e6f387bd3a523b91618c441d825b7dbdecaa78d1623223a0eeef0d",
+  "caps_ticks": [40600, 40760]
+}

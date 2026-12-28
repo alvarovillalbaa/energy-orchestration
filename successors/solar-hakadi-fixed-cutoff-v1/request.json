@@ -1,0 +1,11 @@
+{
+  "request": "en03/solar-hakadi-fixed-cutoff/1.0.0",
+  "parent_sha256": "747dacc9d335ad51d56d9f0af665d4051f64050c98c9ca2e9242e8b2e0a102c4",
+  "base_request_sha256": "7580939f1b805621778c32dc8e5fd973197816a2a5f0fb9a1e32bf580e8bf198",
+  "persistence_interval_equivalent_ms": [0, 2000],
+  "counts_by_rate_C": {"1": [105, 106], "2": [55, 56]},
+  "programmed_cutoff_grids_mV": [1, 5, 10],
+  "extra_common_offset_halfwidths_uV": [0, 500, 1000, 2500, 5000],
+  "producer_search_uV": 1,
+  "scope": "Same power and witnessed stock as the parent request. One programmed cutoff per rate and count for the complete timer interval. Additional common offset moves both cells' threshold by the same amount, on top of the original independent cell offsets. No retuning within the timer or offset interval."
+}

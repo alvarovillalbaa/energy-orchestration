@@ -1,0 +1,13 @@
+{
+  "version": "en03/continuous-import-optimum/1.0.4",
+  "stage": "Equivalent verifier implementation successor over all six immutable source certificates; no new confirmation",
+  "question": "The unchanged complete finite-thermal-graph imported-energy optimum question",
+  "source_binding": "source-binding.json",
+  "deviation": "v1.0.3 reached the second-condition verifier's 240 s wall limit. Preserve that failure. Replace generic sequential polygon clipping with direct complete rectangle-boundary vertices, use canonical numerator/denominator tuple keys and remove expensive rational-key caches. Keep the existing polygon projection, lower hull and all whole-domain proof obligations.",
+  "vertex_argument": "The feasible set is the rectangle x in [0,2], y in [l,r] intersected with the parallel strip lo <= y-x <= hi. Every vertex is on the rectangle boundary because the two strip boundaries are parallel. Enumerate both feasible endpoints on each of the four rectangle sides, retaining degenerate lines and points; project the objective and take the same lower hull.",
+  "unchanged": ["all primary optimizer and scientific payload bytes", "all six conditions, both arms, service and terminal stocks", "coverage, every candidate lower bound, global attainment, lattice recurrence and all witness checks", "all numeric thresholds, 240s independent condition, 900s phase, 120s primary condition, 16MiB compressed science and 64MiB expanded artifact bounds"],
+  "verification": "Before freeze, compare direct vertices with both earlier independent constructions on 160 authored cases, retain degeneracy/forgery controls and measure all six exposed certificates on Python 3.12. Then freeze and execute an independent all-condition audit without primary imports; replay source study and corrected audit sequentially on existing Python 3.11 and 3.12 runtimes.",
+  "counter_scope": "All quarter transforms are computed without memoization. Computation counts do not assert mathematically distinct subproblems, physical observations or independent replications.",
+  "resources": "No new scientific certificate, dependency installation, source tree copy, increased resource cap or Storage Guard bypass. Read all six source payloads in place.",
+  "limits": "Only the registered finite thermal graph and quarter-hour real-coefficient battery with perfect invented forcing. No continuous thermal or physical plant optimum, empirical saving, forecast skill, new observation, untouched confirmation, source-export/fresh-install proof or operating authority."
+}

@@ -1,0 +1,106 @@
+{
+  "checks": [
+    {
+      "artifact": "freeze",
+      "codes": [
+        "payload.digest"
+      ],
+      "field": "payload_sha256",
+      "rejected": true
+    },
+    {
+      "artifact": "freeze",
+      "codes": [
+        "path.unauthorized"
+      ],
+      "field": "payload_path",
+      "rejected": true
+    },
+    {
+      "artifact": "freeze",
+      "codes": [
+        "version.mutable"
+      ],
+      "field": "producer_version",
+      "rejected": true
+    },
+    {
+      "artifact": "source-binding",
+      "codes": [
+        "payload.digest"
+      ],
+      "field": "payload_sha256",
+      "rejected": true
+    },
+    {
+      "artifact": "source-binding",
+      "codes": [
+        "path.unauthorized"
+      ],
+      "field": "payload_path",
+      "rejected": true
+    },
+    {
+      "artifact": "source-binding",
+      "codes": [
+        "version.mutable"
+      ],
+      "field": "producer_version",
+      "rejected": true
+    },
+    {
+      "artifact": "audit",
+      "codes": [
+        "payload.digest"
+      ],
+      "field": "payload_sha256",
+      "rejected": true
+    },
+    {
+      "artifact": "audit",
+      "codes": [
+        "path.unauthorized"
+      ],
+      "field": "payload_path",
+      "rejected": true
+    },
+    {
+      "artifact": "audit",
+      "codes": [
+        "version.mutable"
+      ],
+      "field": "producer_version",
+      "rejected": true
+    },
+    {
+      "artifact": "analysis",
+      "codes": [
+        "payload.digest"
+      ],
+      "field": "payload_sha256",
+      "rejected": true
+    },
+    {
+      "artifact": "analysis",
+      "codes": [
+        "path.unauthorized"
+      ],
+      "field": "payload_path",
+      "rejected": true
+    },
+    {
+      "artifact": "analysis",
+      "codes": [
+        "version.mutable"
+      ],
+      "field": "producer_version",
+      "rejected": true
+    }
+  ],
+  "domain_audit_sha256": "5252582cb3cd600d5acf651a4daa8b41a20b87b847f4a33f9136808b99f482e4",
+  "envelopes": 4,
+  "scope": "FND 0.1.0 structure, metadata semantics and raw payload integrity only; no physical acceptance.",
+  "source_compressed_payload_hashes_reopened": 6,
+  "status": "PASS",
+  "tamper_rejections": 12
+}

@@ -1,0 +1,65 @@
+{
+  "study": "en03/thermal-pv-preparation/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "bd49a1cdd537b25476e551dbeb2fa93c9978463eaa8a10de8b18923586862fa9",
+  "source": {
+    "parent_receipt": "docs/results/2026/11-28/thermal-pv-battery-sizing-verification.json",
+    "parent_receipt_sha256": "4d50d771ace97e664731d4e9dab45575bf9974b9a976c314cea35c4fa156b531",
+    "solar_owner": "EN-01",
+    "solar_schema": "en01/pv-compact-dispatch-exchange/1.0.0",
+    "solar_payload_sha256": "cd30ec9caeedb6571001b8c3128feeb81f4781b0eb0b4d5ec4101cbf85d09113",
+    "solar_source_doi": "10.48726/6hayh-x0h25",
+    "thermal_owner": "EN-05",
+    "thermal_schema": "en05-thermal-offer-exchange/1.0.0",
+    "thermal_payload_sha256": "53444bb8cbbc48115eeefe951119ab17469aa84186f73594727d5e60ab2a4b29"
+  },
+  "primary": {
+    "solar_date_triples": 68,
+    "treated_rows_with_complete_predecessor": 204,
+    "rows_without_complete_predecessor": 21,
+    "matched_cap_higher_openings": 172,
+    "lead_quarters_for_every_higher_opening_at_matched_cap": 1,
+    "matched_cap_full_preparation_days_feasible": 107,
+    "matched_cap_full_preparation_days_infeasible_at_any_capacity": 97,
+    "fixed_scenario_cap_full_preparation_days_feasible": 204,
+    "matched_cap_first_negative_unbounded_stock_on_preparation_day": {
+      "definition": "Diagnostic after the frozen calculation. Start with 1 kWh and sum the allowed quarter increments without clipping the battery at an upper capacity. All full-day failures hit a negative prefix and satisfy the fixed discharge-power limit.",
+      "counts_by_boundary": {"26": 1, "27": 15, "28": 37, "29": 30, "30": 13, "32": 1}
+    }
+  },
+  "checks": {
+    "focused_tests": {"3.11.16": 4, "3.12.14": 4},
+    "rational_profiles_per_runtime": 150,
+    "native_tests": 13,
+    "workspace_tests": 23,
+    "independent_audit": {
+      "status": "PASS",
+      "eligible_predecessor_rows": 204,
+      "missing_predecessor_rows": 21,
+      "exact_start_boundaries_checked": 39576,
+      "preparation_and_service_witnesses": 408
+    },
+    "isolated_stage": {
+      "gitless": true,
+      "files": 43,
+      "logical_bytes": 4772014,
+      "duplicated_payload_bytes": 0,
+      "source_and_stage_hashes_verified": true,
+      "transitive_grid_cap_stage_manifest_sha256": "45e86308cd4c8b24eb2213378473a13d2a35e8a825e9796195f1667a33fb550a",
+      "byte_identical_replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "denial_probes": ["socket", "DNS", "original workspace read", "file write", "directory creation"],
+      "incorrect_pins_refused": ["method SHA-256", "study SHA-256"],
+      "stage_removed": true
+    },
+    "git_diff_check": "PASS"
+  },
+  "evidence_boundary": "Continuous stock and capacity under quarter averages with a fixed inherited converter. Starting later assumes 1 kWh at the later boundary and excludes earlier demand. The preparation load is a baseline repeat with separate solar and thermal clocks and no thermal state transfer. Physical readiness and field reliability remain unverified.",
+  "files_sha256": {
+    "successors/thermal-pv-preparation-v1/freeze.json": "bd49a1cdd537b25476e551dbeb2fa93c9978463eaa8a10de8b18923586862fa9",
+    "successors/thermal-pv-preparation-v1/results/audit.json": "64f6d6f52e8d20a0706d812523cfffc95b8bad51c69098e5d9ed043ac9362ebd",
+    "successors/thermal-pv-preparation-v1/results/first-attempt.json": "7dc3929c284ff150f33aa578f9ae6c3fc8772e752afb764e32623e1e56304843",
+    "successors/thermal-pv-preparation-v1/results/study.json": "cbae5de061c52c803b7b7a012dc6d9bdeb63659ab51f6c110bf355aa7b0bdc9b",
+    "docs/results/2026/11-28/thermal-pv-preparation-findings.md": "4b2dd0720a51e095323aecac1e010b39d89168803efdd5d188d49989d8942671"
+  }
+}

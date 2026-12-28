@@ -1,0 +1,215 @@
+{
+  "status": "PASS",
+  "study": "en03/thermal-pv-native-import/1.0.0",
+  "date": "2026-11-28",
+  "checkout_head": "da1ad4df12bcb0e9411cbfd34b3db4bdc881353e",
+  "source": {
+    "solar_doi": "https://doi.org/10.48726/6hayh-x0h25",
+    "interval_s": 10,
+    "artifact_hashes": {
+      "projection_receipt_sha256": "da1e2e10c971ec4420f467e78cf49dcbf5683f54554b174af3a9bc279bdce296",
+      "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+      "pv_artifact_sha256": "74da099a9c84ac209ef0a93ce22dc57dc65ded9889f1c92bb55d3a1495397a72",
+      "pv_payload_sha256": "cd30ec9caeedb6571001b8c3128feeb81f4781b0eb0b4d5ec4101cbf85d09113",
+      "pv_receipt_sha256": "0555d0fa85a086d5becc00b43668cdf795a2f6ed8e4428056d6900f1e57e66c0",
+      "site_comparison_sha256": "6f87fc0bdc58a8a73b560567b64d83bfd7a38c72b2d158a6d8135895918a1941",
+      "site_receipt_sha256": "69631e55ed46fb3e4fcde1c4678ef7ad8123b025cc9c54a0634f81249aced371",
+      "thermal_artifact_sha256": "1a36a1e11141008e77092ff4934f9715753a35ab04dbe85aa73f4b25629cd643",
+      "thermal_payload_sha256": "53444bb8cbbc48115eeefe951119ab17469aa84186f73594727d5e60ab2a4b29",
+      "thermal_receipt_sha256": "487848eb4321177fc838ccf4aeb571e389fa2c3fef28c18d63b911f3c03d2e35"
+    },
+    "native_sizing_receipt_sha256": "bf6ac9b666c38d99e4c35aa2dab144ae7c9a4db9164e4eb8c24cc54184a04c2e",
+    "owners": [
+      "solar-capture",
+      "energy-orchestration",
+      "demand-flexibility"
+    ]
+  },
+  "evidence_scope": "Modeled import headroom at fixed quarter-average battery capacity and opening, with ordered native recorded solar and unsynchronized authored loads.",
+  "primary": {
+    "individual_designs": 450,
+    "affected_individual_designs": 102,
+    "affected_individual_designs_at_or_below_0_1_W": 57,
+    "worst_individual": {
+      "forcing": "heating-warm",
+      "dates": [
+        "2023-08-04",
+        "2023-08-05"
+      ],
+      "capacity_kWh": "200973208870496486537/81864000000000000000",
+      "extra_cap_kW": "8310616728299526691/2326302000000000000000",
+      "lower_certificate": {
+        "bins": [
+          1890,
+          2572
+        ],
+        "kind": "stock",
+        "origin_kWh": "200973208870496486537/81864000000000000000",
+        "required_kWh": "0"
+      },
+      "minimum_cap_kW": "208721127712481179019/129239000000000000000",
+      "opening_kWh": "6396540716748515991701/6139800000000000000000",
+      "original_cap_kW": "10993166223156485911/6822000000000000000"
+    }
+  },
+  "scenario_summaries": {
+    "heating-cold": {
+      "common_battery": {
+        "maximum_extra_cap_kW": "0",
+        "maximum_required_cap_kW": "831821352778666405957/256770000000000000000",
+        "median_extra_cap_kW": "0",
+        "windows": 75,
+        "windows_requiring_more_import": 0,
+        "worst_extra_cap_pairs": []
+      },
+      "fixed_scenario": {
+        "maximum_extra_cap_kW": "1571376173482325009509/15981364800000000000000000",
+        "maximum_required_cap_kW": "5752681374790853270197021/1775707200000000000000000",
+        "median_extra_cap_kW": "0",
+        "windows": 75,
+        "windows_requiring_more_import": 4,
+        "worst_extra_cap_pairs": [
+          [
+            "2023-06-22",
+            "2023-06-23"
+          ]
+        ]
+      },
+      "matched_baseline": {
+        "maximum_extra_cap_kW": "6681454426478875989289/17739774360000000000000000",
+        "maximum_required_cap_kW": "831821352778666405957/256770000000000000000",
+        "median_extra_cap_kW": "0",
+        "windows": 75,
+        "windows_requiring_more_import": 18,
+        "worst_extra_cap_pairs": [
+          [
+            "2023-06-04",
+            "2023-06-05"
+          ]
+        ]
+      }
+    },
+    "heating-mild": {
+      "common_battery": {
+        "maximum_extra_cap_kW": "0",
+        "maximum_required_cap_kW": "3253291383540478627/1454040000000000000",
+        "median_extra_cap_kW": "0",
+        "windows": 75,
+        "windows_requiring_more_import": 0,
+        "worst_extra_cap_pairs": []
+      },
+      "fixed_scenario": {
+        "maximum_extra_cap_kW": "75475562101106247319/154588686000000000000000",
+        "maximum_required_cap_kW": "1037863713466538976823607/463766058000000000000000",
+        "median_extra_cap_kW": "0",
+        "windows": 75,
+        "windows_requiring_more_import": 11,
+        "worst_extra_cap_pairs": [
+          [
+            "2023-07-10",
+            "2023-07-11"
+          ]
+        ]
+      },
+      "matched_baseline": {
+        "maximum_extra_cap_kW": "310270474995635515909/770682780000000000000000",
+        "maximum_required_cap_kW": "3253291383540478627/1454040000000000000",
+        "median_extra_cap_kW": "0",
+        "windows": 75,
+        "windows_requiring_more_import": 18,
+        "worst_extra_cap_pairs": [
+          [
+            "2023-06-04",
+            "2023-06-05"
+          ]
+        ]
+      }
+    },
+    "heating-warm": {
+      "common_battery": {
+        "maximum_extra_cap_kW": "1152900501862040751223/70101282600000000000000000",
+        "maximum_required_cap_kW": "558142105020520795529223/324542975000000000000000",
+        "median_extra_cap_kW": "0",
+        "windows": 75,
+        "windows_requiring_more_import": 1,
+        "worst_extra_cap_pairs": [
+          [
+            "2023-08-28",
+            "2023-08-29"
+          ]
+        ]
+      },
+      "fixed_scenario": {
+        "maximum_extra_cap_kW": "1787059047068324267/1230120000000000000000",
+        "maximum_required_cap_kW": "58813917728728217791/34170000000000000000",
+        "median_extra_cap_kW": "0",
+        "windows": 75,
+        "windows_requiring_more_import": 17,
+        "worst_extra_cap_pairs": [
+          [
+            "2023-07-26",
+            "2023-07-27"
+          ]
+        ]
+      },
+      "matched_baseline": {
+        "maximum_extra_cap_kW": "8310616728299526691/2326302000000000000000",
+        "maximum_required_cap_kW": "558142105020520795529223/324542975000000000000000",
+        "median_extra_cap_kW": "0",
+        "windows": 75,
+        "windows_requiring_more_import": 34,
+        "worst_extra_cap_pairs": [
+          [
+            "2023-08-04",
+            "2023-08-05"
+          ]
+        ]
+      }
+    }
+  },
+  "checks": {
+    "focused_tests": {
+      "3.11.16": 4,
+      "3.12.14": 4
+    },
+    "rational_fixture_comparisons_per_runtime": 100,
+    "repository_unit_tests": {
+      "energy-orchestration": 13,
+      "solar-capture": 20,
+      "demand-flexibility": 21
+    },
+    "workspace_unit_tests": 23,
+    "demand_flexibility_native_verifier": {
+      "scheduled_runs": 1920,
+      "decimal_asset_intervals": 774144,
+      "paired_baseline_and_exogenous_realizations": "PASS",
+      "energy_sign_and_rebound_identity": "PASS"
+    },
+    "independent_audit": {
+      "accepted_quarters_checked": 8729,
+      "exact_feasible_designs_and_lower_bounds": 675,
+      "increments_checked": 11664000,
+      "inherited_individual_failures_reconciled": 102,
+      "lower_certificates": {
+        "original_cap": 572,
+        "stock": 103
+      },
+      "projected_rows_checked": 794880,
+      "status": "PASS",
+      "study_sha256": "10cf6572c4478b0045e3196da2caf02568916ef9fee28dcaaa717fa888b8acac"
+    },
+    "gitless_stage_files": 57,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "docs/results/2026/11-28/thermal-pv-native-sizing-verification.json": "bf6ac9b666c38d99e4c35aa2dab144ae7c9a4db9164e4eb8c24cc54184a04c2e",
+    "successors/thermal-pv-native-import-v1/README.md": "079e23f50d45eb28db1ab66c815fee72a5cb3083e32f1d329bff3fcd62000297",
+    "successors/thermal-pv-native-import-v1/protocol.json": "12ef1c30195b91cefa216c74d290cbf4d63c00e4fe31a8999bfd4e73722216f6",
+    "successors/thermal-pv-native-import-v1/freeze.json": "8ce72ea1da93cdc805453bc2f75e48348a08e7a7582013c93b7e2c083e8c70ac",
+    "successors/thermal-pv-native-import-v1/results/first-attempt.json": "46c668a8305324605f070c50a2a1d452e5685c19c5cc35473188db3b18ba1020",
+    "successors/thermal-pv-native-import-v1/results/study.json": "10cf6572c4478b0045e3196da2caf02568916ef9fee28dcaaa717fa888b8acac",
+    "successors/thermal-pv-native-import-v1/results/audit.json": "54a4ffe2ecd0055e3c06bb84d3efc77ad0f6ff98a067bf93abd6ad8a64d2b5d5",
+    "successors/thermal-pv-native-import-v1/results/export-manifest.json": "6382675cbde02ac76a496eb8ce1ef207a426c13b0ea01107ccadf438ce0b571b",
+    "docs/results/2026/11-28/thermal-pv-native-import-findings.md": "4cbe2bb0d228260792feca6873ed4292d3b62b63ae112376a49967b3dcb4f92e"
+  }
+}

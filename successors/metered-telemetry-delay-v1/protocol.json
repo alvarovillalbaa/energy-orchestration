@@ -1,0 +1,28 @@
+{
+  "version": "en03/metered-telemetry-delay/1.0.0",
+  "question": "Which part of the metered peak-shaving result survives delayed supervisory telemetry, and how much depends on a local actuator seeing the actual current net load?",
+  "registration": "Reuse the previously exposed 2016 metered runs. Freeze supervisory timing, forecast rules, guard behavior and score definitions before computing delayed replays.",
+  "parent_files_sha256": {
+    "freeze.json": "72b3f4f5a45f184415eb02937b81d091ae76118a533e15167429640a308911bb",
+    "results/study.json": "c0437e1cfc500a50773f1f3bea0aa464b0fb59c68acfb02d37b00758f7416029",
+    "results/audit.json": "e8301872f425922477f278845cbfb66999a9105c13febd33bccab8ca2ba43ac9"
+  },
+  "parent_owner_receipt_sha256": "a0a3eb2d22852f21d96e42bb90ac248037c6c4138d77e351e5dca82b75bd4f17",
+  "cases": [
+    {"delay_hours": 0, "dispatch": "local_ceiling"},
+    {"delay_hours": 1, "dispatch": "last_report_command"},
+    {"delay_hours": 1, "dispatch": "previous_day_command"},
+    {"delay_hours": 1, "dispatch": "local_ceiling"},
+    {"delay_hours": 2, "dispatch": "last_report_command"},
+    {"delay_hours": 2, "dispatch": "previous_day_command"},
+    {"delay_hours": 2, "dispatch": "local_ceiling"}
+  ],
+  "capacity_kWh": "2",
+  "configuration": "Use the parent's 1 kW bound, 90 percent efficiency in each direction, 20 percent decrease target, UTC dates and 27 uninterrupted complete runs. Start empty, carry stock across midnight, and verify terminal-empty comparability by independent retrospective omission of surplus charging.",
+  "information": "At hour t with delay d, the supervisory calculation sees uncontrolled net power through t-d and controlled net power through min(t-d,t-1). Only today's reported peaks enter the threshold, with a zero default before today's first report. Carry stored charge and known readings across midnight. Reset history at a missing-day or site break. Available stock is known to the actuator at the start of each hour.",
+  "threshold": "Use the greater of 80 percent of today's reported uncontrolled peak and today's reported controlled peak. For the previous-day forecast use the previous UTC day's same-hour uncontrolled net in the same run. Before such a reading exists, fall back to the last available report and then zero. The last-report forecast uses only that report and then zero.",
+  "dispatch": "In the command modes the supervisor proposes charge or discharge as if the forecast value were the current net. A local guard can only reduce that requested action to satisfy current import or surplus headroom, power and stock. It never reverses direction or increases magnitude. In local-ceiling mode, send the threshold rather than a magnitude and allow the local rule to choose charge or discharge from the realized current net. The fast local signal in all arms is idealized from the metered average over the same hour.",
+  "metrics": "Score the same true daily peaks as the parent. Report final target successes, gained and lost days relative to the accepted zero-delay rule, signed peak differences, masked wrong-direction commands, clipping energy, charge, discharge and losses. The zero-delay local ceiling must match the parent's 2 kWh same-day peak-floor trace exactly. Preserve the accepted offline upper bound.",
+  "unobserved_sign_limit": "When neither local feedback nor a guaranteed nonzero same-sign headroom is present, the uncertainty class includes zero available headroom. A robust open-loop action that forbids grid charging and battery export must then be zero. This is a mathematical information limit outside the guarded replays.",
+  "limits": "Measured input aggregates and modeled telemetry latency. The hourly files do not identify actual delivery latency, subhour reversals, actuator dynamics or field safety. The contrast measures where fast information enters this offline hourly model."
+}
