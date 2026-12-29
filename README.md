@@ -175,29 +175,29 @@ The later 54.302 Wh solar witness closes six previously open
 settings. Both coarse grids now support 55 strings at 2C with
 ±0.5 mV extra common cutoff error. The same count works on all
 three grids at ±1 mV.
-[Dispatch evidence](../solar-capture/docs/results/2026/12-03/pv-slew-grid-stock-findings.md)
+[Dispatch evidence](https://github.com/alvarovillalbaa/solar-capture/blob/e1813c4bd050a117ab8b184f4112b044b40a8952/docs/results/2026/12-03/pv-slew-grid-stock-findings.md)
 
 Those cutoff counts cover discharge. Under the observed charge envelopes,
 neither 55 nor 56 strings can restore the reserve on the fixed export
 paths. Charge power alone requires at least 79 strings for those paths.
-[Recharge comparison](../solar-capture/docs/results/2026/12-03/pv-hakadi-charge-join-findings.md)
+[Recharge comparison](https://github.com/alvarovillalbaa/solar-capture/blob/e1813c4bd050a117ab8b184f4112b044b40a8952/docs/results/2026/12-03/pv-hakadi-charge-join-findings.md)
 
 The earlier retune admitted 79 strings at 54.302 Wh under a loose
 charge envelope. The later exact archive refinement excludes 79
 even with independent window currents.
-[Earlier retuned count](../solar-capture/docs/results/2026/12-03/pv-hakadi-retuned-count-findings.md) ·
-[Refined archive bound](../storage-density/docs/results/2026/12-03/hakadi-charge-voltage-ceiling-findings.md)
+[Earlier retuned count](https://github.com/alvarovillalbaa/solar-capture/blob/e1813c4bd050a117ab8b184f4112b044b40a8952/docs/results/2026/12-03/pv-hakadi-retuned-count-findings.md) ·
+[Refined archive bound](https://github.com/alvarovillalbaa/storage-density/blob/932ccd72635caec05f2bead04072f6fd01666c75/docs/results/2026/12-03/hakadi-charge-voltage-ceiling-findings.md)
 
 That dispatch assumes zero continuous standby. The fixed exports
 have zero standby margin in each of the six newly closed cutoff
 settings. Retuning with the same per-run export tolerance still
 limits standby to about 34.1053 µW by a necessary energy bound.
-[Standby findings](../solar-capture/docs/results/2026/12-03/pv-slew-standby-grid-findings.md)
+[Standby findings](https://github.com/alvarovillalbaa/solar-capture/blob/e1813c4bd050a117ab8b184f4112b044b40a8952/docs/results/2026/12-03/pv-slew-standby-grid-findings.md)
 
 If the modeled auxiliary draws power only during discharge, the six
 cutoff settings can retain the original exports at up to about 61.145455 µW.
 The result uses the verified work lower bound of each fixed setting.
-[Discharge-only evidence](../solar-capture/docs/results/2026/12-03/pv-slew-discharge-aux-findings.md)
+[Discharge-only evidence](https://github.com/alvarovillalbaa/solar-capture/blob/e1813c4bd050a117ab8b184f4112b044b40a8952/docs/results/2026/12-03/pv-slew-discharge-aux-findings.md)
 
 A fixed cutoff across 0–2 equivalent seconds retains 105 strings
 at 1C and 55 at 2C at the witnessed TalTech stock. With ±0.5 mV
@@ -688,7 +688,7 @@ for half of the complete-revelation gain. The independent numerical
 [audit correction](successors/information-budget-v1.0.1/README.md) preserves
 the first refusal and all original study values.
 [Findings](docs/results/2026/11-24/information-budget-findings.md) ·
-[Verification](docs/results/2026/11-24/information-budget-verification.json)
+[Verification](SOURCES.md#information-budget-verification)
 
 The [all-prior accuracy study](successors/prior-accuracy-v1/README.md)
 gives the exact import-savings range for any prior and Bayes accuracy
@@ -855,3 +855,5 @@ do not represent an evaluated hosted model or prove remote cancellation.
 Thermal loads are modeled in the separate successors above. Empirical storage
 models, network dynamics, demand charges and physical actuation remain outside
 this delivery. No redistribution license is assigned.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
