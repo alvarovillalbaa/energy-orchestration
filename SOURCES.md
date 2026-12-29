@@ -22,3 +22,7 @@ These entries locate review copies in the published JSON. Match the source field
 - Source `docs/results/2026/11-24/information-budget-verification.json`
 - [Portable record](docs/results/2026/12-14/portable/11-24.json)
 - Original SHA-256 `86f1a633b2e8ceeb257f9e1043778b71b641d2e23a90bb86c845b2951ae91d39`
+
+## Frozen evidence
+
+The [replay guide](docs/runbooks/frozen-replay.md) maps the original inputs to their current locations. Historical paths and hashes in receipts refer to the [published snapshot](https://github.com/alvarovillalbaa/energy-orchestration/tree/ca2fbde3d0d57a7fcc58bf2f831e1f2b4c1b947a).
