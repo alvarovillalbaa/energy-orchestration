@@ -31,7 +31,7 @@ infeasibility of the declared time-discrete continuous-battery/finite-thermal
 model. It does not prove that a real building or a continuous thermal controller
 cannot deliver service.
 
-The [domain derivation](../../../research/2026/2026-11-17/continuous-battery-domain-v1.md)
+The [domain derivation](continuous-battery-domain-v1.md)
 eliminates full-service site-bus constraints into an exact battery-power interval.
 Its curtailment bound prevents disposing of battery discharge as fictitious
 renewable curtailment. Backward preimages preserve interval unions, including

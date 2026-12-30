@@ -26,3 +26,5 @@ These entries locate review copies in the published JSON. Match the source field
 ## Frozen evidence
 
 The [replay guide](docs/runbooks/frozen-replay.md) maps the original inputs to their current locations. Historical paths and hashes in receipts refer to the [published snapshot](https://github.com/alvarovillalbaa/energy-orchestration/tree/ca2fbde3d0d57a7fcc58bf2f831e1f2b4c1b947a).
+
+The [v2 input map](successors/source-layout-v2/bindings.json) binds the current files to the published names. The [frozen inventory](successors/source-layout-v2/inputs.sha256) lists the expected bytes for each entry.

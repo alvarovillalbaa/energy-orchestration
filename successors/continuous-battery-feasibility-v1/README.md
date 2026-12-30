@@ -13,7 +13,7 @@ result carries the complete backward interval certificate; budget or numerical
 errors remain errors. Reconstructed thermal stocks and temperature are carried
 through the original pinned replay helper without midnight resets.
 
-The [domain derivation](../../docs/research/2026/2026-11-17/continuous-battery-domain-v1.md)
+The [domain derivation](../../docs/results/2026/11-17/continuous-battery-domain-v1.md)
 shows necessity and sufficiency of the bus-power interval and backward recurrence.
 The [protocol](protocol.json) fixes six conditions, one primary question and five
 controls. [Site schedules](site-inputs.json) were captured as input data before

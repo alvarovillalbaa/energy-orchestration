@@ -1,0 +1,50 @@
+{
+  "consumers": {
+    "docs/research/2026/2026-11-16/joint-thermal-site-dispatch-readiness-v1.md": [
+      "successors/forecast-channel-v1/source-binding.json",
+      "successors/information-budget-v1/source-binding.json",
+      "successors/noisy-signal-v1/source-binding.json",
+      "successors/posterior-closure-v1.0.1/source-binding.json",
+      "successors/posterior-closure-v1/source-binding.json",
+      "successors/prior-accuracy-v1/source-binding.json"
+    ],
+    "docs/research/2026/2026-11-17/continuous-battery-domain-v1.md": [
+      "successors/continuous-battery-feasibility-v1/freeze.json",
+      "successors/forecast-channel-v1/source-binding.json",
+      "successors/information-budget-v1/source-binding.json",
+      "successors/noisy-signal-v1/source-binding.json",
+      "successors/posterior-closure-v1.0.1/source-binding.json",
+      "successors/posterior-closure-v1/source-binding.json",
+      "successors/prior-accuracy-v1/source-binding.json"
+    ],
+    "successors/continuous-battery-feasibility-v1/README.md": [
+      "successors/continuous-battery-feasibility-v1/development-checks.json",
+      "successors/continuous-battery-feasibility-v1/freeze.json",
+      "successors/forecast-channel-v1/source-binding.json",
+      "successors/information-budget-v1/source-binding.json",
+      "successors/noisy-signal-v1/source-binding.json",
+      "successors/posterior-closure-v1.0.1/source-binding.json",
+      "successors/posterior-closure-v1/source-binding.json",
+      "successors/prior-accuracy-v1/source-binding.json"
+    ]
+  },
+  "locations": {
+    "AGENTS.md": "successors/source-layout-v2/originals/AGENTS.md.snapshot",
+    "README.md": "successors/source-layout-v2/originals/README.md.snapshot",
+    "docs/research/2026/2026-11-16/joint-thermal-site-dispatch-readiness-v1.md": "docs/results/2026/11-16/joint-thermal-site-dispatch-readiness-v1.md",
+    "docs/research/2026/2026-11-17/continuous-battery-domain-v1.md": "docs/results/2026/11-17/continuous-battery-domain-v1.md",
+    "docs/research/2026/2026-12-14/additional-review.md": "docs/results/2026/12-14/additional-review.md",
+    "docs/research/2026/2026-12-14/portable/11-17.json": "docs/results/2026/12-14/portable/11-17.json",
+    "docs/research/2026/2026-12-14/portable/11-18.json": "docs/results/2026/12-14/portable/11-18.json",
+    "docs/research/2026/2026-12-14/portable/11-19.json": "docs/results/2026/12-14/portable/11-19.json",
+    "docs/research/2026/2026-12-14/portable/11-20.json": "docs/results/2026/12-14/portable/11-20.json",
+    "docs/research/2026/2026-12-14/portable/11-21.json": "docs/results/2026/12-14/portable/11-21.json",
+    "docs/research/2026/2026-12-14/portable/11-24.json": "docs/results/2026/12-14/portable/11-24.json",
+    "docs/research/2026/2026-12-14/portable/11-25.json": "docs/results/2026/12-14/portable/11-25.json",
+    "docs/research/2026/2026-12-14/portable/README.md": "docs/results/2026/12-14/portable/README.md",
+    "docs/research/2026/2026-12-14/publication.json": "docs/results/2026/12-14/publication.json",
+    "docs/results/2026/11-17/continuous-battery-feasibility-v1.md": "successors/source-layout-v2/originals/docs/results/2026/11-17/continuous-battery-feasibility-v1.md.snapshot",
+    "successors/continuous-battery-feasibility-v1/README.md": "successors/source-layout-v2/originals/successors/continuous-battery-feasibility-v1/README.md.snapshot"
+  },
+  "symlinks": {}
+}
